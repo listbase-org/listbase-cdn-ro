@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-11-30T02:18:17.903Z",
-  "total_datasets": 546,
-  "total_records": 171203,
+  "generated": "2026-11-30T02:18:29.391Z",
+  "total_datasets": 547,
+  "total_records": 171221,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "history",
@@ -6176,6 +6176,32 @@
         "xlsx": {
           "name": "ro-covid-19-situatie-saptamanala-2023-2024_RO.xlsx",
           "size": 8614
+        }
+      }
+    },
+    {
+      "id": "ro-medici-farmacisti-paturi-la-100000-locuitori",
+      "name": "Medici, stomatologi, farmaciști și paturi de spital la 100.000 de locuitori în România (2007–2024)",
+      "category": "health",
+      "record_count": 18,
+      "columns": [
+        "year",
+        "physicians_per_100k",
+        "dentists_per_100k",
+        "pharmacists_per_100k",
+        "hospital_beds_per_100k"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/hlth_rs_prs2/default/table?lang=en",
+      "updated": "2026-11",
+      "size": 5502,
+      "files": {
+        "csv": {
+          "name": "ro-medici-farmacisti-paturi-la-100000-locuitori_RO.csv",
+          "size": 766
+        },
+        "xlsx": {
+          "name": "ro-medici-farmacisti-paturi-la-100000-locuitori_RO.xlsx",
+          "size": 7331
         }
       }
     },
