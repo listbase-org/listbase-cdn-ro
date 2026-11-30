@@ -1,0 +1,142 @@
+{
+  "id": "ro-agricultura-ecologica-suprafete",
+  "name": "Agricultura ecologică în România – suprafețe pe ani (2012–2024)",
+  "title": "Agricultura ecologică în România – suprafețe pe ani (2012–2024)",
+  "description": "Suprafața agricolă cultivată în sistem ecologic în România (hectare): total, certificată complet și în conversie, precum și ponderea în suprafața agricolă utilizată, pe ani (date Eurostat).",
+  "category": "agriculture",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/org_cropar/default/table?lang=en",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/org_cropar/default/table?lang=en",
+  "updated": "2026-11",
+  "record_count": 13,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "organic_area_total_ha",
+      "label": "Organic Area Total Ha",
+      "type": "number"
+    },
+    {
+      "key": "fully_converted_ha",
+      "label": "Fully Converted Ha",
+      "type": "number"
+    },
+    {
+      "key": "under_conversion_ha",
+      "label": "Under Conversion Ha",
+      "type": "number"
+    },
+    {
+      "key": "share_of_utilised_agricultural_area_pct",
+      "label": "Share Of Utilised Agricultural Area Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2012,
+      "organic_area_total_ha": 288261,
+      "fully_converted_ha": 103093,
+      "under_conversion_ha": 185168,
+      "share_of_utilised_agricultural_area_pct": 2.1
+    },
+    {
+      "year": 2013,
+      "organic_area_total_ha": 286896,
+      "fully_converted_ha": 138125,
+      "under_conversion_ha": 148771,
+      "share_of_utilised_agricultural_area_pct": 2.06
+    },
+    {
+      "year": 2014,
+      "organic_area_total_ha": 289252,
+      "fully_converted_ha": 190430,
+      "under_conversion_ha": 98822,
+      "share_of_utilised_agricultural_area_pct": 2.09
+    },
+    {
+      "year": 2015,
+      "organic_area_total_ha": 245924,
+      "fully_converted_ha": 175571,
+      "under_conversion_ha": 70353,
+      "share_of_utilised_agricultural_area_pct": 1.77
+    },
+    {
+      "year": 2016,
+      "organic_area_total_ha": 226309,
+      "fully_converted_ha": 149613,
+      "under_conversion_ha": 76696,
+      "share_of_utilised_agricultural_area_pct": 1.67
+    },
+    {
+      "year": 2017,
+      "organic_area_total_ha": 258471,
+      "fully_converted_ha": 149106,
+      "under_conversion_ha": 109365,
+      "share_of_utilised_agricultural_area_pct": 1.93
+    },
+    {
+      "year": 2018,
+      "organic_area_total_ha": 326260,
+      "fully_converted_ha": 171594,
+      "under_conversion_ha": 154666,
+      "share_of_utilised_agricultural_area_pct": 2.43
+    },
+    {
+      "year": 2019,
+      "organic_area_total_ha": 395228,
+      "fully_converted_ha": 211487,
+      "under_conversion_ha": 183741,
+      "share_of_utilised_agricultural_area_pct": 2.86
+    },
+    {
+      "year": 2020,
+      "organic_area_total_ha": 468887,
+      "fully_converted_ha": 275965,
+      "under_conversion_ha": 192922,
+      "share_of_utilised_agricultural_area_pct": 3.59
+    },
+    {
+      "year": 2021,
+      "organic_area_total_ha": 578727,
+      "fully_converted_ha": 344550,
+      "under_conversion_ha": 234177,
+      "share_of_utilised_agricultural_area_pct": 4.42
+    },
+    {
+      "year": 2022,
+      "organic_area_total_ha": 644520,
+      "fully_converted_ha": 422777,
+      "under_conversion_ha": 221743,
+      "share_of_utilised_agricultural_area_pct": 5.08
+    },
+    {
+      "year": 2023,
+      "organic_area_total_ha": 693999,
+      "fully_converted_ha": 521466,
+      "under_conversion_ha": 172534,
+      "share_of_utilised_agricultural_area_pct": 5.46
+    },
+    {
+      "year": 2024,
+      "organic_area_total_ha": 781397,
+      "fully_converted_ha": 555032,
+      "under_conversion_ha": 226365,
+      "share_of_utilised_agricultural_area_pct": 6.16
+    }
+  ],
+  "meta": {
+    "title": "Agricultura ecologică în România – suprafețe pe ani (2012–2024) - Free Download",
+    "description": "Suprafața agricolă cultivată în sistem ecologic în România (hectare): total, certificată complet și în conversie, precum și ponderea în suprafața agricolă utilizată, pe ani (date Eurostat). Contains 13 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Agricultura ecologică în România – suprafețe pe ani (2012–2024) | ListBase",
+    "seo_description": "Download Agricultura ecologică în România – suprafețe pe ani (2012–2024) — 13 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 13 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/org_cropar/default/table?lang=en"
+    ]
+  }
+}

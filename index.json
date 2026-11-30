@@ -1,12 +1,12 @@
 {
   "lang": "ro",
-  "generated": "2026-11-27T02:17:23.213Z",
-  "total_datasets": 545,
-  "total_records": 171190,
+  "generated": "2026-11-30T02:18:17.903Z",
+  "total_datasets": 546,
+  "total_records": 171203,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "culture",
@@ -102,6 +102,32 @@
     }
   ],
   "datasets": [
+    {
+      "id": "ro-agricultura-ecologica-suprafete",
+      "name": "Agricultura ecologică în România – suprafețe pe ani (2012–2024)",
+      "category": "agriculture",
+      "record_count": 13,
+      "columns": [
+        "year",
+        "organic_area_total_ha",
+        "fully_converted_ha",
+        "under_conversion_ha",
+        "share_of_utilised_agricultural_area_pct"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/org_cropar/default/table?lang=en",
+      "updated": "2026-11",
+      "size": 4805,
+      "files": {
+        "csv": {
+          "name": "ro-agricultura-ecologica-suprafete_RO.csv",
+          "size": 647
+        },
+        "xlsx": {
+          "name": "ro-agricultura-ecologica-suprafete_RO.xlsx",
+          "size": 7256
+        }
+      }
+    },
     {
       "id": "ro-efective-animale-2013-2024",
       "name": "Efectivele de animale din România 2013–2024 (mii de capete)",
