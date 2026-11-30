@@ -1,0 +1,784 @@
+{
+  "id": "ro-premiile-gopo-cel-mai-bun-film",
+  "name": "Premiile Gopo pentru cel mai bun film de lungmetraj – câștigători și nominalizări (2007–2026)",
+  "title": "Premiile Gopo pentru cel mai bun film de lungmetraj – câștigători și nominalizări (2007–2026)",
+  "description": "Toate filmele nominalizate la Premiul Gopo pentru cel mai bun film de lungmetraj, pe ani de decernare, cu regizorul, producătorii, casa de producție și marcarea câștigătorului.",
+  "category": "culture",
+  "source": "https://ro.wikipedia.org/wiki/Gopo_pentru_cel_mai_bun_film_de_lungmetraj",
+  "source_url": "https://ro.wikipedia.org/wiki/Gopo_pentru_cel_mai_bun_film_de_lungmetraj",
+  "updated": "2026-11",
+  "record_count": 91,
+  "columns": [
+    {
+      "key": "ceremony_year",
+      "label": "Ceremony Year",
+      "type": "number"
+    },
+    {
+      "key": "film",
+      "label": "Film",
+      "type": "string"
+    },
+    {
+      "key": "director",
+      "label": "Director",
+      "type": "string"
+    },
+    {
+      "key": "producer",
+      "label": "Producer",
+      "type": "string"
+    },
+    {
+      "key": "production_company",
+      "label": "Production Company",
+      "type": "string"
+    },
+    {
+      "key": "winner",
+      "label": "Winner",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "ceremony_year": 2007,
+      "film": "A fost sau n-a fost?",
+      "director": "Corneliu Porumboiu",
+      "producer": "Corneliu Porumboiu",
+      "production_company": "42km Film",
+      "winner": "da"
+    },
+    {
+      "ceremony_year": 2007,
+      "film": "Cum mi-am petrecut sfârșitul lumii",
+      "director": "Cătălin Mitulescu",
+      "producer": "Cătălin Mitulescu, Daniel Mitulescu",
+      "production_company": "Strada Film",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2007,
+      "film": "Hârtia va fi albastră",
+      "director": "Radu Muntean",
+      "producer": "Dragoș Vîlcu",
+      "production_company": "Multimedia Est",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2007,
+      "film": "Legături bolnăvicioase",
+      "director": "Tudor Giurgiu",
+      "producer": "Oana Giurgiu",
+      "production_company": "Libra Film",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2008,
+      "film": "4 luni, 3 săptămâni și 2 zile",
+      "director": "Cristian Mungiu",
+      "producer": "Oleg Mutu, Cristian Mungiu",
+      "production_company": "Mobra Films",
+      "winner": "da"
+    },
+    {
+      "ceremony_year": 2008,
+      "film": "California Dreamin' (Nesfârșit)",
+      "director": "Cristian Nemescu",
+      "producer": "Andrei Boncea",
+      "production_company": "Mediapro Pictures",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2009,
+      "film": "Restul e tăcere",
+      "director": "Nae Caranfil",
+      "producer": "Cristian Comeagă",
+      "production_company": "Domino Film",
+      "winner": "da"
+    },
+    {
+      "ceremony_year": 2009,
+      "film": "Boogie",
+      "director": "Radu Muntean",
+      "producer": "Dragoș Vîlcu",
+      "production_company": "Multimedia Est",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2009,
+      "film": "Cocoșul decapitat",
+      "director": "Radu Gabrea, Marijan Vaijda",
+      "producer": "Radu Gabrea, Laszlo Kantor, Arno Ortmair, Dieter Pochlatko",
+      "production_company": "Total TV, Uj Budapest Filmstudio, EPO-Film-Produktionskges, Film-Line Productions GmbH",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2010,
+      "film": "Polițist, adjectiv",
+      "director": "Corneliu Porumboiu",
+      "producer": "Corneliu Porumboiu",
+      "production_company": "42km Film",
+      "winner": "da"
+    },
+    {
+      "ceremony_year": 2010,
+      "film": "Cea mai fericită fată din lume",
+      "director": "Radu Jude",
+      "producer": "Ada Solomon",
+      "production_company": "HiFilm, Circe Films",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2010,
+      "film": "Concertul",
+      "director": "Radu Mihăileanu",
+      "producer": "Alain Attal",
+      "production_company": "Les Productions du Trésor, Oi Oi Oi, France 3 Cinéma, Castel Film",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2010,
+      "film": "Katalin Varga",
+      "director": "Peter Strickland",
+      "producer": "Peter Strickland, Tudor Giurgiu, Oana Giurgiu",
+      "production_company": "Libra Film, Hai Hui Entertainment",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2011,
+      "film": "Eu când vreau să fluier, fluier",
+      "director": "Florin Șerban",
+      "producer": "Cătălin Mitulescu, Daniel Mitulescu",
+      "production_company": "Strada Film, Film I Väst, The Chimney Pot",
+      "winner": "da"
+    },
+    {
+      "ceremony_year": 2011,
+      "film": "Autobiografia lui Nicolae Ceaușescu",
+      "director": "Andrei Ujică",
+      "producer": "Velvet Moraru",
+      "production_company": "ICON Productions",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2011,
+      "film": "Marți, după Crăciun",
+      "director": "Radu Muntean",
+      "producer": "Dragoș Vîlcu",
+      "production_company": "Multi Media Est",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2011,
+      "film": "Medalia de onoare",
+      "director": "Peter Călin Netzer",
+      "producer": "Liviu Marghidan",
+      "production_company": "Scharf Film, Abis Studio, Pandora Films",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2011,
+      "film": "Morgen",
+      "director": "Marian Crișan",
+      "producer": "Anca Puiu",
+      "production_company": "Mandragora Movies, Slot Machine, Katapult Film",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2012,
+      "film": "Aurora",
+      "director": "Cristi Puiu",
+      "producer": "Bobby Păunescu, Anca Puiu",
+      "production_company": "Mandragora Movies",
+      "winner": "da"
+    },
+    {
+      "ceremony_year": 2012,
+      "film": "Din dragoste cu cele mai bune intenții",
+      "director": "Adrian Sitaru",
+      "producer": "Ada Solomon, Monica Gorgan, Emõke Vágási",
+      "production_company": "4 Proof Film",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2012,
+      "film": "Loverboy",
+      "director": "Cătălin Mitulescu",
+      "producer": "Marcian Lazăr, Daniel Mitulescu, Tomas Eskilsson, Fredrik Zander, Florentina Onea, Cătălin Mitulescu",
+      "production_company": "Strada Film, Film i Väst",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2012,
+      "film": "Crulic - Drumul spre dincolo",
+      "director": "Anca Damian",
+      "producer": "Anca Damian",
+      "production_company": "Aparte Film",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2012,
+      "film": "Periferic",
+      "director": "Bogdan George Apetri",
+      "producer": "Alexandru Teodorescu",
+      "production_company": "Saga Film",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2013,
+      "film": "Toată lumea din familia noastră",
+      "director": "Radu Jude",
+      "producer": "Ada Solomon",
+      "production_company": "HiFilm Productions, Circle Films, Abis Studio",
+      "winner": "da"
+    },
+    {
+      "ceremony_year": 2013,
+      "film": "Despre oameni și melci",
+      "director": "Tudor Giurgiu",
+      "producer": "Tudor Giurgiu, Oana Giurgiu",
+      "production_company": "Libra Film, Agat Films",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2013,
+      "film": "Undeva la Palilula",
+      "director": "Silviu Purcărete",
+      "producer": "Tudor Giurgiu",
+      "production_company": "Libra Film, Studioul Cinematografic al Ministerului Culturii, C-Story Production, Generic Audiovizual, Family Film, Abis Studio, Hai-Hui Entertainment",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2013,
+      "film": "Visul lui Adalbert",
+      "director": "Gabriel Achim",
+      "producer": "Gabriel Achim, Monica Lăzurean-Gorgan",
+      "production_company": "Green Film, 4Proof Film",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2014,
+      "film": "Poziția copilului",
+      "director": "Călin Peter Netzer",
+      "producer": "Călin Peter Netzer, Ada Solomon",
+      "production_company": "Parada Film",
+      "winner": "da"
+    },
+    {
+      "ceremony_year": 2014,
+      "film": "Câinele japonez",
+      "director": "Tudor Cristian Jurgiu",
+      "producer": "Tudor Giurgiu",
+      "production_company": "Libra Film Productions",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2014,
+      "film": "Când se lasă seara peste București sau Metabolism",
+      "director": "Corneliu Porumboiu",
+      "producer": "Marcela Ursu, Sylvie Pialat",
+      "production_company": "42 KM Film, Les Films du Worso",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2014,
+      "film": "La limita de jos a cerului",
+      "director": "Igor Cobileanski",
+      "producer": "Alexandru Teodorescu",
+      "production_company": "Saga Film",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2014,
+      "film": "Rocker",
+      "director": "Marian Crișan",
+      "producer": "Anca Puiu",
+      "production_company": "Mandragora Movies",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2015,
+      "film": "Mai aproape de lună",
+      "director": "Nae Caranfil",
+      "producer": "Bobby Păunescu (executiv)",
+      "production_company": "Mandragora Movies",
+      "winner": "da"
+    },
+    {
+      "ceremony_year": 2015,
+      "film": "Q.E.D.",
+      "director": "Andrei Gruzsniczki",
+      "producer": "Velvet Moraru",
+      "production_company": "Icon production",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2015,
+      "film": "Al doilea joc",
+      "director": "Corneliu Porumboiu",
+      "producer": "Marcela Ursu",
+      "production_company": "42km Film",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2016,
+      "film": "Aferim!",
+      "director": "Radu Jude",
+      "producer": "Ada Solomon",
+      "production_company": "HI Film Productions, Klas Film, Endorfilm",
+      "winner": "da"
+    },
+    {
+      "ceremony_year": 2016,
+      "film": "București NonStop",
+      "director": "Dan Chișu",
+      "producer": "Dan Chișu, Codin Maticiuc, Liviu Pojoni Jr.",
+      "production_company": "DaKINO Productions, Stop Film",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2016,
+      "film": "Comoara",
+      "director": "Corneliu Porumboiu",
+      "producer": "Rémi Burah, Julie Gayet, Sylvie Pialat, Olivier Père, Nadia Turincev, Marcela Ursu",
+      "production_company": "42 Km Film, Arte France Cinéma, Centre National du Cinéma et de L'image Animée",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2016,
+      "film": "De ce eu?",
+      "director": "Tudor Giurgiu",
+      "producer": "Oana Giurgiu",
+      "production_company": "Libra Film Production",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2016,
+      "film": "Un etaj mai jos",
+      "director": "Radu Muntean",
+      "producer": "Oana Kelemen",
+      "production_company": "BLECK FILM & TV AB, Centre National du Cinéma et de L'image Animée, Chimney",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2017,
+      "film": "Sieranevada",
+      "director": "Cristi Puiu",
+      "producer": "Anca Puiu",
+      "production_company": "Mandragora Movies",
+      "winner": "da"
+    },
+    {
+      "ceremony_year": 2017,
+      "film": "Câini",
+      "director": "Bogdan Mirică",
+      "producer": "Marcela Ursu",
+      "production_company": "42KM Film",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2017,
+      "film": "Inimi cicatrizate",
+      "director": "Radu Jude",
+      "producer": "Ada Solomon",
+      "production_company": "Hi Film Productions",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2017,
+      "film": "Două lozuri",
+      "director": "Paul Negoescu",
+      "producer": "Dragoș Bucur",
+      "production_company": "Actoriedefilm.ro",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2017,
+      "film": "Bacalaureat",
+      "director": "Cristian Mungiu",
+      "producer": "Cristian Mungiu",
+      "production_company": "Mobra Film",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2018,
+      "film": "Un pas în urma serafimilor",
+      "director": "Daniel Sandu",
+      "producer": "Ioana Drăghici, Ada Solomon",
+      "production_company": "HI Film Productions",
+      "winner": "da"
+    },
+    {
+      "ceremony_year": 2018,
+      "film": "6,9 pe scara Richter",
+      "director": "Nae Caranfil",
+      "producer": "Gábor Garami, Hristo Hristov, Cristian Mungiu",
+      "production_company": "Cinema-Film H.I.P., Korund-X / Nike-I, Mobra Films",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2018,
+      "film": "Breaking News",
+      "director": "Iulia Rugină",
+      "producer": "Bogdan Craciun, Oana Giurgiu, Tudor Giurgiu",
+      "production_company": "Hai Hui Entertainement, Libra Film",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2018,
+      "film": "Fixeur",
+      "director": "Adrian Sitaru",
+      "producer": "Anamaria Antoci, Adrian Silișteanu",
+      "production_company": "4 Proof Film, Petit Film",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2018,
+      "film": "Meda sau Partea nu prea fericită a lucrurilor",
+      "director": "Emanuel Pârvu",
+      "producer": "Miruna Berescu, Dan Chișu, Dorin Mirea, Domnica Predoiu",
+      "production_company": "DaKINO Production, FamArt Production",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2019,
+      "film": "Moromeții 2",
+      "director": "Stere Gulea",
+      "producer": "Tudor Giurgiu",
+      "production_company": "Transilvania Film",
+      "winner": "da"
+    },
+    {
+      "ceremony_year": 2019,
+      "film": "Charleston",
+      "director": "Andrei Crețulescu",
+      "producer": "Velvet Moraru, Marie Legrand, Rani Massalha, Andrei Crețulescu",
+      "production_company": "ICON production",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2019,
+      "film": "Dragoste 1. Câine",
+      "director": "Florin Șerban",
+      "producer": "Florin Șerban, Florentina Onea, Oana Kelemen",
+      "production_company": "Fantascope Films",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2019,
+      "film": "Îmi este indiferent dacă în istorie vom intra ca barbari",
+      "director": "Radu Jude",
+      "producer": "Ada Solomon",
+      "production_company": "Hi Film Productions",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2019,
+      "film": "Pororoca",
+      "director": "Constantin Popescu",
+      "producer": "Liviu Mărghidan, Lissandra Haulica",
+      "production_company": "Scharf Advertising",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2020,
+      "film": "La Gomera",
+      "director": "Corneliu Porumboiu",
+      "producer": "Marcela Ursu, Patricia Poienaru",
+      "production_company": "42km Film",
+      "winner": "da"
+    },
+    {
+      "ceremony_year": 2020,
+      "film": "Călătoria fantastică a Maronei",
+      "director": "Anca Damian",
+      "producer": "Anca Damian",
+      "production_company": "Aparte Film",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2020,
+      "film": "Monștri.",
+      "director": "Marius Olteanu",
+      "producer": "Claudiu Mitcu, Robert Fița, Ion Ioachim Stroe",
+      "production_company": "Parada Film",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2020,
+      "film": "Parking",
+      "director": "Tudor Giurgiu",
+      "producer": "Bogdan Crăciun, Tudor Giurgiu",
+      "production_company": "Cercanias AIE",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2020,
+      "film": "Nu mă atinge-mă",
+      "director": "Adina Pintilie",
+      "producer": "Adina Pintilie, Bianca Oana",
+      "production_company": "Manekino Film",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2021,
+      "film": "Colectiv",
+      "director": "Alexander Nanau",
+      "producer": "Alexander Nanau, Bianca Oana, Bernard Michaux, Hanka Kastelicova",
+      "production_company": "Alexander Nanau Production, Samsa Film, HBO Europe",
+      "winner": "da"
+    },
+    {
+      "ceremony_year": 2021,
+      "film": "Acasă",
+      "director": "Radu Ciorniciuc",
+      "producer": "Monica Lăzurean-Gorgan, Ümit Uludağ, Hanka Kastelicova, Ari Matikainen",
+      "production_company": "Manifest Film, Corso Film, Kinocompany, HBO Europe",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2021,
+      "film": "Ivana cea Groaznică",
+      "director": "Ivana Mladenovic",
+      "producer": "Ada Solomon, Ivana Mladenovic",
+      "production_company": "MicroFILM",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2021,
+      "film": "Tipografic Majuscul",
+      "director": "Radu Jude",
+      "producer": "Ada Solomon",
+      "production_company": "MicroFILM",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2022,
+      "film": "Babardeală cu bucluc sau porno balamuc",
+      "director": "Radu Jude",
+      "producer": "Ada Solomon",
+      "production_company": "MicroFILM",
+      "winner": "da"
+    },
+    {
+      "ceremony_year": 2022,
+      "film": "Câmp de maci",
+      "director": "Eugen Jebeleanu",
+      "producer": "Velvet Moraru",
+      "production_company": "ICON Production",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2022,
+      "film": "Malmkrog",
+      "director": "Cristi Puiu",
+      "producer": "Anca Puiu, Smaranda Puiu",
+      "production_company": "Mandragora, Iadasarecasa",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2022,
+      "film": "Neidentificat",
+      "director": "Bogdan George Apetri",
+      "producer": "Florin Șerban, Bogdan George Apetri",
+      "production_company": "Fantascope",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2022,
+      "film": "Otto barbarul",
+      "director": "Ruxandra Ghițescu",
+      "producer": "Iuliana Tarnovețchi, Oana Prata",
+      "production_company": "Alien Film",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2023,
+      "film": "Oameni de treabă",
+      "director": "Paul Negoescu",
+      "producer": "Anamaria Antoci, Ana Voicu, Paul Negoescu, Poli Angelova",
+      "production_company": "Papillon Film, Tangaj Production",
+      "winner": "da"
+    },
+    {
+      "ceremony_year": 2023,
+      "film": "Crai nou",
+      "director": "Alina Grigore",
+      "producer": "Gabi Suciu, Robi Urs",
+      "production_company": "InLight, Atelier de Film, Forest Film",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2023,
+      "film": "Imaculat",
+      "director": "Monica Stan, George Chiper-Lillemark",
+      "producer": "Marcian Lazăr",
+      "production_company": "Axel Film, Centrul Național al Cinematografiei",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2023,
+      "film": "Metronom",
+      "director": "Alexandru Belc",
+      "producer": "Cătălin Mitulescu, Viorel Chesaru, Ruxandra Slotea",
+      "production_company": "Strada Film, Midralgar",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2023,
+      "film": "Miracol",
+      "director": "Bogdan George Apetri",
+      "producer": "Oana Iancu, Bogdan George Apetri",
+      "production_company": "The East Company Productions, Cineart TV, Tasse Film",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2023,
+      "film": "Pentru mine tu ești Ceaușescu",
+      "director": "Sebastian Mihăilescu",
+      "producer": "Claudiu Mitcu, Robert Fița, Ioachim Stroe",
+      "production_company": "We are basca",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2024,
+      "film": "Libertate",
+      "director": "Tudor Giurgiu",
+      "producer": "Oana Bujgoi Giurgiu, Tudor Giurgiu",
+      "production_company": "Libra Films",
+      "winner": "da"
+    },
+    {
+      "ceremony_year": 2024,
+      "film": "Boss",
+      "director": "Bogdan Mirică",
+      "producer": "Corneliu Porumboiu",
+      "production_company": "42 KM FILM",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2024,
+      "film": "MMXX",
+      "director": "Cristi Puiu",
+      "producer": "Dragoș Bucur, Dorian Boguță, Cristi Puiu, Anca Puiu",
+      "production_company": "Block Media Management, Mandragora",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2024,
+      "film": "Nu aștepta prea mult de la sfârșitul lumii",
+      "director": "Radu Jude",
+      "producer": "Adrian Sitaru, Ada Solomon",
+      "production_company": "4 Proof Film, Micro Film",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2024,
+      "film": "Spre nord",
+      "director": "Mihai Mincan",
+      "producer": "Radu Stancu, Ioana Lascăr",
+      "production_company": "deFilm",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2025,
+      "film": "Anul Nou care n-a fost",
+      "director": "Bogdan Mureșanu",
+      "producer": "Bogdan Mureșanu",
+      "production_company": "Kinotopia",
+      "winner": "da"
+    },
+    {
+      "ceremony_year": 2025,
+      "film": "Alice ON & OFF",
+      "director": "Isabela Tent",
+      "producer": "Irina Malcea-Candea",
+      "production_company": "Luna Film",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2025,
+      "film": "Moromeții 3",
+      "director": "Stere Gulea",
+      "producer": "Oana Bujgoi Giurgiu, Tudor Giurgiu",
+      "production_company": "Libra Films",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2025,
+      "film": "Nasty",
+      "director": "Tudor Giurgiu, Cristian Pascariu, Tudor D. Popescu",
+      "producer": "Tudor Giurgiu, Cosmin Hodor, Hanka Kastelicová",
+      "production_company": "Libra Films, HBO Max",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2025,
+      "film": "Săptămâna Mare",
+      "director": "Andrei Cohn",
+      "producer": "Anca Puiu",
+      "production_company": "Mandragora",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2025,
+      "film": "Trei kilometri până la capătul lumii",
+      "director": "Emanuel Pârvu",
+      "producer": "Miruna Berescu",
+      "production_company": "Asociația FAMART",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2026,
+      "film": "Kontinental ’25",
+      "director": "Radu Jude",
+      "producer": "Alex Teodorescu",
+      "production_company": "Saga Film",
+      "winner": "da"
+    },
+    {
+      "ceremony_year": 2026,
+      "film": "Comatogen",
+      "director": "Igor Cobileanski",
+      "producer": "Cristian Gugu",
+      "production_company": "Quantum Media Creative",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2026,
+      "film": "Dinți de lapte",
+      "director": "Mihai Mincan",
+      "producer": "Radu Stancu, Ioana Lascăr",
+      "production_company": "deFilm",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2026,
+      "film": "Nu mă lăsa să mor",
+      "director": "Andrei Epure",
+      "producer": "Ana Gheorghe, Alex Teodorescu",
+      "production_company": "Saga Film",
+      "winner": "nu"
+    },
+    {
+      "ceremony_year": 2026,
+      "film": "Tata",
+      "director": "Radu Ciorniciuc, Lina Vdovîi",
+      "producer": "Monica Lăzurean-Gorgan",
+      "production_company": "Manifest Film",
+      "winner": "nu"
+    }
+  ],
+  "meta": {
+    "title": "Premiile Gopo pentru cel mai bun film de lungmetraj – câștigători și nominalizări (2007–2026) - Free Download",
+    "description": "Toate filmele nominalizate la Premiul Gopo pentru cel mai bun film de lungmetraj, pe ani de decernare, cu regizorul, producătorii, casa de producție și marcarea câștigătorului. Contains 91 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Premiile Gopo pentru cel mai bun film de lungmetraj – câștigători și nominalizări (2007–2026) | ListBase",
+    "seo_description": "Download Premiile Gopo pentru cel mai bun film de lungmetraj – câștigători și nominalizări (2007–2026) — 91 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 91 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ro.wikipedia.org/wiki/Gopo_pentru_cel_mai_bun_film_de_lungmetraj"
+    ]
+  }
+}

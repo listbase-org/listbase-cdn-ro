@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-11-30T02:18:29.391Z",
-  "total_datasets": 547,
-  "total_records": 171221,
+  "generated": "2026-11-30T02:18:40.906Z",
+  "total_datasets": 548,
+  "total_records": 171312,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "economy",
@@ -466,6 +466,33 @@
         "xlsx": {
           "name": "ro-patrimoniul-mondial-unesco_RO.xlsx",
           "size": 9443
+        }
+      }
+    },
+    {
+      "id": "ro-premiile-gopo-cel-mai-bun-film",
+      "name": "Premiile Gopo pentru cel mai bun film de lungmetraj – câștigători și nominalizări (2007–2026)",
+      "category": "culture",
+      "record_count": 91,
+      "columns": [
+        "ceremony_year",
+        "film",
+        "director",
+        "producer",
+        "production_company",
+        "winner"
+      ],
+      "source": "https://ro.wikipedia.org/wiki/Gopo_pentru_cel_mai_bun_film_de_lungmetraj",
+      "updated": "2026-11",
+      "size": 24173,
+      "files": {
+        "csv": {
+          "name": "ro-premiile-gopo-cel-mai-bun-film_RO.csv",
+          "size": 9854
+        },
+        "xlsx": {
+          "name": "ro-premiile-gopo-cel-mai-bun-film_RO.xlsx",
+          "size": 12725
         }
       }
     },
