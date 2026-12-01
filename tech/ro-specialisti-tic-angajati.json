@@ -1,0 +1,146 @@
+{
+  "id": "ro-specialisti-tic-angajati",
+  "name": "Specialiști TIC angajați în România (2005–2025)",
+  "title": "Specialiști TIC angajați în România (2005–2025)",
+  "description": "Numărul persoanelor ocupate ca specialiști în tehnologia informației și comunicațiilor (TIC) în România (mii) și ponderea lor în totalul populației ocupate, pe ani. Date Eurostat (isoc_sks_itspt); serie cu întrerupere metodologică în 2021.",
+  "category": "tech",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/isoc_sks_itspt/default/table?lang=en",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_sks_itspt/default/table?lang=en",
+  "updated": "2026-12",
+  "record_count": 21,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "ict_specialists_thousand",
+      "label": "Ict Specialists Thousand",
+      "type": "number"
+    },
+    {
+      "key": "share_of_total_employment_pct",
+      "label": "Share Of Total Employment Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2005,
+      "ict_specialists_thousand": 123.1,
+      "share_of_total_employment_pct": 1.4
+    },
+    {
+      "year": 2006,
+      "ict_specialists_thousand": 184.6,
+      "share_of_total_employment_pct": 2
+    },
+    {
+      "year": 2007,
+      "ict_specialists_thousand": 197.7,
+      "share_of_total_employment_pct": 2.1
+    },
+    {
+      "year": 2008,
+      "ict_specialists_thousand": 198.7,
+      "share_of_total_employment_pct": 2.1
+    },
+    {
+      "year": 2009,
+      "ict_specialists_thousand": 190.7,
+      "share_of_total_employment_pct": 2.1
+    },
+    {
+      "year": 2010,
+      "ict_specialists_thousand": 161.3,
+      "share_of_total_employment_pct": 1.9
+    },
+    {
+      "year": 2011,
+      "ict_specialists_thousand": 124.9,
+      "share_of_total_employment_pct": 1.5
+    },
+    {
+      "year": 2012,
+      "ict_specialists_thousand": 139.3,
+      "share_of_total_employment_pct": 1.6
+    },
+    {
+      "year": 2013,
+      "ict_specialists_thousand": 136.7,
+      "share_of_total_employment_pct": 1.6
+    },
+    {
+      "year": 2014,
+      "ict_specialists_thousand": 139.9,
+      "share_of_total_employment_pct": 1.6
+    },
+    {
+      "year": 2015,
+      "ict_specialists_thousand": 160.8,
+      "share_of_total_employment_pct": 1.9
+    },
+    {
+      "year": 2016,
+      "ict_specialists_thousand": 167.7,
+      "share_of_total_employment_pct": 2
+    },
+    {
+      "year": 2017,
+      "ict_specialists_thousand": 185.4,
+      "share_of_total_employment_pct": 2.1
+    },
+    {
+      "year": 2018,
+      "ict_specialists_thousand": 190.1,
+      "share_of_total_employment_pct": 2.2
+    },
+    {
+      "year": 2019,
+      "ict_specialists_thousand": 197.2,
+      "share_of_total_employment_pct": 2.3
+    },
+    {
+      "year": 2020,
+      "ict_specialists_thousand": 202.7,
+      "share_of_total_employment_pct": 2.4
+    },
+    {
+      "year": 2021,
+      "ict_specialists_thousand": 203,
+      "share_of_total_employment_pct": 2.6
+    },
+    {
+      "year": 2022,
+      "ict_specialists_thousand": 215,
+      "share_of_total_employment_pct": 2.8
+    },
+    {
+      "year": 2023,
+      "ict_specialists_thousand": 196.2,
+      "share_of_total_employment_pct": 2.6
+    },
+    {
+      "year": 2024,
+      "ict_specialists_thousand": 221.6,
+      "share_of_total_employment_pct": 2.8
+    },
+    {
+      "year": 2025,
+      "ict_specialists_thousand": 207.8,
+      "share_of_total_employment_pct": 2.7
+    }
+  ],
+  "meta": {
+    "title": "Specialiști TIC angajați în România (2005–2025) - Free Download",
+    "description": "Numărul persoanelor ocupate ca specialiști în tehnologia informației și comunicațiilor (TIC) în România (mii) și ponderea lor în totalul populației ocupate, pe ani. Date Eurostat (isoc_sks_itspt); serie cu întrerupere metodologică în 2021. Contains 21 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Specialiști TIC angajați în România (2005–2025) | ListBase",
+    "seo_description": "Download Specialiști TIC angajați în România (2005–2025) — 21 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 21 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/isoc_sks_itspt/default/table?lang=en"
+    ]
+  }
+}

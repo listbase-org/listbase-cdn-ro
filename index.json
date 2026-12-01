@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-01T02:15:09.814Z",
-  "total_datasets": 549,
-  "total_records": 171333,
+  "generated": "2026-12-01T02:15:21.514Z",
+  "total_datasets": 550,
+  "total_records": 171354,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "time",
@@ -14904,6 +14904,30 @@
         "xlsx": {
           "name": "ro-prefixe-telefonice-judete_RO.xlsx",
           "size": 7862
+        }
+      }
+    },
+    {
+      "id": "ro-specialisti-tic-angajati",
+      "name": "Specialiști TIC angajați în România (2005–2025)",
+      "category": "tech",
+      "record_count": 21,
+      "columns": [
+        "year",
+        "ict_specialists_thousand",
+        "share_of_total_employment_pct"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/isoc_sks_itspt/default/table?lang=en",
+      "updated": "2026-12",
+      "size": 4447,
+      "files": {
+        "csv": {
+          "name": "ro-specialisti-tic-angajati_RO.csv",
+          "size": 501
+        },
+        "xlsx": {
+          "name": "ro-specialisti-tic-angajati_RO.xlsx",
+          "size": 7124
         }
       }
     },
