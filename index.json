@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-11-30T02:18:40.906Z",
-  "total_datasets": 548,
-  "total_records": 171312,
+  "generated": "2026-12-01T02:15:09.814Z",
+  "total_datasets": 549,
+  "total_records": 171333,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "geography",
@@ -3149,6 +3149,32 @@
         "xlsx": {
           "name": "ro-mancaruri-romanesti_RO.xlsx",
           "size": 14600
+        }
+      }
+    },
+    {
+      "id": "ro-productia-de-carne-pe-specii",
+      "name": "Producția de carne în România pe specii (2005–2025)",
+      "category": "food",
+      "record_count": 21,
+      "columns": [
+        "year",
+        "beef_veal_thousand_t",
+        "pigmeat_thousand_t",
+        "sheepmeat_thousand_t",
+        "poultry_thousand_t"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/apro_mt_pann/default/table?lang=en",
+      "updated": "2026-12",
+      "size": 5716,
+      "files": {
+        "csv": {
+          "name": "ro-productia-de-carne-pe-specii_RO.csv",
+          "size": 915
+        },
+        "xlsx": {
+          "name": "ro-productia-de-carne-pe-specii_RO.xlsx",
+          "size": 7476
         }
       }
     },

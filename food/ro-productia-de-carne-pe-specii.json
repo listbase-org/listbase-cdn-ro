@@ -1,0 +1,198 @@
+{
+  "id": "ro-productia-de-carne-pe-specii",
+  "name": "Producția de carne în România pe specii (2005–2025)",
+  "title": "Producția de carne în România pe specii (2005–2025)",
+  "description": "Carnea produsă în abatoarele din România (mii tone, greutate în carcasă) pe specii: bovine, porcine, ovine și păsări, pe ani. Date Eurostat (apro_mt_pann).",
+  "category": "food",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/apro_mt_pann/default/table?lang=en",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/apro_mt_pann/default/table?lang=en",
+  "updated": "2026-12",
+  "record_count": 21,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "beef_veal_thousand_t",
+      "label": "Beef Veal Thousand T",
+      "type": "number"
+    },
+    {
+      "key": "pigmeat_thousand_t",
+      "label": "Pigmeat Thousand T",
+      "type": "number"
+    },
+    {
+      "key": "sheepmeat_thousand_t",
+      "label": "Sheepmeat Thousand T",
+      "type": "number"
+    },
+    {
+      "key": "poultry_thousand_t",
+      "label": "Poultry Thousand T",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2005,
+      "beef_veal_thousand_t": 207.1,
+      "pigmeat_thousand_t": 466,
+      "sheepmeat_thousand_t": 56,
+      "poultry_thousand_t": 292
+    },
+    {
+      "year": 2006,
+      "beef_veal_thousand_t": 194.6,
+      "pigmeat_thousand_t": 468.1,
+      "sheepmeat_thousand_t": 60.8,
+      "poultry_thousand_t": 266
+    },
+    {
+      "year": 2007,
+      "beef_veal_thousand_t": 211.2,
+      "pigmeat_thousand_t": 491.3,
+      "sheepmeat_thousand_t": 67.1,
+      "poultry_thousand_t": 305
+    },
+    {
+      "year": 2008,
+      "beef_veal_thousand_t": 190.4,
+      "pigmeat_thousand_t": 455.1,
+      "sheepmeat_thousand_t": 58.3,
+      "poultry_thousand_t": 343.07
+    },
+    {
+      "year": 2009,
+      "beef_veal_thousand_t": 24.96,
+      "pigmeat_thousand_t": 222.07,
+      "sheepmeat_thousand_t": 1.35,
+      "poultry_thousand_t": 289.86
+    },
+    {
+      "year": 2010,
+      "beef_veal_thousand_t": 28.32,
+      "pigmeat_thousand_t": 234.2,
+      "sheepmeat_thousand_t": 4.42,
+      "poultry_thousand_t": 287.47
+    },
+    {
+      "year": 2011,
+      "beef_veal_thousand_t": 29.07,
+      "pigmeat_thousand_t": 263.33,
+      "sheepmeat_thousand_t": 4.11,
+      "poultry_thousand_t": 293.86
+    },
+    {
+      "year": 2012,
+      "beef_veal_thousand_t": 28.82,
+      "pigmeat_thousand_t": 282.09,
+      "sheepmeat_thousand_t": 2.24,
+      "poultry_thousand_t": 312.73
+    },
+    {
+      "year": 2013,
+      "beef_veal_thousand_t": 29.28,
+      "pigmeat_thousand_t": 308.44,
+      "sheepmeat_thousand_t": 3.18,
+      "poultry_thousand_t": 325.55
+    },
+    {
+      "year": 2014,
+      "beef_veal_thousand_t": 29.2,
+      "pigmeat_thousand_t": 324.87,
+      "sheepmeat_thousand_t": 4.78,
+      "poultry_thousand_t": 345.62
+    },
+    {
+      "year": 2015,
+      "beef_veal_thousand_t": 44.47,
+      "pigmeat_thousand_t": 330.47,
+      "sheepmeat_thousand_t": 9.21,
+      "poultry_thousand_t": 374.79
+    },
+    {
+      "year": 2016,
+      "beef_veal_thousand_t": 57.53,
+      "pigmeat_thousand_t": 337.03,
+      "sheepmeat_thousand_t": 8.36,
+      "poultry_thousand_t": 390.66
+    },
+    {
+      "year": 2017,
+      "beef_veal_thousand_t": 59.14,
+      "pigmeat_thousand_t": 327.98,
+      "sheepmeat_thousand_t": 10.53,
+      "poultry_thousand_t": 405.46
+    },
+    {
+      "year": 2018,
+      "beef_veal_thousand_t": 49.92,
+      "pigmeat_thousand_t": 365.09,
+      "sheepmeat_thousand_t": 11.97,
+      "poultry_thousand_t": 452.5
+    },
+    {
+      "year": 2019,
+      "beef_veal_thousand_t": 43.54,
+      "pigmeat_thousand_t": 342.52,
+      "sheepmeat_thousand_t": 11.78,
+      "poultry_thousand_t": 482.28
+    },
+    {
+      "year": 2020,
+      "beef_veal_thousand_t": 32.19,
+      "pigmeat_thousand_t": 331.37,
+      "sheepmeat_thousand_t": 6.89,
+      "poultry_thousand_t": 462.32
+    },
+    {
+      "year": 2021,
+      "beef_veal_thousand_t": 36.2,
+      "pigmeat_thousand_t": 311.1,
+      "sheepmeat_thousand_t": 6.46,
+      "poultry_thousand_t": 465.3
+    },
+    {
+      "year": 2022,
+      "beef_veal_thousand_t": 35.61,
+      "pigmeat_thousand_t": 267.18,
+      "sheepmeat_thousand_t": 5.14,
+      "poultry_thousand_t": 491.22
+    },
+    {
+      "year": 2023,
+      "beef_veal_thousand_t": 31.48,
+      "pigmeat_thousand_t": 263.8,
+      "sheepmeat_thousand_t": 4.94,
+      "poultry_thousand_t": 510.69
+    },
+    {
+      "year": 2024,
+      "beef_veal_thousand_t": 35.35,
+      "pigmeat_thousand_t": 288.26,
+      "sheepmeat_thousand_t": 8.23,
+      "poultry_thousand_t": 545.83
+    },
+    {
+      "year": 2025,
+      "beef_veal_thousand_t": 43.4,
+      "pigmeat_thousand_t": 307.84,
+      "sheepmeat_thousand_t": 16.68,
+      "poultry_thousand_t": 586.8
+    }
+  ],
+  "meta": {
+    "title": "Producția de carne în România pe specii (2005–2025) - Free Download",
+    "description": "Carnea produsă în abatoarele din România (mii tone, greutate în carcasă) pe specii: bovine, porcine, ovine și păsări, pe ani. Date Eurostat (apro_mt_pann). Contains 21 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Producția de carne în România pe specii (2005–2025) | ListBase",
+    "seo_description": "Download Producția de carne în România pe specii (2005–2025) — 21 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 21 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/apro_mt_pann/default/table?lang=en"
+    ]
+  }
+}
