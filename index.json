@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-01T02:15:21.514Z",
-  "total_datasets": 550,
-  "total_records": 171354,
+  "generated": "2026-12-01T02:15:32.640Z",
+  "total_datasets": 551,
+  "total_records": 171366,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "law",
@@ -6789,6 +6789,40 @@
         "xlsx": {
           "name": "ro-proverbe-romanesti_RO.xlsx",
           "size": 16102
+        }
+      }
+    },
+    {
+      "id": "ro-studiul-limbilor-straine-in-scoli",
+      "name": "Studiul limbilor străine în școlile din România (2013–2024)",
+      "category": "language",
+      "record_count": 12,
+      "columns": [
+        "year",
+        "english_lower_secondary_pct",
+        "english_upper_secondary_pct",
+        "german_lower_secondary_pct",
+        "german_upper_secondary_pct",
+        "french_lower_secondary_pct",
+        "french_upper_secondary_pct",
+        "spanish_lower_secondary_pct",
+        "spanish_upper_secondary_pct",
+        "italian_lower_secondary_pct",
+        "italian_upper_secondary_pct",
+        "russian_lower_secondary_pct",
+        "russian_upper_secondary_pct"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_lang01/default/table?lang=en",
+      "updated": "2026-12",
+      "size": 9670,
+      "files": {
+        "csv": {
+          "name": "ro-studiul-limbilor-straine-in-scoli_RO.csv",
+          "size": 1362
+        },
+        "xlsx": {
+          "name": "ro-studiul-limbilor-straine-in-scoli_RO.xlsx",
+          "size": 7550
         }
       }
     },
