@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-01T02:15:32.640Z",
-  "total_datasets": 551,
-  "total_records": 171366,
+  "generated": "2026-12-02T02:22:04.319Z",
+  "total_datasets": 552,
+  "total_records": 171380,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "transport",
@@ -15226,6 +15226,35 @@
         "xlsx": {
           "name": "ro-atractii-turistice_RO.xlsx",
           "size": 43160
+        }
+      }
+    },
+    {
+      "id": "ro-calatorii-turistice-ale-rezidentilor",
+      "name": "Călătoriile turistice ale rezidenților României (2012–2025)",
+      "category": "tourism",
+      "record_count": 14,
+      "columns": [
+        "year",
+        "trips_total",
+        "domestic_trips",
+        "outbound_trips",
+        "personal_trips",
+        "business_trips",
+        "short_trips_1_3_nights",
+        "long_trips_4_plus_nights"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/tour_dem_tttot/default/table?lang=en",
+      "updated": "2026-12",
+      "size": 6411,
+      "files": {
+        "csv": {
+          "name": "ro-calatorii-turistice-ale-rezidentilor_RO.csv",
+          "size": 1257
+        },
+        "xlsx": {
+          "name": "ro-calatorii-turistice-ale-rezidentilor_RO.xlsx",
+          "size": 7694
         }
       }
     },

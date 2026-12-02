@@ -1,0 +1,206 @@
+{
+  "id": "ro-calatorii-turistice-ale-rezidentilor",
+  "name": "Călătoriile turistice ale rezidenților României (2012–2025)",
+  "title": "Călătoriile turistice ale rezidenților României (2012–2025)",
+  "description": "Numărul de călătorii turistice (cel puțin o noapte) efectuate de rezidenții României pe an: interne și în străinătate, în scop personal sau de afaceri, scurte (1–3 nopți) și lungi (4+ nopți) (Eurostat).",
+  "category": "tourism",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/tour_dem_tttot/default/table?lang=en",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/tour_dem_tttot/default/table?lang=en",
+  "updated": "2026-12",
+  "record_count": 14,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "trips_total",
+      "label": "Trips Total",
+      "type": "number"
+    },
+    {
+      "key": "domestic_trips",
+      "label": "Domestic Trips",
+      "type": "number"
+    },
+    {
+      "key": "outbound_trips",
+      "label": "Outbound Trips",
+      "type": "number"
+    },
+    {
+      "key": "personal_trips",
+      "label": "Personal Trips",
+      "type": "number"
+    },
+    {
+      "key": "business_trips",
+      "label": "Business Trips",
+      "type": "number"
+    },
+    {
+      "key": "short_trips_1_3_nights",
+      "label": "Short Trips 1 3 Nights",
+      "type": "number"
+    },
+    {
+      "key": "long_trips_4_plus_nights",
+      "label": "Long Trips 4 Plus Nights",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2012,
+      "trips_total": 16823939,
+      "domestic_trips": 16050900,
+      "outbound_trips": 773039,
+      "personal_trips": 16410642,
+      "business_trips": 413298,
+      "short_trips_1_3_nights": 9741316,
+      "long_trips_4_plus_nights": 7082623
+    },
+    {
+      "year": 2013,
+      "trips_total": 17682191,
+      "domestic_trips": 16721920,
+      "outbound_trips": 960271,
+      "personal_trips": 17177613,
+      "business_trips": 504579,
+      "short_trips_1_3_nights": 10490260,
+      "long_trips_4_plus_nights": 7191931
+    },
+    {
+      "year": 2014,
+      "trips_total": 17386501,
+      "domestic_trips": 16358249,
+      "outbound_trips": 1028252,
+      "personal_trips": 16855253,
+      "business_trips": 531248,
+      "short_trips_1_3_nights": 10433168,
+      "long_trips_4_plus_nights": 6953333
+    },
+    {
+      "year": 2015,
+      "trips_total": 16748158,
+      "domestic_trips": 15731511,
+      "outbound_trips": 1016647,
+      "personal_trips": 16070931,
+      "business_trips": 677227,
+      "short_trips_1_3_nights": 10299897,
+      "long_trips_4_plus_nights": 6448261
+    },
+    {
+      "year": 2016,
+      "trips_total": 17305260,
+      "domestic_trips": 16248176,
+      "outbound_trips": 1057084,
+      "personal_trips": 16768435,
+      "business_trips": 536825,
+      "short_trips_1_3_nights": 10743199,
+      "long_trips_4_plus_nights": 6562061
+    },
+    {
+      "year": 2017,
+      "trips_total": 17902401,
+      "domestic_trips": 16831296,
+      "outbound_trips": 1071104,
+      "personal_trips": 17270735,
+      "business_trips": 631666,
+      "short_trips_1_3_nights": 11290714,
+      "long_trips_4_plus_nights": 6611687
+    },
+    {
+      "year": 2018,
+      "trips_total": 18401855,
+      "domestic_trips": 17143760,
+      "outbound_trips": 1258095,
+      "personal_trips": 17831849,
+      "business_trips": 570006,
+      "short_trips_1_3_nights": 11222831,
+      "long_trips_4_plus_nights": 7179024
+    },
+    {
+      "year": 2019,
+      "trips_total": 19374651,
+      "domestic_trips": 17800679,
+      "outbound_trips": 1573973,
+      "personal_trips": 18751902,
+      "business_trips": 622749,
+      "short_trips_1_3_nights": 11240897,
+      "long_trips_4_plus_nights": 8133754
+    },
+    {
+      "year": 2020,
+      "trips_total": 11632191,
+      "domestic_trips": 11235841,
+      "outbound_trips": 396351,
+      "personal_trips": 11409029,
+      "business_trips": 223163,
+      "short_trips_1_3_nights": 7075450,
+      "long_trips_4_plus_nights": 4556741
+    },
+    {
+      "year": 2021,
+      "trips_total": 17350726,
+      "domestic_trips": 16439823,
+      "outbound_trips": 910903,
+      "personal_trips": 16956911,
+      "business_trips": 393815,
+      "short_trips_1_3_nights": 10561316,
+      "long_trips_4_plus_nights": 6789410
+    },
+    {
+      "year": 2022,
+      "trips_total": 18295209,
+      "domestic_trips": 16820104,
+      "outbound_trips": 1475106,
+      "personal_trips": 17879468,
+      "business_trips": 415741,
+      "short_trips_1_3_nights": 10961188,
+      "long_trips_4_plus_nights": 7334021
+    },
+    {
+      "year": 2023,
+      "trips_total": 21384098,
+      "domestic_trips": 19496423,
+      "outbound_trips": 1887675,
+      "personal_trips": 20977578,
+      "business_trips": 406520,
+      "short_trips_1_3_nights": 12981087,
+      "long_trips_4_plus_nights": 8403011
+    },
+    {
+      "year": 2024,
+      "trips_total": 21386583,
+      "domestic_trips": 19152247,
+      "outbound_trips": 2234336,
+      "personal_trips": 21008608,
+      "business_trips": 377974,
+      "short_trips_1_3_nights": 12342830,
+      "long_trips_4_plus_nights": 9043753
+    },
+    {
+      "year": 2025,
+      "trips_total": 21608327,
+      "domestic_trips": 19309084,
+      "outbound_trips": 2299243,
+      "personal_trips": 21217548,
+      "business_trips": 390778,
+      "short_trips_1_3_nights": 12236448,
+      "long_trips_4_plus_nights": 9371879
+    }
+  ],
+  "meta": {
+    "title": "Călătoriile turistice ale rezidenților României (2012–2025) - Free Download",
+    "description": "Numărul de călătorii turistice (cel puțin o noapte) efectuate de rezidenții României pe an: interne și în străinătate, în scop personal sau de afaceri, scurte (1–3 nopți) și lungi (4+ nopți) (Eurostat). Contains 14 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Călătoriile turistice ale rezidenților României (2012–2025) | ListBase",
+    "seo_description": "Download Călătoriile turistice ale rezidenților României (2012–2025) — 14 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 14 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/tour_dem_tttot/default/table?lang=en"
+    ]
+  }
+}
