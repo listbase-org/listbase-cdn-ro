@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-02T02:22:04.319Z",
-  "total_datasets": 552,
-  "total_records": 171380,
+  "generated": "2026-12-02T02:22:16.288Z",
+  "total_datasets": 553,
+  "total_records": 171405,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "society",
@@ -14160,6 +14160,34 @@
         "xlsx": {
           "name": "ro-cheltuieli-cercetare-dezvoltare-pe-regiuni_RO.xlsx",
           "size": 7545
+        }
+      }
+    },
+    {
+      "id": "ro-cheltuieli-cercetare-dezvoltare-si-cercetatori",
+      "name": "Cheltuieli pentru cercetare-dezvoltare și numărul de cercetători în România (2000–2024)",
+      "category": "science",
+      "record_count": 25,
+      "columns": [
+        "year",
+        "gerd_pct_gdp",
+        "gerd_mln_eur",
+        "business_sector_mln_eur",
+        "government_sector_mln_eur",
+        "higher_education_sector_mln_eur",
+        "researchers_fte"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/rd_e_gerdtot/default/table?lang=en",
+      "updated": "2026-12",
+      "size": 9111,
+      "files": {
+        "csv": {
+          "name": "ro-cheltuieli-cercetare-dezvoltare-si-cercetatori_RO.csv",
+          "size": 1679
+        },
+        "xlsx": {
+          "name": "ro-cheltuieli-cercetare-dezvoltare-si-cercetatori_RO.xlsx",
+          "size": 8069
         }
       }
     },

@@ -1,0 +1,286 @@
+{
+  "id": "ro-cheltuieli-cercetare-dezvoltare-si-cercetatori",
+  "name": "Cheltuieli pentru cercetare-dezvoltare și numărul de cercetători în România (2000–2024)",
+  "title": "Cheltuieli pentru cercetare-dezvoltare și numărul de cercetători în România (2000–2024)",
+  "description": "Cheltuielile interne brute pentru cercetare-dezvoltare în România (% din PIB și milioane euro, pe sectoare: întreprinderi, administrație publică, învățământ superior) și numărul de cercetători în echivalent normă întreagă, pe ani (Eurostat).",
+  "category": "science",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/rd_e_gerdtot/default/table?lang=en",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/rd_e_gerdtot/default/table?lang=en",
+  "updated": "2026-12",
+  "record_count": 25,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "gerd_pct_gdp",
+      "label": "Gerd Pct Gdp",
+      "type": "number"
+    },
+    {
+      "key": "gerd_mln_eur",
+      "label": "Gerd Mln Eur",
+      "type": "number"
+    },
+    {
+      "key": "business_sector_mln_eur",
+      "label": "Business Sector Mln Eur",
+      "type": "number"
+    },
+    {
+      "key": "government_sector_mln_eur",
+      "label": "Government Sector Mln Eur",
+      "type": "number"
+    },
+    {
+      "key": "higher_education_sector_mln_eur",
+      "label": "Higher Education Sector Mln Eur",
+      "type": "number"
+    },
+    {
+      "key": "researchers_fte",
+      "label": "Researchers Fte",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2000,
+      "gerd_pct_gdp": 0.37,
+      "gerd_mln_eur": 148.682,
+      "business_sector_mln_eur": 103.207,
+      "government_sector_mln_eur": 27.977,
+      "higher_education_sector_mln_eur": 17.498,
+      "researchers_fte": 20476
+    },
+    {
+      "year": 2001,
+      "gerd_pct_gdp": 0.39,
+      "gerd_mln_eur": 176.643,
+      "business_sector_mln_eur": 108.841,
+      "government_sector_mln_eur": 47.817,
+      "higher_education_sector_mln_eur": 19.985,
+      "researchers_fte": 19726
+    },
+    {
+      "year": 2002,
+      "gerd_pct_gdp": 0.38,
+      "gerd_mln_eur": 183.686,
+      "business_sector_mln_eur": 110.697,
+      "government_sector_mln_eur": 44.399,
+      "higher_education_sector_mln_eur": 28.589,
+      "researchers_fte": 20286
+    },
+    {
+      "year": 2003,
+      "gerd_pct_gdp": 0.4,
+      "gerd_mln_eur": 202.941,
+      "business_sector_mln_eur": 118.072,
+      "government_sector_mln_eur": 65.156,
+      "higher_education_sector_mln_eur": 19.126,
+      "researchers_fte": 20965
+    },
+    {
+      "year": 2004,
+      "gerd_pct_gdp": 0.39,
+      "gerd_mln_eur": 235.219,
+      "business_sector_mln_eur": 130.092,
+      "government_sector_mln_eur": 80.318,
+      "higher_education_sector_mln_eur": 23.764,
+      "researchers_fte": 21257
+    },
+    {
+      "year": 2005,
+      "gerd_pct_gdp": 0.41,
+      "gerd_mln_eur": 326.897,
+      "business_sector_mln_eur": 162.54,
+      "government_sector_mln_eur": 111.702,
+      "higher_education_sector_mln_eur": 44.682,
+      "researchers_fte": 22958
+    },
+    {
+      "year": 2006,
+      "gerd_pct_gdp": 0.46,
+      "gerd_mln_eur": 444.098,
+      "business_sector_mln_eur": 215.334,
+      "government_sector_mln_eur": 143.649,
+      "higher_education_sector_mln_eur": 78.672,
+      "researchers_fte": 19021
+    },
+    {
+      "year": 2007,
+      "gerd_pct_gdp": 0.51,
+      "gerd_mln_eur": 652.815,
+      "business_sector_mln_eur": 271.791,
+      "government_sector_mln_eur": 221.619,
+      "higher_education_sector_mln_eur": 157.33,
+      "researchers_fte": 18808
+    },
+    {
+      "year": 2008,
+      "gerd_pct_gdp": 0.55,
+      "gerd_mln_eur": 809.401,
+      "business_sector_mln_eur": 242.492,
+      "government_sector_mln_eur": 331.505,
+      "higher_education_sector_mln_eur": 233.531,
+      "researchers_fte": 19394
+    },
+    {
+      "year": 2009,
+      "gerd_pct_gdp": 0.44,
+      "gerd_mln_eur": 555.887,
+      "business_sector_mln_eur": 223.365,
+      "government_sector_mln_eur": 194.043,
+      "higher_education_sector_mln_eur": 137.516,
+      "researchers_fte": 19271
+    },
+    {
+      "year": 2010,
+      "gerd_pct_gdp": 0.45,
+      "gerd_mln_eur": 572.971,
+      "business_sector_mln_eur": 219.548,
+      "government_sector_mln_eur": 210.672,
+      "higher_education_sector_mln_eur": 140.384,
+      "researchers_fte": 19780
+    },
+    {
+      "year": 2011,
+      "gerd_pct_gdp": 0.47,
+      "gerd_mln_eur": 657.411,
+      "business_sector_mln_eur": 236.969,
+      "government_sector_mln_eur": 267.643,
+      "higher_education_sector_mln_eur": 150.317,
+      "researchers_fte": 16080
+    },
+    {
+      "year": 2012,
+      "gerd_pct_gdp": 0.46,
+      "gerd_mln_eur": 644.211,
+      "business_sector_mln_eur": 251.034,
+      "government_sector_mln_eur": 263.553,
+      "higher_education_sector_mln_eur": 127.069,
+      "researchers_fte": 18016
+    },
+    {
+      "year": 2013,
+      "gerd_pct_gdp": 0.39,
+      "gerd_mln_eur": 557.768,
+      "business_sector_mln_eur": 171.014,
+      "government_sector_mln_eur": 274.58,
+      "higher_education_sector_mln_eur": 109.971,
+      "researchers_fte": 18576
+    },
+    {
+      "year": 2014,
+      "gerd_pct_gdp": 0.38,
+      "gerd_mln_eur": 575.12,
+      "business_sector_mln_eur": 238.41,
+      "government_sector_mln_eur": 247.045,
+      "higher_education_sector_mln_eur": 87.531,
+      "researchers_fte": 18109
+    },
+    {
+      "year": 2015,
+      "gerd_pct_gdp": 0.49,
+      "gerd_mln_eur": 782.142,
+      "business_sector_mln_eur": 344.146,
+      "government_sector_mln_eur": 299.223,
+      "higher_education_sector_mln_eur": 136.435,
+      "researchers_fte": 17459
+    },
+    {
+      "year": 2016,
+      "gerd_pct_gdp": 0.49,
+      "gerd_mln_eur": 818.444,
+      "business_sector_mln_eur": 451.684,
+      "government_sector_mln_eur": 272.241,
+      "higher_education_sector_mln_eur": 92.62,
+      "researchers_fte": 18046
+    },
+    {
+      "year": 2017,
+      "gerd_pct_gdp": 0.51,
+      "gerd_mln_eur": 944.906,
+      "business_sector_mln_eur": 535.923,
+      "government_sector_mln_eur": 305.736,
+      "higher_education_sector_mln_eur": 100.512,
+      "researchers_fte": 17518
+    },
+    {
+      "year": 2018,
+      "gerd_pct_gdp": 0.5,
+      "gerd_mln_eur": 1024.77,
+      "business_sector_mln_eur": 608.123,
+      "government_sector_mln_eur": 313.885,
+      "higher_education_sector_mln_eur": 100.499,
+      "researchers_fte": 17213
+    },
+    {
+      "year": 2019,
+      "gerd_pct_gdp": 0.48,
+      "gerd_mln_eur": 1067.442,
+      "business_sector_mln_eur": 616.967,
+      "government_sector_mln_eur": 339.315,
+      "higher_education_sector_mln_eur": 108.938,
+      "researchers_fte": 17350
+    },
+    {
+      "year": 2020,
+      "gerd_pct_gdp": 0.47,
+      "gerd_mln_eur": 1026.09,
+      "business_sector_mln_eur": 605.414,
+      "government_sector_mln_eur": 327.669,
+      "higher_education_sector_mln_eur": 89.868,
+      "researchers_fte": 18331
+    },
+    {
+      "year": 2021,
+      "gerd_pct_gdp": 0.47,
+      "gerd_mln_eur": 1141.236,
+      "business_sector_mln_eur": 689.777,
+      "government_sector_mln_eur": 342.865,
+      "higher_education_sector_mln_eur": 104.674,
+      "researchers_fte": 19113
+    },
+    {
+      "year": 2022,
+      "gerd_pct_gdp": 0.46,
+      "gerd_mln_eur": 1303.814,
+      "business_sector_mln_eur": 810.719,
+      "government_sector_mln_eur": 364.067,
+      "higher_education_sector_mln_eur": 124.986,
+      "researchers_fte": 19140
+    },
+    {
+      "year": 2023,
+      "gerd_pct_gdp": 0.52,
+      "gerd_mln_eur": 1675.569,
+      "business_sector_mln_eur": 1033.278,
+      "government_sector_mln_eur": 443.869,
+      "higher_education_sector_mln_eur": 184.976,
+      "researchers_fte": 20743
+    },
+    {
+      "year": 2024,
+      "gerd_pct_gdp": 0.46,
+      "gerd_mln_eur": 1624.214,
+      "business_sector_mln_eur": 1043.183,
+      "government_sector_mln_eur": 434.933,
+      "higher_education_sector_mln_eur": 141.381,
+      "researchers_fte": 21396
+    }
+  ],
+  "meta": {
+    "title": "Cheltuieli pentru cercetare-dezvoltare și numărul de cercetători în România (2000–2024) - Free Download",
+    "description": "Cheltuielile interne brute pentru cercetare-dezvoltare în România (% din PIB și milioane euro, pe sectoare: întreprinderi, administrație publică, învățământ superior) și numărul de cercetători în echivalent normă întreagă, pe ani (Eurostat). Contains 25 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Cheltuieli pentru cercetare-dezvoltare și numărul de cercetători în România (2000–2024) | ListBase",
+    "seo_description": "Download Cheltuieli pentru cercetare-dezvoltare și numărul de cercetători în România (2000–2024) — 25 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 25 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/rd_e_gerdtot/default/table?lang=en"
+    ]
+  }
+}
