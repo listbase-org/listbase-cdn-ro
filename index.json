@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-02T02:22:16.288Z",
-  "total_datasets": 553,
-  "total_records": 171405,
+  "generated": "2026-12-02T02:22:27.755Z",
+  "total_datasets": 554,
+  "total_records": 171448,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "politics",
@@ -7156,6 +7156,34 @@
         "xlsx": {
           "name": "ro-compozitori-muzica-usoara_RO.xlsx",
           "size": 14097
+        }
+      }
+    },
+    {
+      "id": "ro-discografia-phoenix",
+      "name": "Discografia formației Phoenix",
+      "category": "music",
+      "record_count": 43,
+      "columns": [
+        "section",
+        "title",
+        "type",
+        "year",
+        "label_catalog",
+        "format",
+        "tracks"
+      ],
+      "source": "https://ro.wikipedia.org/wiki/Discografia_formației_Phoenix",
+      "updated": "2026-12",
+      "size": 12591,
+      "files": {
+        "csv": {
+          "name": "ro-discografia-phoenix_RO.csv",
+          "size": 5081
+        },
+        "xlsx": {
+          "name": "ro-discografia-phoenix_RO.xlsx",
+          "size": 9433
         }
       }
     },

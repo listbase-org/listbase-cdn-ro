@@ -1,0 +1,448 @@
+{
+  "id": "ro-discografia-phoenix",
+  "name": "Discografia formației Phoenix",
+  "title": "Discografia formației Phoenix",
+  "description": "Albumele de studio, EP-urile, single-urile, compilațiile și albumele video ale formației rock românești Phoenix: an, casă de discuri, suport și număr de piese.",
+  "category": "music",
+  "source": "https://ro.wikipedia.org/wiki/Discografia_formației_Phoenix",
+  "source_url": "https://ro.wikipedia.org/wiki/Discografia_formației_Phoenix",
+  "updated": "2026-12",
+  "record_count": 43,
+  "columns": [
+    {
+      "key": "section",
+      "label": "Section",
+      "type": "string"
+    },
+    {
+      "key": "title",
+      "label": "Title",
+      "type": "string"
+    },
+    {
+      "key": "type",
+      "label": "Type",
+      "type": "string"
+    },
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "label_catalog",
+      "label": "Label Catalog",
+      "type": "string"
+    },
+    {
+      "key": "format",
+      "label": "Format",
+      "type": "string"
+    },
+    {
+      "key": "tracks",
+      "label": "Tracks",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "section": "Albume de studio",
+      "title": "Cei ce ne-au dat nume",
+      "type": "album de studio",
+      "year": "1972",
+      "label_catalog": "Electrecord STM-EDE 0754",
+      "format": "vinil 12\"",
+      "tracks": 10
+    },
+    {
+      "section": "Albume de studio",
+      "title": "Mugur de fluier",
+      "type": "album de studio",
+      "year": "1974",
+      "label_catalog": "Electrecord STM-EDE 0968",
+      "format": "vinil 12\"",
+      "tracks": 14
+    },
+    {
+      "section": "Albume de studio",
+      "title": "Cantofabule",
+      "type": "album de studio",
+      "year": "1975",
+      "label_catalog": "Electrecord STM-EDE 01115 STM-EDE 01116",
+      "format": "2 x vinil 12\"",
+      "tracks": 14
+    },
+    {
+      "section": "Albume de studio",
+      "title": "Transsylvania",
+      "type": "album de studio",
+      "year": "1981",
+      "label_catalog": "Bacillus Records Bellaphon Records 260-09-005 / 460-09-005",
+      "format": "vinil 12\", MC",
+      "tracks": 7
+    },
+    {
+      "section": "Albume de studio",
+      "title": "SymPhoenix/Timișoara",
+      "type": "album de studio",
+      "year": "1992",
+      "label_catalog": "Eurostar CDS-CS 0119 Unimedia Records RR 001 Genius CD GCD 62831 / GC 62831",
+      "format": "2 x vinil 12\", CD, MC",
+      "tracks": 15
+    },
+    {
+      "section": "Albume de studio",
+      "title": "Cantafabule – Bestiar",
+      "type": "album de studio [reeditare]",
+      "year": "1996",
+      "label_catalog": "Genius CD 62832 / DR 022-4",
+      "format": "CD, MC",
+      "tracks": 14
+    },
+    {
+      "section": "Albume de studio",
+      "title": "Aniversare 35",
+      "type": "album de studio",
+      "year": "1997",
+      "label_catalog": "Genius CD GCD 009 / G 087",
+      "format": "CD, MC",
+      "tracks": 13
+    },
+    {
+      "section": "Albume de studio",
+      "title": "În umbra marelui urs",
+      "type": "album de studio",
+      "year": "2000",
+      "label_catalog": "Cat Music 101-2098-2 / 101-2098-4",
+      "format": "CD, MC",
+      "tracks": 11
+    },
+    {
+      "section": "Albume de studio",
+      "title": "În umbra marelui U.R.S.S.",
+      "type": "album de studio [reeditare]",
+      "year": "2003",
+      "label_catalog": "Electrecord EDC 531 / STC 001498",
+      "format": "CD, MC",
+      "tracks": 12
+    },
+    {
+      "section": "Albume de studio",
+      "title": "Baba Novak",
+      "type": "album de studio",
+      "year": "2005",
+      "label_catalog": "Phoenix Records Zone Records 2530 / 8002-4",
+      "format": "CD, MC",
+      "tracks": 12
+    },
+    {
+      "section": "Albume de studio",
+      "title": "Back to the Future... (cu Mony Bordeianu)",
+      "type": "album de studio",
+      "year": "2008",
+      "label_catalog": "Phoenix Records",
+      "format": "CD",
+      "tracks": 13
+    },
+    {
+      "section": "Albume de studio",
+      "title": "Vino, Țepeș!",
+      "type": "album de studio",
+      "year": "2014",
+      "label_catalog": "Fangorn Acoustic",
+      "format": "CD",
+      "tracks": 9
+    },
+    {
+      "section": "EP-uri, maxi-single-uri, single-uri",
+      "title": "Vremuri",
+      "type": "EP",
+      "year": "1968",
+      "label_catalog": "Electrecord 45-EDC 10006",
+      "format": "vinil 7\"",
+      "tracks": 4
+    },
+    {
+      "section": "EP-uri, maxi-single-uri, single-uri",
+      "title": "Totuși sînt ca voi",
+      "type": "EP",
+      "year": "1969",
+      "label_catalog": "Electrecord 45-EDC 10081",
+      "format": "vinil 7\"",
+      "tracks": 4
+    },
+    {
+      "section": "EP-uri, maxi-single-uri, single-uri",
+      "title": "Meșterul Manole",
+      "type": "EP",
+      "year": "1973",
+      "label_catalog": "Electrecord 45-STM-EDC 10313",
+      "format": "vinil 7\"",
+      "tracks": 3
+    },
+    {
+      "section": "EP-uri, maxi-single-uri, single-uri",
+      "title": "Ballade for You/The Lark",
+      "type": "single",
+      "year": "1987",
+      "label_catalog": "Extra Records & Tapes EX 20 017",
+      "format": "vinil 7\"",
+      "tracks": 2
+    },
+    {
+      "section": "EP-uri, maxi-single-uri, single-uri",
+      "title": "Tuareg/Mr. G's Promises",
+      "type": "single",
+      "year": "1988",
+      "label_catalog": "Extra Records & Tapes 572 3024 5 AA",
+      "format": "vinil 7\"",
+      "tracks": 2
+    },
+    {
+      "section": "EP-uri, maxi-single-uri, single-uri",
+      "title": "Tuareg",
+      "type": "maxi-single",
+      "year": "1988",
+      "label_catalog": "Extra Records & Tapes 572 3024 1 AD",
+      "format": "vinil 12\"",
+      "tracks": 4
+    },
+    {
+      "section": "EP-uri, maxi-single-uri, single-uri",
+      "title": "Ciocîrlia/Perestroika",
+      "type": "single [promo]",
+      "year": "1990",
+      "label_catalog": "Extra Records & Tapes 07827",
+      "format": "vinil 7\"",
+      "tracks": 2
+    },
+    {
+      "section": "EP-uri, maxi-single-uri, single-uri",
+      "title": "Ora-hora",
+      "type": "maxi-single [promo]",
+      "year": "1999",
+      "label_catalog": "autoprodus/independent",
+      "format": "CD",
+      "tracks": 3
+    },
+    {
+      "section": "EP-uri, maxi-single-uri, single-uri",
+      "title": "Asgard",
+      "type": "maxi-single [promo]",
+      "year": "2014",
+      "label_catalog": "autoprodus/independent",
+      "format": "CD",
+      "tracks": 4
+    },
+    {
+      "section": "EP-uri, maxi-single-uri, single-uri",
+      "title": "Vino, Țepeș!",
+      "type": "maxi-single [promo]",
+      "year": "2014",
+      "label_catalog": "Fangorn Acoustic",
+      "format": "CD",
+      "tracks": 3
+    },
+    {
+      "section": "Compilații, albume de restituiri",
+      "title": "Remember Phoenix",
+      "type": "compilație",
+      "year": "1991",
+      "label_catalog": "Electrecord ST-EDE 04077 / STC 001101",
+      "format": "vinil 12\"",
+      "tracks": 10
+    },
+    {
+      "section": "Compilații, albume de restituiri",
+      "title": "Evergreens",
+      "type": "compilație",
+      "year": "1995",
+      "label_catalog": "Electrecord EDC 167",
+      "format": "CD",
+      "tracks": 20
+    },
+    {
+      "section": "Compilații, albume de restituiri",
+      "title": "Vremuri, anii 60...",
+      "type": "compilație / album de restituiri",
+      "year": "1998",
+      "label_catalog": "Electrecord EDC 257 / STC 001274",
+      "format": "CD, MC",
+      "tracks": 13
+    },
+    {
+      "section": "Compilații, albume de restituiri",
+      "title": "Empire of Vampires",
+      "type": "compilație [promo]",
+      "year": "2004",
+      "label_catalog": "autoprodus/independent",
+      "format": "CD",
+      "tracks": 15
+    },
+    {
+      "section": "Compilații, albume de restituiri",
+      "title": "Go West",
+      "type": "compilație [promo]",
+      "year": "2005",
+      "label_catalog": "autoprodus/independent",
+      "format": "CD",
+      "tracks": 11
+    },
+    {
+      "section": "Compilații, albume de restituiri",
+      "title": "45 ani de muzichie",
+      "type": "compilație [promo]",
+      "year": "2007",
+      "label_catalog": "Phoenix Records",
+      "format": "CD",
+      "tracks": 12
+    },
+    {
+      "section": "Compilații, albume de restituiri",
+      "title": "Muzică de colecție, Vol. 68 – Phoenix",
+      "type": "compilație",
+      "year": "2008",
+      "label_catalog": "Jurnalul Național",
+      "format": "CD",
+      "tracks": 18
+    },
+    {
+      "section": "Compilații, albume de restituiri",
+      "title": "50 ani: Best of Phoenix 1962–2012",
+      "type": "compilație",
+      "year": "2012",
+      "label_catalog": "Phoenix Records FNV 001",
+      "format": "vinil 12\"",
+      "tracks": 11
+    },
+    {
+      "section": "Compilații, albume de restituiri",
+      "title": "Phoenix International",
+      "type": "compilație [promo]",
+      "year": "2013",
+      "label_catalog": "Asociația Phoenix Timișoara",
+      "format": "CD",
+      "tracks": 12
+    },
+    {
+      "section": "Compilații, albume de restituiri",
+      "title": "Eminescu, eternul Phoenix",
+      "type": "compilație [promo]",
+      "year": "2018",
+      "label_catalog": "Asociația Ance Europe Ministerul Culturii",
+      "format": "CD",
+      "tracks": 11
+    },
+    {
+      "section": "Compilații, albume de restituiri",
+      "title": "The 80s",
+      "type": "compilație / album de restituiri [promo]",
+      "year": "2019",
+      "label_catalog": "DB Schenker",
+      "format": "CD",
+      "tracks": 18
+    },
+    {
+      "section": "Albume video",
+      "title": "Ora-hora",
+      "type": "album video",
+      "year": "2000",
+      "label_catalog": "autoprodus/independent",
+      "format": "VHS",
+      "tracks": 10
+    },
+    {
+      "section": "Albume video",
+      "title": "Phoenix Tour 2006 – Baba Novak",
+      "type": "video [promo]",
+      "year": "2006",
+      "label_catalog": "Phoenix Records PHR 002",
+      "format": "VCD",
+      "tracks": 4
+    },
+    {
+      "section": "Albume video",
+      "title": "Live at Sala Palatului",
+      "type": "album video",
+      "year": "2006",
+      "label_catalog": "Phoenix Records PHR 03",
+      "format": "DVD",
+      "tracks": 19
+    },
+    {
+      "section": "Albume neoficiale",
+      "title": "Formația „Phoenix”",
+      "type": "compilație",
+      "year": "1975",
+      "label_catalog": "Electrecord STC 004",
+      "format": "MC",
+      "tracks": 11
+    },
+    {
+      "section": "Albume neoficiale",
+      "title": "Phoenix 1",
+      "type": "compilație",
+      "year": "1990",
+      "label_catalog": "Electrecord STC 00681",
+      "format": "MC",
+      "tracks": 11
+    },
+    {
+      "section": "Albume neoficiale",
+      "title": "Phoenix 2",
+      "type": "compilație",
+      "year": "1990",
+      "label_catalog": "Electrecord STC 00682",
+      "format": "MC",
+      "tracks": 11
+    },
+    {
+      "section": "Albume neoficiale",
+      "title": "Cant of a Bule",
+      "type": "album de studio [reeditare]",
+      "year": "1993",
+      "label_catalog": "Fanny Fanny 100",
+      "format": "CD",
+      "tracks": 14
+    },
+    {
+      "section": "Albume neoficiale",
+      "title": "Pasărea Rock",
+      "type": "compilație",
+      "year": "1995 (?)",
+      "label_catalog": "Music Box MB 426",
+      "format": "MC",
+      "tracks": 11
+    },
+    {
+      "section": "Albume neoficiale",
+      "title": "Phoenix vinil EP",
+      "type": "EP [ediție limitată]",
+      "year": "2000",
+      "label_catalog": "Eugen Hoffmann S.R.L. EH-03",
+      "format": "vinil 7\"",
+      "tracks": 6
+    },
+    {
+      "section": "Albume neoficiale",
+      "title": "Music Heritage – Phoenix",
+      "type": "compilație",
+      "year": "2002",
+      "label_catalog": "Quattro",
+      "format": "CD",
+      "tracks": 17
+    }
+  ],
+  "meta": {
+    "title": "Discografia formației Phoenix - Free Download",
+    "description": "Albumele de studio, EP-urile, single-urile, compilațiile și albumele video ale formației rock românești Phoenix: an, casă de discuri, suport și număr de piese. Contains 43 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Discografia formației Phoenix | ListBase",
+    "seo_description": "Download Discografia formației Phoenix — 43 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 43 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ro.wikipedia.org/wiki/Discografia_formației_Phoenix"
+    ]
+  }
+}
