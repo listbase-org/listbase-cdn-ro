@@ -1,0 +1,268 @@
+{
+  "id": "ro-utilizarea-inteligentei-artificiale-in-intreprinderi",
+  "name": "Utilizarea inteligenței artificiale în întreprinderile din România",
+  "title": "Utilizarea inteligenței artificiale în întreprinderile din România",
+  "description": "Ponderea (%) întreprinderilor din România care utilizează tehnologii de inteligență artificială (total și pe tip de tehnologie), pe ani și clase de mărime. Date Eurostat (INS).",
+  "category": "tech",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/isoc_eb_ai/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/isoc_eb_ai/default/table",
+  "updated": "2026-12",
+  "record_count": 16,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "enterprise_size",
+      "label": "Enterprise Size",
+      "type": "string"
+    },
+    {
+      "key": "any_ai_pct",
+      "label": "Any Ai Pct",
+      "type": "number"
+    },
+    {
+      "key": "text_mining_pct",
+      "label": "Text Mining Pct",
+      "type": "number"
+    },
+    {
+      "key": "speech_recognition_pct",
+      "label": "Speech Recognition Pct",
+      "type": "number"
+    },
+    {
+      "key": "text_generation_pct",
+      "label": "Text Generation Pct",
+      "type": "number"
+    },
+    {
+      "key": "image_recognition_pct",
+      "label": "Image Recognition Pct",
+      "type": "number"
+    },
+    {
+      "key": "machine_learning_pct",
+      "label": "Machine Learning Pct",
+      "type": "number"
+    },
+    {
+      "key": "process_automation_pct",
+      "label": "Process Automation Pct",
+      "type": "number"
+    },
+    {
+      "key": "autonomous_robots_pct",
+      "label": "Autonomous Robots Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2021,
+      "enterprise_size": "Total întreprinderi (10+ salariați)",
+      "any_ai_pct": 1.38,
+      "text_mining_pct": 0.91,
+      "speech_recognition_pct": 0.46,
+      "text_generation_pct": 0.34,
+      "image_recognition_pct": 0.52,
+      "machine_learning_pct": 0.51,
+      "process_automation_pct": 0.66,
+      "autonomous_robots_pct": 0.34
+    },
+    {
+      "year": 2021,
+      "enterprise_size": "Mici (10–49 salariați)",
+      "any_ai_pct": 1.06,
+      "text_mining_pct": 0.8,
+      "speech_recognition_pct": 0.43,
+      "text_generation_pct": 0.28,
+      "image_recognition_pct": 0.42,
+      "machine_learning_pct": 0.35,
+      "process_automation_pct": 0.44,
+      "autonomous_robots_pct": 0.31
+    },
+    {
+      "year": 2021,
+      "enterprise_size": "Mijlocii (50–249 salariați)",
+      "any_ai_pct": 1.9,
+      "text_mining_pct": 0.92,
+      "speech_recognition_pct": 0.47,
+      "text_generation_pct": 0.45,
+      "image_recognition_pct": 0.66,
+      "machine_learning_pct": 0.75,
+      "process_automation_pct": 0.95,
+      "autonomous_robots_pct": 0.34
+    },
+    {
+      "year": 2021,
+      "enterprise_size": "Mari (250+ salariați)",
+      "any_ai_pct": 7.13,
+      "text_mining_pct": 3.56,
+      "speech_recognition_pct": 1.2,
+      "text_generation_pct": 1.5,
+      "image_recognition_pct": 2.36,
+      "machine_learning_pct": 3.3,
+      "process_automation_pct": 4.78,
+      "autonomous_robots_pct": 1.18
+    },
+    {
+      "year": 2023,
+      "enterprise_size": "Total întreprinderi (10+ salariați)",
+      "any_ai_pct": 1.51,
+      "text_mining_pct": 1.12,
+      "speech_recognition_pct": 0.54,
+      "text_generation_pct": 0.75,
+      "image_recognition_pct": 0.5,
+      "machine_learning_pct": 0.6,
+      "process_automation_pct": 0.65,
+      "autonomous_robots_pct": 0.15
+    },
+    {
+      "year": 2023,
+      "enterprise_size": "Mici (10–49 salariați)",
+      "any_ai_pct": 1.07,
+      "text_mining_pct": 0.86,
+      "speech_recognition_pct": 0.37,
+      "text_generation_pct": 0.61,
+      "image_recognition_pct": 0.3,
+      "machine_learning_pct": 0.37,
+      "process_automation_pct": 0.39,
+      "autonomous_robots_pct": 0.05
+    },
+    {
+      "year": 2023,
+      "enterprise_size": "Mijlocii (50–249 salariați)",
+      "any_ai_pct": 2.38,
+      "text_mining_pct": 1.58,
+      "speech_recognition_pct": 0.93,
+      "text_generation_pct": 0.96,
+      "image_recognition_pct": 1.12,
+      "machine_learning_pct": 1,
+      "process_automation_pct": 1.15,
+      "autonomous_robots_pct": 0.4
+    },
+    {
+      "year": 2023,
+      "enterprise_size": "Mari (250+ salariați)",
+      "any_ai_pct": 8.08,
+      "text_mining_pct": 5.34,
+      "speech_recognition_pct": 2.94,
+      "text_generation_pct": 3.15,
+      "image_recognition_pct": 2.67,
+      "machine_learning_pct": 4.4,
+      "process_automation_pct": 4.9,
+      "autonomous_robots_pct": 1.62
+    },
+    {
+      "year": 2024,
+      "enterprise_size": "Total întreprinderi (10+ salariați)",
+      "any_ai_pct": 3.07,
+      "text_mining_pct": 1.86,
+      "speech_recognition_pct": 1,
+      "text_generation_pct": 1.48,
+      "image_recognition_pct": 0.92,
+      "machine_learning_pct": 1.26,
+      "process_automation_pct": 1.12,
+      "autonomous_robots_pct": 0.47
+    },
+    {
+      "year": 2024,
+      "enterprise_size": "Mici (10–49 salariați)",
+      "any_ai_pct": 2.57,
+      "text_mining_pct": 1.48,
+      "speech_recognition_pct": 0.86,
+      "text_generation_pct": 1.25,
+      "image_recognition_pct": 0.72,
+      "machine_learning_pct": 0.94,
+      "process_automation_pct": 0.74,
+      "autonomous_robots_pct": 0.35
+    },
+    {
+      "year": 2024,
+      "enterprise_size": "Mijlocii (50–249 salariați)",
+      "any_ai_pct": 3.88,
+      "text_mining_pct": 2.55,
+      "speech_recognition_pct": 1.09,
+      "text_generation_pct": 1.82,
+      "image_recognition_pct": 1.28,
+      "machine_learning_pct": 1.78,
+      "process_automation_pct": 1.9,
+      "autonomous_robots_pct": 0.68
+    },
+    {
+      "year": 2024,
+      "enterprise_size": "Mari (250+ salariați)",
+      "any_ai_pct": 11.26,
+      "text_mining_pct": 7.73,
+      "speech_recognition_pct": 3.9,
+      "text_generation_pct": 5.2,
+      "image_recognition_pct": 4.01,
+      "machine_learning_pct": 6.61,
+      "process_automation_pct": 6.45,
+      "autonomous_robots_pct": 2.29
+    },
+    {
+      "year": 2025,
+      "enterprise_size": "Total întreprinderi (10+ salariați)",
+      "any_ai_pct": 5.21,
+      "text_mining_pct": 3.57,
+      "speech_recognition_pct": 2.31,
+      "text_generation_pct": 3.12,
+      "image_recognition_pct": 1.6,
+      "machine_learning_pct": 2.69,
+      "process_automation_pct": 2.18,
+      "autonomous_robots_pct": 0.68
+    },
+    {
+      "year": 2025,
+      "enterprise_size": "Mici (10–49 salariați)",
+      "any_ai_pct": 4.13,
+      "text_mining_pct": 2.79,
+      "speech_recognition_pct": 1.85,
+      "text_generation_pct": 2.48,
+      "image_recognition_pct": 1.15,
+      "machine_learning_pct": 2.2,
+      "process_automation_pct": 1.65,
+      "autonomous_robots_pct": 0.45
+    },
+    {
+      "year": 2025,
+      "enterprise_size": "Mijlocii (50–249 salariați)",
+      "any_ai_pct": 7.79,
+      "text_mining_pct": 5.36,
+      "speech_recognition_pct": 3.15,
+      "text_generation_pct": 4.53,
+      "image_recognition_pct": 2.6,
+      "machine_learning_pct": 3.67,
+      "process_automation_pct": 3.22,
+      "autonomous_robots_pct": 1.06
+    },
+    {
+      "year": 2025,
+      "enterprise_size": "Mari (250+ salariați)",
+      "any_ai_pct": 20.75,
+      "text_mining_pct": 15.05,
+      "speech_recognition_pct": 10.19,
+      "text_generation_pct": 13.08,
+      "image_recognition_pct": 8.27,
+      "machine_learning_pct": 10.36,
+      "process_automation_pct": 10.75,
+      "autonomous_robots_pct": 4.57
+    }
+  ],
+  "meta": {
+    "title": "Utilizarea inteligenței artificiale în întreprinderile din România - Free Download",
+    "description": "Ponderea (%) întreprinderilor din România care utilizează tehnologii de inteligență artificială (total și pe tip de tehnologie), pe ani și clase de mărime. Date Eurostat (INS). Contains 16 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Utilizarea inteligenței artificiale în întreprinderile din România | ListBase",
+    "seo_description": "Download Utilizarea inteligenței artificiale în întreprinderile din România — 16 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 16 records / 10 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/isoc_eb_ai/default/table"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-03T02:21:13.558Z",
-  "total_datasets": 556,
-  "total_records": 171924,
+  "generated": "2026-12-03T02:21:25.259Z",
+  "total_datasets": 557,
+  "total_records": 171940,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "time",
@@ -15068,6 +15068,37 @@
         "xlsx": {
           "name": "ro-specialisti-tic-angajati_RO.xlsx",
           "size": 7124
+        }
+      }
+    },
+    {
+      "id": "ro-utilizarea-inteligentei-artificiale-in-intreprinderi",
+      "name": "Utilizarea inteligenței artificiale în întreprinderile din România",
+      "category": "tech",
+      "record_count": 16,
+      "columns": [
+        "year",
+        "enterprise_size",
+        "any_ai_pct",
+        "text_mining_pct",
+        "speech_recognition_pct",
+        "text_generation_pct",
+        "image_recognition_pct",
+        "machine_learning_pct",
+        "process_automation_pct",
+        "autonomous_robots_pct"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/isoc_eb_ai/default/table",
+      "updated": "2026-12",
+      "size": 8532,
+      "files": {
+        "csv": {
+          "name": "ro-utilizarea-inteligentei-artificiale-in-intreprinderi_RO.csv",
+          "size": 1697
+        },
+        "xlsx": {
+          "name": "ro-utilizarea-inteligentei-artificiale-in-intreprinderi_RO.xlsx",
+          "size": 7789
         }
       }
     },
