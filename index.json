@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-02T02:22:27.755Z",
-  "total_datasets": 554,
-  "total_records": 171448,
+  "generated": "2026-12-03T02:21:02.028Z",
+  "total_datasets": 555,
+  "total_records": 171492,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "politics",
@@ -7127,6 +7127,32 @@
         "xlsx": {
           "name": "ro-cerbul-de-aur-editii-castigatori_RO.xlsx",
           "size": 8519
+        }
+      }
+    },
+    {
+      "id": "ro-compozitii-pe-versurile-lui-eminescu",
+      "name": "Compoziții muzicale pe versurile lui Mihai Eminescu",
+      "category": "music",
+      "record_count": 44,
+      "columns": [
+        "composer",
+        "composer_lifespan",
+        "title",
+        "musical_form",
+        "instrumentation"
+      ],
+      "source": "https://ro.wikipedia.org/wiki/Listă_de_compoziții_pe_versurile_lui_Mihai_Eminescu",
+      "updated": "2026-12",
+      "size": 10895,
+      "files": {
+        "csv": {
+          "name": "ro-compozitii-pe-versurile-lui-eminescu_RO.csv",
+          "size": 3521
+        },
+        "xlsx": {
+          "name": "ro-compozitii-pe-versurile-lui-eminescu_RO.xlsx",
+          "size": 8491
         }
       }
     },

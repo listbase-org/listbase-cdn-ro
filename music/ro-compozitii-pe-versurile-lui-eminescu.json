@@ -1,0 +1,359 @@
+{
+  "id": "ro-compozitii-pe-versurile-lui-eminescu",
+  "name": "Compoziții muzicale pe versurile lui Mihai Eminescu",
+  "title": "Compoziții muzicale pe versurile lui Mihai Eminescu",
+  "description": "Lieduri, romanțe, valsuri și piese corale compuse de compozitori români pe versurile lui Mihai Eminescu – compozitor, titlul piesei, forma muzicală și instrumentația.",
+  "category": "music",
+  "source": "https://ro.wikipedia.org/wiki/Listă_de_compoziții_pe_versurile_lui_Mihai_Eminescu",
+  "source_url": "https://ro.wikipedia.org/wiki/Listă_de_compoziții_pe_versurile_lui_Mihai_Eminescu",
+  "updated": "2026-12",
+  "record_count": 44,
+  "columns": [
+    {
+      "key": "composer",
+      "label": "Composer",
+      "type": "string"
+    },
+    {
+      "key": "composer_lifespan",
+      "label": "Composer Lifespan",
+      "type": "string"
+    },
+    {
+      "key": "title",
+      "label": "Title",
+      "type": "string"
+    },
+    {
+      "key": "musical_form",
+      "label": "Musical Form",
+      "type": "string"
+    },
+    {
+      "key": "instrumentation",
+      "label": "Instrumentation",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "composer": "Ionel G. Brătianu",
+      "composer_lifespan": "1885–1921",
+      "title": "De-acuma nu te-oi mai vedea",
+      "musical_form": "",
+      "instrumentation": "soprană și pian"
+    },
+    {
+      "composer": "Ionel G. Brătianu",
+      "composer_lifespan": "1885–1921",
+      "title": "La steaua care-a răsărit",
+      "musical_form": "",
+      "instrumentation": "soprană și pian"
+    },
+    {
+      "composer": "Ionel G. Brătianu",
+      "composer_lifespan": "1885–1921",
+      "title": "O, rămâi",
+      "musical_form": "",
+      "instrumentation": "soprană și pian"
+    },
+    {
+      "composer": "Ionel G. Brătianu",
+      "composer_lifespan": "1885–1921",
+      "title": "Și dacă ramuri bat în geam",
+      "musical_form": "",
+      "instrumentation": "soprană și pian"
+    },
+    {
+      "composer": "Ionel G. Brătianu",
+      "composer_lifespan": "1885–1921",
+      "title": "Șoapte de amor",
+      "musical_form": "",
+      "instrumentation": "soprană și pian"
+    },
+    {
+      "composer": "Iancu Filip",
+      "composer_lifespan": "",
+      "title": "De ce nu-mi vii?",
+      "musical_form": "romanță",
+      "instrumentation": "voce și pian"
+    },
+    {
+      "composer": "Iancu Filip",
+      "composer_lifespan": "",
+      "title": "Pe lângă plopii fără soț...",
+      "musical_form": "romanță",
+      "instrumentation": "voce și pian"
+    },
+    {
+      "composer": "George Popescu",
+      "composer_lifespan": "",
+      "title": "Somnoroase păsărele",
+      "musical_form": "serenadă",
+      "instrumentation": "voce și pian"
+    },
+    {
+      "composer": "Guilelm Șorban",
+      "composer_lifespan": "1876–1923",
+      "title": "Mai am un singur dor",
+      "musical_form": "romanță",
+      "instrumentation": "voce și pian"
+    },
+    {
+      "composer": "Guilelm Șorban",
+      "composer_lifespan": "1876–1923",
+      "title": "Pe lângă plopii fără soț",
+      "musical_form": "vals",
+      "instrumentation": "voce și pian"
+    },
+    {
+      "composer": "Guilelm Șorban",
+      "composer_lifespan": "1876–1923",
+      "title": "De-aș avea",
+      "musical_form": "cor (tempo di hora)",
+      "instrumentation": "cor bărbătesc"
+    },
+    {
+      "composer": "Guilelm Șorban",
+      "composer_lifespan": "1876–1923",
+      "title": "Peste vârfuri trece lună",
+      "musical_form": "",
+      "instrumentation": "cor bărbătesc"
+    },
+    {
+      "composer": "Guilelm Șorban",
+      "composer_lifespan": "1876–1923",
+      "title": "O, rămâi",
+      "musical_form": "vals",
+      "instrumentation": "voce și pian"
+    },
+    {
+      "composer": "Guilelm Șorban",
+      "composer_lifespan": "1876–1923",
+      "title": "Peste vârfuri (trece lună)",
+      "musical_form": "",
+      "instrumentation": "voce și pian"
+    },
+    {
+      "composer": "Guilelm Șorban",
+      "composer_lifespan": "1876–1923",
+      "title": "Pe aceeași ulicioară...",
+      "musical_form": "",
+      "instrumentation": "voce și pian"
+    },
+    {
+      "composer": "Guilelm Șorban",
+      "composer_lifespan": "1876–1923",
+      "title": "Și dacă ramuri bat în geam",
+      "musical_form": "",
+      "instrumentation": "voce și pian"
+    },
+    {
+      "composer": "Guilelm Șorban",
+      "composer_lifespan": "1876–1923",
+      "title": "Pe lângă plopii fără soț",
+      "musical_form": "",
+      "instrumentation": "voce și pian"
+    },
+    {
+      "composer": "Guilelm Șorban",
+      "composer_lifespan": "1876–1923",
+      "title": "Lacul",
+      "musical_form": "",
+      "instrumentation": "voce și pian"
+    },
+    {
+      "composer": "Guilelm Șorban",
+      "composer_lifespan": "1876–1923",
+      "title": "Somnoroase păsărele",
+      "musical_form": "",
+      "instrumentation": "voce și pian"
+    },
+    {
+      "composer": "Guilelm Șorban",
+      "composer_lifespan": "1876–1923",
+      "title": "Ce-ți doresc eu ție, dulce Românie",
+      "musical_form": "",
+      "instrumentation": "voce și pian"
+    },
+    {
+      "composer": "Mihail Andricu",
+      "composer_lifespan": "1894–1974",
+      "title": "Peste vârfuri, op. 10",
+      "musical_form": "lied",
+      "instrumentation": "soprană și pian"
+    },
+    {
+      "composer": "Sandu Albu",
+      "composer_lifespan": "1897–1978",
+      "title": "Peste vârfuri",
+      "musical_form": "lied",
+      "instrumentation": "voce înaltă și pian"
+    },
+    {
+      "composer": "Sandu Albu",
+      "composer_lifespan": "1897–1978",
+      "title": "Stelele-n cer",
+      "musical_form": "lied",
+      "instrumentation": "voce înaltă și pian"
+    },
+    {
+      "composer": "Sandu Albu",
+      "composer_lifespan": "1897–1978",
+      "title": "Dintre sute de catarge",
+      "musical_form": "lied",
+      "instrumentation": "voce înaltă și pian"
+    },
+    {
+      "composer": "Sandu Albu",
+      "composer_lifespan": "1897–1978",
+      "title": "Din noaptea...",
+      "musical_form": "lied",
+      "instrumentation": "voce înaltă și pian"
+    },
+    {
+      "composer": "Sandu Albu",
+      "composer_lifespan": "1897–1978",
+      "title": "În ochii tăi",
+      "musical_form": "lied",
+      "instrumentation": "voce înaltă și pian"
+    },
+    {
+      "composer": "George Balint",
+      "composer_lifespan": "n. 1961",
+      "title": "Numai poetul",
+      "musical_form": "lied",
+      "instrumentation": "voce și pian"
+    },
+    {
+      "composer": "George Balint",
+      "composer_lifespan": "n. 1961",
+      "title": "Se bate miezul nopții...",
+      "musical_form": "lied",
+      "instrumentation": "voce și pian"
+    },
+    {
+      "composer": "Pascal Bentoiu",
+      "composer_lifespan": "n. 1927",
+      "title": "Eminesciana II, op. 8 (Sonete)",
+      "musical_form": "triptic de lieduri",
+      "instrumentation": "soprană și pian"
+    },
+    {
+      "composer": "Nicolae Coman",
+      "composer_lifespan": "n. 1936",
+      "title": "Trecut-au anii",
+      "musical_form": "lied",
+      "instrumentation": "voce și pian"
+    },
+    {
+      "composer": "Nicolae Coman",
+      "composer_lifespan": "n. 1936",
+      "title": "Și dacă...",
+      "musical_form": "lied",
+      "instrumentation": "voce și pian"
+    },
+    {
+      "composer": "Felicia Donceanu",
+      "composer_lifespan": "n. 1931",
+      "title": "Cu penetul",
+      "musical_form": "lied",
+      "instrumentation": "voce și pian"
+    },
+    {
+      "composer": "Felicia Donceanu",
+      "composer_lifespan": "n. 1931",
+      "title": "La mijloc de codru des",
+      "musical_form": "lied",
+      "instrumentation": "voce și pian"
+    },
+    {
+      "composer": "Felicia Donceanu",
+      "composer_lifespan": "n. 1931",
+      "title": "Lumineze stelele",
+      "musical_form": "lied",
+      "instrumentation": "voce, trianglu și pian"
+    },
+    {
+      "composer": "Doru Popovici",
+      "composer_lifespan": "n. 1932",
+      "title": "Când însuși glasul",
+      "musical_form": "lied",
+      "instrumentation": "voce înaltă și pian"
+    },
+    {
+      "composer": "Doru Popovici",
+      "composer_lifespan": "n. 1932",
+      "title": "Dintre sute de catarge",
+      "musical_form": "lied",
+      "instrumentation": "voce înaltă și pian"
+    },
+    {
+      "composer": "Doru Popovici",
+      "composer_lifespan": "n. 1932",
+      "title": "Și dacă...",
+      "musical_form": "lied",
+      "instrumentation": "voce înaltă și pian"
+    },
+    {
+      "composer": "Livia Teodorescu-Ciocănea",
+      "composer_lifespan": "n. 1959",
+      "title": "Melancolie",
+      "musical_form": "lied",
+      "instrumentation": "soprană și pian"
+    },
+    {
+      "composer": "Livia Teodorescu-Ciocănea",
+      "composer_lifespan": "n. 1959",
+      "title": "Odă în metru antic",
+      "musical_form": "lied",
+      "instrumentation": "soprană și pian"
+    },
+    {
+      "composer": "Anatol Vieru",
+      "composer_lifespan": "1926–1998",
+      "title": "Peste vârfuri",
+      "musical_form": "lied",
+      "instrumentation": "voce și pian"
+    },
+    {
+      "composer": "Anatol Vieru",
+      "composer_lifespan": "1926–1998",
+      "title": "Cu penetul ca sideful",
+      "musical_form": "lied",
+      "instrumentation": "voce și pian"
+    },
+    {
+      "composer": "Anatol Vieru",
+      "composer_lifespan": "1926–1998",
+      "title": "La mijloc de codru des",
+      "musical_form": "lied",
+      "instrumentation": "voce și pian"
+    },
+    {
+      "composer": "Anatol Vieru",
+      "composer_lifespan": "1926–1998",
+      "title": "Și dacă...",
+      "musical_form": "lied",
+      "instrumentation": "voce și pian"
+    },
+    {
+      "composer": "Ion Vintilă",
+      "composer_lifespan": "1924–1977",
+      "title": "Mai am un singur dor",
+      "musical_form": "lied-madrigal",
+      "instrumentation": "tenor și bariton (a cappella)"
+    }
+  ],
+  "meta": {
+    "title": "Compoziții muzicale pe versurile lui Mihai Eminescu - Free Download",
+    "description": "Lieduri, romanțe, valsuri și piese corale compuse de compozitori români pe versurile lui Mihai Eminescu – compozitor, titlul piesei, forma muzicală și instrumentația. Contains 44 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Compoziții muzicale pe versurile lui Mihai Eminescu | ListBase",
+    "seo_description": "Download Compoziții muzicale pe versurile lui Mihai Eminescu — 44 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 44 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ro.wikipedia.org/wiki/Listă_de_compoziții_pe_versurile_lui_Mihai_Eminescu"
+    ]
+  }
+}
