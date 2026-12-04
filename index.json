@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-04T02:19:43.291Z",
-  "total_datasets": 558,
-  "total_records": 171975,
+  "generated": "2026-12-04T02:19:54.061Z",
+  "total_datasets": 559,
+  "total_records": 171994,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "economy",
@@ -493,6 +493,31 @@
         "xlsx": {
           "name": "ro-premiile-gopo-cel-mai-bun-film_RO.xlsx",
           "size": 12725
+        }
+      }
+    },
+    {
+      "id": "ro-premiul-uniunii-scriitorilor-dramaturgie",
+      "name": "Premiul Uniunii Scriitorilor din România pentru dramaturgie — laureați (1997–2024)",
+      "category": "culture",
+      "record_count": 19,
+      "columns": [
+        "year",
+        "author",
+        "work",
+        "publisher"
+      ],
+      "source": "https://ro.wikipedia.org/wiki/Lista_premiilor_Uniunii_Scriitorilor_din_România_pentru_Dramaturgie",
+      "updated": "2026-12",
+      "size": 5450,
+      "files": {
+        "csv": {
+          "name": "ro-premiul-uniunii-scriitorilor-dramaturgie_RO.csv",
+          "size": 1929
+        },
+        "xlsx": {
+          "name": "ro-premiul-uniunii-scriitorilor-dramaturgie_RO.xlsx",
+          "size": 7952
         }
       }
     },
