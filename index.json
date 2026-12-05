@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-05T02:20:34.883Z",
-  "total_datasets": 561,
-  "total_records": 172046,
+  "generated": "2026-12-05T02:20:46.052Z",
+  "total_datasets": 562,
+  "total_records": 172081,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "history",
@@ -6508,6 +6508,34 @@
         "xlsx": {
           "name": "ro-speranta-de-viata-pe-regiuni-de-dezvoltare_RO.xlsx",
           "size": 7342
+        }
+      }
+    },
+    {
+      "id": "ro-speranta-de-viata-pe-sexe-serie-istorica",
+      "name": "Speranța de viață la naștere și la 65 de ani în România, pe sexe (1990–2024)",
+      "category": "health",
+      "record_count": 35,
+      "columns": [
+        "year",
+        "life_expectancy_at_birth_total",
+        "life_expectancy_at_birth_men",
+        "life_expectancy_at_birth_women",
+        "life_expectancy_at_65_total",
+        "life_expectancy_at_65_men",
+        "life_expectancy_at_65_women"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/demo_mlexpec/default/table",
+      "updated": "2026-12",
+      "size": 12763,
+      "files": {
+        "csv": {
+          "name": "ro-speranta-de-viata-pe-sexe-serie-istorica_RO.csv",
+          "size": 1883
+        },
+        "xlsx": {
+          "name": "ro-speranta-de-viata-pe-sexe-serie-istorica_RO.xlsx",
+          "size": 8080
         }
       }
     },
