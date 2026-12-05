@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-04T02:19:54.061Z",
-  "total_datasets": 559,
-  "total_records": 171994,
+  "generated": "2026-12-05T02:20:22.247Z",
+  "total_datasets": 560,
+  "total_records": 172020,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "education",
@@ -677,6 +677,39 @@
         "xlsx": {
           "name": "ro-indicatori-macroeconomici-1980-2025_RO.xlsx",
           "size": 9174
+        }
+      }
+    },
+    {
+      "id": "ro-inflatia-ipca-pe-grupe-de-bunuri-si-servicii",
+      "name": "Inflația anuală (IAPC) în România pe grupe de bunuri și servicii",
+      "category": "economy",
+      "record_count": 26,
+      "columns": [
+        "year",
+        "all_items",
+        "food_non_alcoholic_beverages",
+        "alcohol_tobacco",
+        "clothing_footwear",
+        "housing_water_energy",
+        "health",
+        "transport",
+        "communications",
+        "recreation_culture",
+        "education",
+        "restaurants_hotels"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_aind/default/table",
+      "updated": "2026-12",
+      "size": 12484,
+      "files": {
+        "csv": {
+          "name": "ro-inflatia-ipca-pe-grupe-de-bunuri-si-servicii_RO.csv",
+          "size": 2150
+        },
+        "xlsx": {
+          "name": "ro-inflatia-ipca-pe-grupe-de-bunuri-si-servicii_RO.xlsx",
+          "size": 8449
         }
       }
     },
