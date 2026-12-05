@@ -1,0 +1,419 @@
+{
+  "id": "ro-productia-de-fructe-pe-specii",
+  "name": "Producția de fructe a României pe specii (pruni, meri, cireși, nuci etc.) (2000–2025)",
+  "title": "Producția de fructe a României pe specii (pruni, meri, cireși, nuci etc.) (2000–2025)",
+  "description": "Producția recoltată de fructe în România, în mii de tone, pe specii — prune, mere, pere, vișine, cireșe, caise, piersici, nuci, căpșuni și struguri — pe ani, conform statisticilor agricole Eurostat.",
+  "category": "agriculture",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/apro_cpsh1/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/apro_cpsh1/default/table",
+  "updated": "2026-12",
+  "record_count": 26,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "plums_thousand_t",
+      "label": "Plums Thousand T",
+      "type": "number"
+    },
+    {
+      "key": "apples_thousand_t",
+      "label": "Apples Thousand T",
+      "type": "number"
+    },
+    {
+      "key": "pears_thousand_t",
+      "label": "Pears Thousand T",
+      "type": "number"
+    },
+    {
+      "key": "sour_cherries_thousand_t",
+      "label": "Sour Cherries Thousand T",
+      "type": "number"
+    },
+    {
+      "key": "sweet_cherries_thousand_t",
+      "label": "Sweet Cherries Thousand T",
+      "type": "number"
+    },
+    {
+      "key": "apricots_thousand_t",
+      "label": "Apricots Thousand T",
+      "type": "number"
+    },
+    {
+      "key": "peaches_thousand_t",
+      "label": "Peaches Thousand T",
+      "type": "number"
+    },
+    {
+      "key": "walnuts_thousand_t",
+      "label": "Walnuts Thousand T",
+      "type": "number"
+    },
+    {
+      "key": "strawberries_thousand_t",
+      "label": "Strawberries Thousand T",
+      "type": "number"
+    },
+    {
+      "key": "grapes_thousand_t",
+      "label": "Grapes Thousand T",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2000,
+      "plums_thousand_t": 540.45,
+      "apples_thousand_t": 481.18,
+      "pears_thousand_t": 68.09,
+      "sour_cherries_thousand_t": 33.5,
+      "sweet_cherries_thousand_t": 37.77,
+      "apricots_thousand_t": 26.89,
+      "peaches_thousand_t": 18.06,
+      "walnuts_thousand_t": 29.56,
+      "strawberries_thousand_t": 11.54,
+      "grapes_thousand_t": 1290.7
+    },
+    {
+      "year": 2001,
+      "plums_thousand_t": 547.99,
+      "apples_thousand_t": 498.36,
+      "pears_thousand_t": 69.02,
+      "sour_cherries_thousand_t": 41.7,
+      "sweet_cherries_thousand_t": 47.02,
+      "apricots_thousand_t": 26.81,
+      "peaches_thousand_t": 16.42,
+      "walnuts_thousand_t": 32,
+      "strawberries_thousand_t": 18.27,
+      "grapes_thousand_t": 1117.11
+    },
+    {
+      "year": 2002,
+      "plums_thousand_t": 211.46,
+      "apples_thousand_t": 482.41,
+      "pears_thousand_t": 65.52,
+      "sour_cherries_thousand_t": 30.02,
+      "sweet_cherries_thousand_t": 33.85,
+      "apricots_thousand_t": 16.75,
+      "peaches_thousand_t": 12.7,
+      "walnuts_thousand_t": 35.58,
+      "strawberries_thousand_t": 16.9,
+      "grapes_thousand_t": 1072.12
+    },
+    {
+      "year": 2003,
+      "plums_thousand_t": 900.47,
+      "apples_thousand_t": 802.02,
+      "pears_thousand_t": 101.22,
+      "sour_cherries_thousand_t": 45.14,
+      "sweet_cherries_thousand_t": 50.9,
+      "apricots_thousand_t": 41.09,
+      "peaches_thousand_t": 17.67,
+      "walnuts_thousand_t": 48.87,
+      "strawberries_thousand_t": 14.92,
+      "grapes_thousand_t": 1072.47
+    },
+    {
+      "year": 2004,
+      "plums_thousand_t": 475.77,
+      "apples_thousand_t": 1097.84,
+      "pears_thousand_t": 45.93,
+      "sour_cherries_thousand_t": 23.96,
+      "sweet_cherries_thousand_t": 27.02,
+      "apricots_thousand_t": 20.65,
+      "peaches_thousand_t": 17.4,
+      "walnuts_thousand_t": 15.61,
+      "strawberries_thousand_t": 14.53,
+      "grapes_thousand_t": 1230.4
+    },
+    {
+      "year": 2005,
+      "plums_thousand_t": 572.86,
+      "apples_thousand_t": 611.2,
+      "pears_thousand_t": 81.89,
+      "sour_cherries_thousand_t": 49.2,
+      "sweet_cherries_thousand_t": 55.48,
+      "apricots_thousand_t": 43.15,
+      "peaches_thousand_t": 28.03,
+      "walnuts_thousand_t": 38.17,
+      "strawberries_thousand_t": 18.02,
+      "grapes_thousand_t": 496.1
+    },
+    {
+      "year": 2006,
+      "plums_thousand_t": 576,
+      "apples_thousand_t": 579.45,
+      "pears_thousand_t": 60.06,
+      "sour_cherries_thousand_t": 47.85,
+      "sweet_cherries_thousand_t": 53.96,
+      "apricots_thousand_t": 36.82,
+      "peaches_thousand_t": 16.88,
+      "walnuts_thousand_t": 35.02,
+      "strawberries_thousand_t": 21.26,
+      "grapes_thousand_t": 893.54
+    },
+    {
+      "year": 2007,
+      "plums_thousand_t": 370.64,
+      "apples_thousand_t": 472,
+      "pears_thousand_t": 61.93,
+      "sour_cherries_thousand_t": 30.48,
+      "sweet_cherries_thousand_t": 34.37,
+      "apricots_thousand_t": 26.85,
+      "peaches_thousand_t": 16.39,
+      "walnuts_thousand_t": 24.45,
+      "strawberries_thousand_t": 16.45,
+      "grapes_thousand_t": 866.46
+    },
+    {
+      "year": 2008,
+      "plums_thousand_t": 472.17,
+      "apples_thousand_t": 455.85,
+      "pears_thousand_t": 51.65,
+      "sour_cherries_thousand_t": 31.26,
+      "sweet_cherries_thousand_t": 35.25,
+      "apricots_thousand_t": 31.04,
+      "peaches_thousand_t": 16.13,
+      "walnuts_thousand_t": 31.25,
+      "strawberries_thousand_t": 21.1,
+      "grapes_thousand_t": 979.27
+    },
+    {
+      "year": 2009,
+      "plums_thousand_t": 529.45,
+      "apples_thousand_t": 513.63,
+      "pears_thousand_t": 65.08,
+      "sour_cherries_thousand_t": 31.22,
+      "sweet_cherries_thousand_t": 35.2,
+      "apricots_thousand_t": 31.32,
+      "peaches_thousand_t": 16.23,
+      "walnuts_thousand_t": 37.09,
+      "strawberries_thousand_t": 21.85,
+      "grapes_thousand_t": 983.17
+    },
+    {
+      "year": 2010,
+      "plums_thousand_t": 615.7,
+      "apples_thousand_t": 543.78,
+      "pears_thousand_t": 57.83,
+      "sour_cherries_thousand_t": 35.74,
+      "sweet_cherries_thousand_t": 32.08,
+      "apricots_thousand_t": 22.3,
+      "peaches_thousand_t": 10.57,
+      "walnuts_thousand_t": 32.41,
+      "strawberries_thousand_t": 21.31,
+      "grapes_thousand_t": 734.6
+    },
+    {
+      "year": 2011,
+      "plums_thousand_t": 563.68,
+      "apples_thousand_t": 611.25,
+      "pears_thousand_t": 64.38,
+      "sour_cherries_thousand_t": 37.1,
+      "sweet_cherries_thousand_t": 42.25,
+      "apricots_thousand_t": 32.32,
+      "peaches_thousand_t": 20.88,
+      "walnuts_thousand_t": 33.06,
+      "strawberries_thousand_t": 18.82,
+      "grapes_thousand_t": 873.91
+    },
+    {
+      "year": 2012,
+      "plums_thousand_t": 412.97,
+      "apples_thousand_t": 453.78,
+      "pears_thousand_t": 51.74,
+      "sour_cherries_thousand_t": 31.82,
+      "sweet_cherries_thousand_t": 36.1,
+      "apricots_thousand_t": 27.82,
+      "peaches_thousand_t": 16.43,
+      "walnuts_thousand_t": 28.39,
+      "strawberries_thousand_t": 15.64,
+      "grapes_thousand_t": 742.07
+    },
+    {
+      "year": 2013,
+      "plums_thousand_t": 501.03,
+      "apples_thousand_t": 502.95,
+      "pears_thousand_t": 64.04,
+      "sour_cherries_thousand_t": 37.45,
+      "sweet_cherries_thousand_t": 39.92,
+      "apricots_thousand_t": 27.01,
+      "peaches_thousand_t": 17.99,
+      "walnuts_thousand_t": 29.57,
+      "strawberries_thousand_t": 23.09,
+      "grapes_thousand_t": 988.13
+    },
+    {
+      "year": 2014,
+      "plums_thousand_t": 484.34,
+      "apples_thousand_t": 502.44,
+      "pears_thousand_t": 58.51,
+      "sour_cherries_thousand_t": 36.95,
+      "sweet_cherries_thousand_t": 42.77,
+      "apricots_thousand_t": 42.29,
+      "peaches_thousand_t": 23.34,
+      "walnuts_thousand_t": 29.37,
+      "strawberries_thousand_t": 21.79,
+      "grapes_thousand_t": 779.77
+    },
+    {
+      "year": 2015,
+      "plums_thousand_t": 485.74,
+      "apples_thousand_t": 465.47,
+      "pears_thousand_t": 42.61,
+      "sour_cherries_thousand_t": 33.87,
+      "sweet_cherries_thousand_t": 38.49,
+      "apricots_thousand_t": 29.71,
+      "peaches_thousand_t": 20.88,
+      "walnuts_thousand_t": 31.32,
+      "strawberries_thousand_t": 21.5,
+      "grapes_thousand_t": 794.94
+    },
+    {
+      "year": 2016,
+      "plums_thousand_t": 502.2,
+      "apples_thousand_t": 456.9,
+      "pears_thousand_t": 49.8,
+      "sour_cherries_thousand_t": 32,
+      "sweet_cherries_thousand_t": 38.72,
+      "apricots_thousand_t": 29.47,
+      "peaches_thousand_t": 22.44,
+      "walnuts_thousand_t": 31.94,
+      "strawberries_thousand_t": 22.94,
+      "grapes_thousand_t": 733.11
+    },
+    {
+      "year": 2017,
+      "plums_thousand_t": 434.39,
+      "apples_thousand_t": 339.57,
+      "pears_thousand_t": 46.04,
+      "sour_cherries_thousand_t": 25.76,
+      "sweet_cherries_thousand_t": 29.73,
+      "apricots_thousand_t": 32.64,
+      "peaches_thousand_t": 18.15,
+      "walnuts_thousand_t": 43.72,
+      "strawberries_thousand_t": 26.99,
+      "grapes_thousand_t": 1063.34
+    },
+    {
+      "year": 2018,
+      "plums_thousand_t": 830.06,
+      "apples_thousand_t": 634.77,
+      "pears_thousand_t": 57.16,
+      "sour_cherries_thousand_t": 37.97,
+      "sweet_cherries_thousand_t": 49.1,
+      "apricots_thousand_t": 34.43,
+      "peaches_thousand_t": 21.75,
+      "walnuts_thousand_t": 54,
+      "strawberries_thousand_t": 26.08,
+      "grapes_thousand_t": 1140.57
+    },
+    {
+      "year": 2019,
+      "plums_thousand_t": 692.67,
+      "apples_thousand_t": 492.7,
+      "pears_thousand_t": 46.16,
+      "sour_cherries_thousand_t": 34.31,
+      "sweet_cherries_thousand_t": 39.14,
+      "apricots_thousand_t": 29.42,
+      "peaches_thousand_t": 17.19,
+      "walnuts_thousand_t": 49.58,
+      "strawberries_thousand_t": 22.62,
+      "grapes_thousand_t": 973.99
+    },
+    {
+      "year": 2020,
+      "plums_thousand_t": 757.88,
+      "apples_thousand_t": 537.47,
+      "pears_thousand_t": 46.64,
+      "sour_cherries_thousand_t": 33.46,
+      "sweet_cherries_thousand_t": 37.64,
+      "apricots_thousand_t": 26.77,
+      "peaches_thousand_t": 15.47,
+      "walnuts_thousand_t": 48.35,
+      "strawberries_thousand_t": 22.96,
+      "grapes_thousand_t": 932.77
+    },
+    {
+      "year": 2021,
+      "plums_thousand_t": 807.17,
+      "apples_thousand_t": 593.7,
+      "pears_thousand_t": 49.46,
+      "sour_cherries_thousand_t": 34.26,
+      "sweet_cherries_thousand_t": 40.67,
+      "apricots_thousand_t": 26.84,
+      "peaches_thousand_t": 13.56,
+      "walnuts_thousand_t": 54.25,
+      "strawberries_thousand_t": 18.43,
+      "grapes_thousand_t": 1005.28
+    },
+    {
+      "year": 2022,
+      "plums_thousand_t": 665.73,
+      "apples_thousand_t": 543.38,
+      "pears_thousand_t": 42.32,
+      "sour_cherries_thousand_t": 28.97,
+      "sweet_cherries_thousand_t": 34.32,
+      "apricots_thousand_t": 23.5,
+      "peaches_thousand_t": 11.86,
+      "walnuts_thousand_t": 53.4,
+      "strawberries_thousand_t": 17.6,
+      "grapes_thousand_t": 804.8
+    },
+    {
+      "year": 2023,
+      "plums_thousand_t": 645.09,
+      "apples_thousand_t": 534.14,
+      "pears_thousand_t": 41.65,
+      "sour_cherries_thousand_t": 29,
+      "sweet_cherries_thousand_t": 36.56,
+      "apricots_thousand_t": 24.55,
+      "peaches_thousand_t": 11.39,
+      "walnuts_thousand_t": 58.09,
+      "strawberries_thousand_t": 20.64,
+      "grapes_thousand_t": 801.1
+    },
+    {
+      "year": 2024,
+      "plums_thousand_t": 602.57,
+      "apples_thousand_t": 487.14,
+      "pears_thousand_t": 39.28,
+      "sour_cherries_thousand_t": 26.63,
+      "sweet_cherries_thousand_t": 34.38,
+      "apricots_thousand_t": 22.91,
+      "peaches_thousand_t": 10.88,
+      "walnuts_thousand_t": 52.7,
+      "strawberries_thousand_t": 18.42,
+      "grapes_thousand_t": 704.16
+    },
+    {
+      "year": 2025,
+      "plums_thousand_t": 556.06,
+      "apples_thousand_t": 437.79,
+      "pears_thousand_t": 36.66,
+      "sour_cherries_thousand_t": 28.85,
+      "sweet_cherries_thousand_t": 30.81,
+      "apricots_thousand_t": 21,
+      "peaches_thousand_t": 9.77,
+      "walnuts_thousand_t": 57.2,
+      "strawberries_thousand_t": 17.97,
+      "grapes_thousand_t": 805.11
+    }
+  ],
+  "meta": {
+    "title": "Producția de fructe a României pe specii (pruni, meri, cireși, nuci etc.) (2000–2025) - Free Download",
+    "description": "Producția recoltată de fructe în România, în mii de tone, pe specii — prune, mere, pere, vișine, cireșe, caise, piersici, nuci, căpșuni și struguri — pe ani, conform statisticilor agricole Eurostat. Contains 26 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Producția de fructe a României pe specii (pruni, meri, cireși, nuci etc.) (2000–2025) | ListBase",
+    "seo_description": "Download Producția de fructe a României pe specii (pruni, meri, cireși, nuci etc.) (2000–2025) — 26 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 26 records / 11 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/apro_cpsh1/default/table"
+    ]
+  }
+}

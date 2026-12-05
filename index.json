@@ -1,12 +1,12 @@
 {
   "lang": "ro",
-  "generated": "2026-12-05T02:20:22.247Z",
-  "total_datasets": 560,
-  "total_records": 172020,
+  "generated": "2026-12-05T02:20:34.883Z",
+  "total_datasets": 561,
+  "total_records": 172046,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "culture",
@@ -212,6 +212,38 @@
         "xlsx": {
           "name": "ro-podgorii-centre-viticole_RO.xlsx",
           "size": 11841
+        }
+      }
+    },
+    {
+      "id": "ro-productia-de-fructe-pe-specii",
+      "name": "Producția de fructe a României pe specii (pruni, meri, cireși, nuci etc.) (2000–2025)",
+      "category": "agriculture",
+      "record_count": 26,
+      "columns": [
+        "year",
+        "plums_thousand_t",
+        "apples_thousand_t",
+        "pears_thousand_t",
+        "sour_cherries_thousand_t",
+        "sweet_cherries_thousand_t",
+        "apricots_thousand_t",
+        "peaches_thousand_t",
+        "walnuts_thousand_t",
+        "strawberries_thousand_t",
+        "grapes_thousand_t"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/apro_cpsh1/default/table",
+      "updated": "2026-12",
+      "size": 13238,
+      "files": {
+        "csv": {
+          "name": "ro-productia-de-fructe-pe-specii_RO.csv",
+          "size": 2528
+        },
+        "xlsx": {
+          "name": "ro-productia-de-fructe-pe-specii_RO.xlsx",
+          "size": 8714
         }
       }
     },
