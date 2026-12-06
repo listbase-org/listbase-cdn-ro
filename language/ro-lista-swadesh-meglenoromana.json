@@ -1,0 +1,1402 @@
+{
+  "id": "ro-lista-swadesh-meglenoromana",
+  "name": "Lista Swadesh a limbii meglenoromâne (cu etimologii)",
+  "title": "Lista Swadesh a limbii meglenoromâne (cu etimologii)",
+  "description": "Lista Swadesh a cuvintelor de bază în meglenoromână, cu echivalentul în limba română și cuvântul sursă (latin, slav, grecesc, turcesc etc.), după Wikipedia în limba română.",
+  "category": "language",
+  "source": "https://ro.wikipedia.org/wiki/Lista_Swadesh_a_limbii_meglenoromâne",
+  "source_url": "https://ro.wikipedia.org/wiki/Lista_Swadesh_a_limbii_meglenoromâne",
+  "updated": "2026-12",
+  "record_count": 226,
+  "columns": [
+    {
+      "key": "no",
+      "label": "No",
+      "type": "number"
+    },
+    {
+      "key": "romanian",
+      "label": "Romanian",
+      "type": "string"
+    },
+    {
+      "key": "megleno_romanian",
+      "label": "Megleno Romanian",
+      "type": "string"
+    },
+    {
+      "key": "etymon",
+      "label": "Etymon",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "no": 1,
+      "romanian": "eu",
+      "megleno_romanian": "i̯o",
+      "etymon": "Lat. eo"
+    },
+    {
+      "no": 2,
+      "romanian": "tu",
+      "megleno_romanian": "tu",
+      "etymon": "Lat. tu"
+    },
+    {
+      "no": 3,
+      "romanian": "el",
+      "megleno_romanian": "i̯el",
+      "etymon": "Lat. *illus"
+    },
+    {
+      "no": 4,
+      "romanian": "noi",
+      "megleno_romanian": "noi̯",
+      "etymon": "Lat. nos"
+    },
+    {
+      "no": 5,
+      "romanian": "voi",
+      "megleno_romanian": "voi̯",
+      "etymon": "Lat. vos"
+    },
+    {
+      "no": 6,
+      "romanian": "ei",
+      "megleno_romanian": "i̯el'",
+      "etymon": "Lat. *illi"
+    },
+    {
+      "no": 7,
+      "romanian": "acest(a)",
+      "megleno_romanian": "tsist(a)",
+      "etymon": "Lat. *eccum istum"
+    },
+    {
+      "no": 8,
+      "romanian": "acel(a)",
+      "megleno_romanian": "tsel(a)",
+      "etymon": "Lat. *ecce illum sau *eccum illum"
+    },
+    {
+      "no": 9,
+      "romanian": "aici",
+      "megleno_romanian": "u̯a",
+      "etymon": "Lat. *ad hicce"
+    },
+    {
+      "no": 9,
+      "romanian": "încoace",
+      "megleno_romanian": "ạncǫ, ancoatsi",
+      "etymon": "Lat. in-eccu(m)-hocce"
+    },
+    {
+      "no": 10,
+      "romanian": "acolo",
+      "megleno_romanian": "cola",
+      "etymon": "Lat. *eccum illoc"
+    },
+    {
+      "no": 10,
+      "romanian": "încolo",
+      "megleno_romanian": "ạncolo",
+      "etymon": "în/an + colo"
+    },
+    {
+      "no": 11,
+      "romanian": "cine",
+      "megleno_romanian": "cari",
+      "etymon": "Lat. qualis"
+    },
+    {
+      "no": 12,
+      "romanian": "ce",
+      "megleno_romanian": "tse, tsi",
+      "etymon": "Lat. quid"
+    },
+    {
+      "no": 13,
+      "romanian": "unde",
+      "megleno_romanian": "i̯undi",
+      "etymon": "Lat. unde"
+    },
+    {
+      "no": 14,
+      "romanian": "când",
+      "megleno_romanian": "cǫn",
+      "etymon": "Lat. quando"
+    },
+    {
+      "no": 15,
+      "romanian": "cum",
+      "megleno_romanian": "cum",
+      "etymon": "Lat. quomo[do]"
+    },
+    {
+      "no": 16,
+      "romanian": "nu",
+      "megleno_romanian": "nu",
+      "etymon": "Lat. non"
+    },
+    {
+      "no": 17,
+      "romanian": "tot",
+      "megleno_romanian": "tot",
+      "etymon": "Lat. totus"
+    },
+    {
+      "no": 18,
+      "romanian": "mulți",
+      "megleno_romanian": "mul'ts",
+      "etymon": "Lat. multi"
+    },
+    {
+      "no": 19,
+      "romanian": "niște",
+      "megleno_romanian": "niști",
+      "etymon": "Lat. nescio quid"
+    },
+    {
+      "no": 20,
+      "romanian": "puțin",
+      "megleno_romanian": "putsǫn",
+      "etymon": "Et. nec."
+    },
+    {
+      "no": 20,
+      "romanian": "puțin",
+      "megleno_romanian": "uneac",
+      "etymon": "< un + leac < Lat. unus + Mac. lĕk"
+    },
+    {
+      "no": 21,
+      "romanian": "alt",
+      "megleno_romanian": "altu",
+      "etymon": "Lat. *altru (= alter)"
+    },
+    {
+      "no": 22,
+      "romanian": "unu",
+      "megleno_romanian": "un",
+      "etymon": "Lat. unus"
+    },
+    {
+      "no": 23,
+      "romanian": "doi",
+      "megleno_romanian": "doi̯",
+      "etymon": "Lat. dui"
+    },
+    {
+      "no": 24,
+      "romanian": "trei",
+      "megleno_romanian": "trei̯",
+      "etymon": "Lat. tres"
+    },
+    {
+      "no": 25,
+      "romanian": "patru",
+      "megleno_romanian": "patru",
+      "etymon": "Lat. quattor"
+    },
+    {
+      "no": 26,
+      "romanian": "cinci",
+      "megleno_romanian": "tsints",
+      "etymon": "Lat. cinque (= quinque)"
+    },
+    {
+      "no": 27,
+      "romanian": "mare (adjectiv)",
+      "megleno_romanian": "mari",
+      "etymon": "Lat. marem"
+    },
+    {
+      "no": 28,
+      "romanian": "lung",
+      "megleno_romanian": "lung",
+      "etymon": "Lat. longus"
+    },
+    {
+      "no": 29,
+      "romanian": "larg",
+      "megleno_romanian": "larg(u)",
+      "etymon": "Lat. largus"
+    },
+    {
+      "no": 30,
+      "romanian": "gros",
+      "megleno_romanian": "gros",
+      "etymon": "Lat. grossum"
+    },
+    {
+      "no": 31,
+      "romanian": "greu",
+      "megleno_romanian": "greu̯",
+      "etymon": "Lat. *grevis (= gravis)"
+    },
+    {
+      "no": 32,
+      "romanian": "mic",
+      "megleno_romanian": "mic",
+      "etymon": "Lat. *miccus"
+    },
+    {
+      "no": 32,
+      "romanian": "mic",
+      "megleno_romanian": "minut",
+      "etymon": "Lat. minutus"
+    },
+    {
+      "no": 34,
+      "romanian": "strâmt",
+      "megleno_romanian": "strimt",
+      "etymon": "Lat. *strinctus (= strictus)"
+    },
+    {
+      "no": 35,
+      "romanian": "subțire",
+      "megleno_romanian": "subtsǫri, suptsǫri, supsǫri",
+      "etymon": "Lat. subtilis"
+    },
+    {
+      "no": 36,
+      "romanian": "femeie",
+      "megleno_romanian": "fămel'ă, fumel'ă",
+      "etymon": "Lat. familia"
+    },
+    {
+      "no": 36,
+      "romanian": "femeie",
+      "megleno_romanian": "mul'ari",
+      "etymon": "Lat. mulier"
+    },
+    {
+      "no": 37,
+      "romanian": "bărbat",
+      "megleno_romanian": "bărbat",
+      "etymon": "Lat. barbatus"
+    },
+    {
+      "no": 37,
+      "romanian": "bărbat",
+      "megleno_romanian": "mascur",
+      "etymon": "Lat. masculus"
+    },
+    {
+      "no": 38,
+      "romanian": "om",
+      "megleno_romanian": "(u̯)om",
+      "etymon": "Lat. homo"
+    },
+    {
+      "no": 39,
+      "romanian": "copil",
+      "megleno_romanian": "cupilaș",
+      "etymon": "cf. Alb. kopil + -aș"
+    },
+    {
+      "no": 39,
+      "romanian": "copil",
+      "megleno_romanian": "fitšor, fitsor (băiat)",
+      "etymon": "Lat. *fetiolus"
+    },
+    {
+      "no": 40,
+      "romanian": "nevastă",
+      "megleno_romanian": "niveastă",
+      "etymon": "Sl. nevĕsta"
+    },
+    {
+      "no": 41,
+      "romanian": "bărbat",
+      "megleno_romanian": "bărbat",
+      "etymon": "Lat. barbatus"
+    },
+    {
+      "no": 41,
+      "romanian": "bărbat",
+      "megleno_romanian": "(u̯)om",
+      "etymon": "Lat. homo"
+    },
+    {
+      "no": 42,
+      "romanian": "mamă",
+      "megleno_romanian": "mamă",
+      "etymon": "Lat. mamma"
+    },
+    {
+      "no": 43,
+      "romanian": "tată",
+      "megleno_romanian": "tată",
+      "etymon": "Lat. tata"
+    },
+    {
+      "no": 45,
+      "romanian": "pește",
+      "megleno_romanian": "peaști, pești",
+      "etymon": "Lat. piscem"
+    },
+    {
+      "no": 47,
+      "romanian": "câine",
+      "megleno_romanian": "cǫini",
+      "etymon": "Lat. canis"
+    },
+    {
+      "no": 48,
+      "romanian": "păduche",
+      "megleno_romanian": "piducl'u",
+      "etymon": "Lat. peduclus"
+    },
+    {
+      "no": 49,
+      "romanian": "șarpe",
+      "megleno_romanian": "șarpi",
+      "etymon": "Lat. serpes (= serpens)"
+    },
+    {
+      "no": 50,
+      "romanian": "vierme",
+      "megleno_romanian": "ghermi, varmi",
+      "etymon": "Lat. vermis"
+    },
+    {
+      "no": 51,
+      "romanian": "pom",
+      "megleno_romanian": "pom",
+      "etymon": "Lat. pomus"
+    },
+    {
+      "no": 52,
+      "romanian": "pădure",
+      "megleno_romanian": "păduri",
+      "etymon": "Lat. padulem (= paludem)"
+    },
+    {
+      "no": 53,
+      "romanian": "băț",
+      "megleno_romanian": "virdzeau̯ă",
+      "etymon": "Lat. *virgella (= virgula)"
+    },
+    {
+      "no": 54,
+      "romanian": "fruct",
+      "megleno_romanian": "plod",
+      "etymon": "Mac. plod"
+    },
+    {
+      "no": 55,
+      "romanian": "sămânță",
+      "megleno_romanian": "simintsă",
+      "etymon": "Lat. *sementia"
+    },
+    {
+      "no": 56,
+      "romanian": "frunză",
+      "megleno_romanian": "frunză",
+      "etymon": "Lat. frondia"
+    },
+    {
+      "no": 57,
+      "romanian": "rădăcină",
+      "megleno_romanian": "corin",
+      "etymon": "Mac. koren"
+    },
+    {
+      "no": 59,
+      "romanian": "floare",
+      "megleno_romanian": "floari, chitcă",
+      "etymon": "Lat. florem"
+    },
+    {
+      "no": 60,
+      "romanian": "iarbă",
+      "megleno_romanian": "i̯arbă",
+      "etymon": "Lat. herba"
+    },
+    {
+      "no": 61,
+      "romanian": "funie",
+      "megleno_romanian": "funi, fuńă",
+      "etymon": "Lat. funis"
+    },
+    {
+      "no": 61,
+      "romanian": "funie",
+      "megleno_romanian": "fortumă",
+      "etymon": "Mac. fortoma"
+    },
+    {
+      "no": 62,
+      "romanian": "piele",
+      "megleno_romanian": "chiali(e)",
+      "etymon": "Lat. pellem"
+    },
+    {
+      "no": 62,
+      "romanian": "piele",
+      "megleno_romanian": "coajă",
+      "etymon": "Sl. koža"
+    },
+    {
+      "no": 63,
+      "romanian": "carne",
+      "megleno_romanian": "carni",
+      "etymon": "Lat. carnem"
+    },
+    {
+      "no": 64,
+      "romanian": "sânge",
+      "megleno_romanian": "sǫnzi, sǫndz",
+      "etymon": "Lat. *sanguem (= sanguinem)"
+    },
+    {
+      "no": 65,
+      "romanian": "os",
+      "megleno_romanian": "u̯os",
+      "etymon": "Lat. ossum"
+    },
+    {
+      "no": 66,
+      "romanian": "grăsime",
+      "megleno_romanian": "grăsimi",
+      "etymon": "< gras + -ime < Lat. grassus"
+    },
+    {
+      "no": 67,
+      "romanian": "ou",
+      "megleno_romanian": "u̯ou̯",
+      "etymon": "Lat. ovum"
+    },
+    {
+      "no": 68,
+      "romanian": "corn",
+      "megleno_romanian": "corn",
+      "etymon": "Lat. cornu"
+    },
+    {
+      "no": 69,
+      "romanian": "coadă",
+      "megleno_romanian": "coadă",
+      "etymon": "Lat. coda (= cauda)"
+    },
+    {
+      "no": 70,
+      "romanian": "pană",
+      "megleno_romanian": "peană",
+      "etymon": "Lat. pinna"
+    },
+    {
+      "no": 71,
+      "romanian": "păr (de pe cap)",
+      "megleno_romanian": "per",
+      "etymon": "Lat. pilus"
+    },
+    {
+      "no": 72,
+      "romanian": "cap",
+      "megleno_romanian": "cap, cǫp",
+      "etymon": "Lat. capum (= caput)"
+    },
+    {
+      "no": 73,
+      "romanian": "ureche",
+      "megleno_romanian": "ure(a)cl'ă",
+      "etymon": "Lat. oricla (= auricula)"
+    },
+    {
+      "no": 74,
+      "romanian": "ochi",
+      "megleno_romanian": "(u̯)ocl'u",
+      "etymon": "Lat. oclus"
+    },
+    {
+      "no": 75,
+      "romanian": "nas",
+      "megleno_romanian": "nas",
+      "etymon": "Lat. nasus"
+    },
+    {
+      "no": 76,
+      "romanian": "gură",
+      "megleno_romanian": "gură",
+      "etymon": "Lat. gula"
+    },
+    {
+      "no": 76,
+      "romanian": "gură",
+      "megleno_romanian": "rost",
+      "etymon": "Lat. rostrum"
+    },
+    {
+      "no": 77,
+      "romanian": "dinte",
+      "megleno_romanian": "dinti",
+      "etymon": "Lat. dentem"
+    },
+    {
+      "no": 77,
+      "romanian": "măsea",
+      "megleno_romanian": "măseau̯ă",
+      "etymon": "Lat. maxilla"
+    },
+    {
+      "no": 78,
+      "romanian": "limbă",
+      "megleno_romanian": "limbă",
+      "etymon": "Lat. lingua"
+    },
+    {
+      "no": 79,
+      "romanian": "unghie",
+      "megleno_romanian": "ungl'ă",
+      "etymon": "Lat. ungula"
+    },
+    {
+      "no": 80,
+      "romanian": "laba piciorului",
+      "megleno_romanian": "pitšor",
+      "etymon": "Lat. petiolus"
+    },
+    {
+      "no": 81,
+      "romanian": "picior",
+      "megleno_romanian": "pitšor",
+      "etymon": "Lat. petiolus"
+    },
+    {
+      "no": 82,
+      "romanian": "genunchi",
+      "megleno_romanian": "zinucl'u, zenucl'u",
+      "etymon": "Lat. genuclum"
+    },
+    {
+      "no": 83,
+      "romanian": "mână",
+      "megleno_romanian": "mǫnă",
+      "etymon": "Lat. manus"
+    },
+    {
+      "no": 84,
+      "romanian": "aripă",
+      "megleno_romanian": "(i̯)aripă, reapă",
+      "etymon": "Lat. alipes"
+    },
+    {
+      "no": 85,
+      "romanian": "burtă",
+      "megleno_romanian": "foali, foale",
+      "etymon": "Lat. follis"
+    },
+    {
+      "no": 86,
+      "romanian": "mațe",
+      "megleno_romanian": "matsi",
+      "etymon": "Lat. matia"
+    },
+    {
+      "no": 87,
+      "romanian": "gât",
+      "megleno_romanian": "gușă",
+      "etymon": "Lat. *gusia < geusiae"
+    },
+    {
+      "no": 88,
+      "romanian": "spate",
+      "megleno_romanian": "spată",
+      "etymon": "Lat. spatha"
+    },
+    {
+      "no": 88,
+      "romanian": "spate",
+      "megleno_romanian": "gorb",
+      "etymon": "Mac. grăb"
+    },
+    {
+      "no": 89,
+      "romanian": "piept",
+      "megleno_romanian": "chi̯ept",
+      "etymon": "Lat. pectus"
+    },
+    {
+      "no": 90,
+      "romanian": "inimă",
+      "megleno_romanian": "ińamă, inimă",
+      "etymon": "Lat. anima"
+    },
+    {
+      "no": 91,
+      "romanian": "ficat",
+      "megleno_romanian": "drob",
+      "etymon": "Mac. drob"
+    },
+    {
+      "no": 92,
+      "romanian": "a bea",
+      "megleno_romanian": "beau̯, bęu",
+      "etymon": "Lat. bibo, -ere"
+    },
+    {
+      "no": 93,
+      "romanian": "a mânca",
+      "megleno_romanian": "mănanc, m(ăn)ǫnc",
+      "etymon": "Lat. *manuco, -are (= manduco, -are)"
+    },
+    {
+      "no": 94,
+      "romanian": "a mușca",
+      "megleno_romanian": "mutšcu",
+      "etymon": "Et. nec."
+    },
+    {
+      "no": 95,
+      "romanian": "a suge",
+      "megleno_romanian": "sug",
+      "etymon": "Lat. sugo, sugo, -ere"
+    },
+    {
+      "no": 96,
+      "romanian": "a scuipa",
+      "megleno_romanian": "scup, scupes",
+      "etymon": "Lat. *scupo, -ire"
+    },
+    {
+      "no": 97,
+      "romanian": "a voma",
+      "megleno_romanian": "vom",
+      "etymon": "Lat. vomo, -ere"
+    },
+    {
+      "no": 98,
+      "romanian": "a sufla",
+      "megleno_romanian": "suflu",
+      "etymon": "Lat. sufflo, -are"
+    },
+    {
+      "no": 100,
+      "romanian": "a râde",
+      "megleno_romanian": "rǫd",
+      "etymon": "Lat. rideo, -ere"
+    },
+    {
+      "no": 101,
+      "romanian": "a vedea",
+      "megleno_romanian": "ved",
+      "etymon": "Lat. video, -ere"
+    },
+    {
+      "no": 102,
+      "romanian": "a auzi",
+      "megleno_romanian": "ud, ut",
+      "etymon": "Lat. audio, -ire"
+    },
+    {
+      "no": 103,
+      "romanian": "a ști",
+      "megleno_romanian": "știu̯",
+      "etymon": "Lat. scio, -ire"
+    },
+    {
+      "no": 104,
+      "romanian": "a (se) gândi",
+      "megleno_romanian": "misles",
+      "etymon": "Mac. mislja"
+    },
+    {
+      "no": 105,
+      "romanian": "a mirosi",
+      "megleno_romanian": "miruses, mirises",
+      "etymon": "Sl. mirosati"
+    },
+    {
+      "no": 106,
+      "romanian": "a se teme",
+      "megleno_romanian": "mi ạnfric",
+      "etymon": "an + frică < Lat. in + Gr. phrikē"
+    },
+    {
+      "no": 107,
+      "romanian": "a dormi",
+      "megleno_romanian": "dorm",
+      "etymon": "Lat. dormio, -ire"
+    },
+    {
+      "no": 108,
+      "romanian": "a trăi",
+      "megleno_romanian": "trăies",
+      "etymon": "Sl. trajati"
+    },
+    {
+      "no": 108,
+      "romanian": "a trăi",
+      "megleno_romanian": "ghii̯es",
+      "etymon": "< ghiu < Lat. vivus"
+    },
+    {
+      "no": 109,
+      "romanian": "a muri",
+      "megleno_romanian": "mor",
+      "etymon": "Lat. *morio, -ire (= morior)"
+    },
+    {
+      "no": 110,
+      "romanian": "ucide",
+      "megleno_romanian": "utsid",
+      "etymon": "Lat. occido, -ere"
+    },
+    {
+      "no": 110,
+      "romanian": "omorî",
+      "megleno_romanian": "nec",
+      "etymon": "Lat. neco, -are"
+    },
+    {
+      "no": 110,
+      "romanian": "omorî",
+      "megleno_romanian": "vatăm",
+      "etymon": "Lat. victimo, -are"
+    },
+    {
+      "no": 111,
+      "romanian": "a se bate",
+      "megleno_romanian": "mi bat",
+      "etymon": "Lat. batto, -ere (= battuo, -ere)"
+    },
+    {
+      "no": 111,
+      "romanian": "a lupta",
+      "megleno_romanian": "mi buros",
+      "etymon": "Mac. borja se"
+    },
+    {
+      "no": 112,
+      "romanian": "a vâna",
+      "megleno_romanian": "luves",
+      "etymon": "Mac. lov = vânătoare"
+    },
+    {
+      "no": 113,
+      "romanian": "a lovi",
+      "megleno_romanian": "ugudes",
+      "etymon": "Mac. ugadjavam"
+    },
+    {
+      "no": 114,
+      "romanian": "a tăia",
+      "megleno_romanian": "tal'(u)",
+      "etymon": "Lat. *talio, -are"
+    },
+    {
+      "no": 115,
+      "romanian": "a despica",
+      "megleno_romanian": "dispic",
+      "etymon": "Lat. despico, -are"
+    },
+    {
+      "no": 116,
+      "romanian": "a împunge",
+      "megleno_romanian": "pung",
+      "etymon": "Lat. pungo, -ere"
+    },
+    {
+      "no": 117,
+      "romanian": "a zgâria",
+      "megleno_romanian": "zgair",
+      "etymon": "Lat. excoriari"
+    },
+    {
+      "no": 117,
+      "romanian": "a scărpina",
+      "megleno_romanian": "scarpin",
+      "etymon": "Lat. scarpino, -are"
+    },
+    {
+      "no": 118,
+      "romanian": "a săpa",
+      "megleno_romanian": "sap",
+      "etymon": "Lat. sappo, -are"
+    },
+    {
+      "no": 119,
+      "romanian": "a înota",
+      "megleno_romanian": "plivăies",
+      "etymon": "Mac. plivam"
+    },
+    {
+      "no": 120,
+      "romanian": "a zbura",
+      "megleno_romanian": "părăies",
+      "etymon": "Et. nec."
+    },
+    {
+      "no": 121,
+      "romanian": "a umbla",
+      "megleno_romanian": "amnu",
+      "etymon": "Lat. ambulo, -are"
+    },
+    {
+      "no": 122,
+      "romanian": "a veni",
+      "megleno_romanian": "vin",
+      "etymon": "Lat. venio, -ire"
+    },
+    {
+      "no": 123,
+      "romanian": "a se culca",
+      "megleno_romanian": "mi culc",
+      "etymon": "Lat. colloco, -are"
+    },
+    {
+      "no": 123,
+      "romanian": "a sta culcat",
+      "megleno_romanian": "stau̯ culcat",
+      "etymon": "Lat. sto, -are + collocatus"
+    },
+    {
+      "no": 124,
+      "romanian": "a ședea",
+      "megleno_romanian": "șǫd",
+      "etymon": "Lat. sedeo, -ere"
+    },
+    {
+      "no": 125,
+      "romanian": "a sta",
+      "megleno_romanian": "stau̯",
+      "etymon": "Lat. sto, -are"
+    },
+    {
+      "no": 126,
+      "romanian": "a se învârti",
+      "megleno_romanian": "mi ạnvărtes",
+      "etymon": "Sl. vrŭteti"
+    },
+    {
+      "no": 127,
+      "romanian": "a cădea",
+      "megleno_romanian": "cad",
+      "etymon": "Lat. cado, -ere"
+    },
+    {
+      "no": 128,
+      "romanian": "a da",
+      "megleno_romanian": "dau̯",
+      "etymon": "Lat. *dao, -are"
+    },
+    {
+      "no": 129,
+      "romanian": "a ține",
+      "megleno_romanian": "tsǫn",
+      "etymon": "Lat. teneo, -ere"
+    },
+    {
+      "no": 130,
+      "romanian": "a strânge",
+      "megleno_romanian": "string",
+      "etymon": "Lat. stringo, -ere"
+    },
+    {
+      "no": 131,
+      "romanian": "a freca",
+      "megleno_romanian": "frec",
+      "etymon": "Lat. frico, -are"
+    },
+    {
+      "no": 132,
+      "romanian": "a spăla",
+      "megleno_romanian": "spel",
+      "etymon": "Lat. perlavo, -are"
+    },
+    {
+      "no": 133,
+      "romanian": "a șterge",
+      "megleno_romanian": "șterg",
+      "etymon": "Lat. extergo, -ere"
+    },
+    {
+      "no": 134,
+      "romanian": "a trage",
+      "megleno_romanian": "trag, trăgăies",
+      "etymon": "Lat. *trago, -ere (= traho, -ere)"
+    },
+    {
+      "no": 136,
+      "romanian": "a arunca",
+      "megleno_romanian": "runc",
+      "etymon": "Lat. runco, -are sau erunco, -are"
+    },
+    {
+      "no": 137,
+      "romanian": "a lega",
+      "megleno_romanian": "leg",
+      "etymon": "Lat. ligo, -are"
+    },
+    {
+      "no": 138,
+      "romanian": "a coase",
+      "megleno_romanian": "cos",
+      "etymon": "Lat. coso, -ere (= consuo, -ere)"
+    },
+    {
+      "no": 139,
+      "romanian": "a număra",
+      "megleno_romanian": "numir",
+      "etymon": "Lat. numero, -are"
+    },
+    {
+      "no": 140,
+      "romanian": "a spune",
+      "megleno_romanian": "spun",
+      "etymon": "Lat. expono, -ere"
+    },
+    {
+      "no": 140,
+      "romanian": "a zice",
+      "megleno_romanian": "zic",
+      "etymon": "Lat. dico, -ere"
+    },
+    {
+      "no": 141,
+      "romanian": "a cânta",
+      "megleno_romanian": "cǫnt",
+      "etymon": "Lat. canto, -are"
+    },
+    {
+      "no": 142,
+      "romanian": "a (se) juca",
+      "megleno_romanian": "(mi) joc",
+      "etymon": "Lat. *ioco, -are (= iocari)"
+    },
+    {
+      "no": 143,
+      "romanian": "a pluti",
+      "megleno_romanian": "plivăies",
+      "etymon": "Mac. plivam"
+    },
+    {
+      "no": 144,
+      "romanian": "a curge",
+      "megleno_romanian": "cur",
+      "etymon": "Lat. curro, -ere"
+    },
+    {
+      "no": 145,
+      "romanian": "a îngheța",
+      "megleno_romanian": "ạngl'ets",
+      "etymon": "Lat. inglacio, -are"
+    },
+    {
+      "no": 146,
+      "romanian": "a se umfla",
+      "megleno_romanian": "mi anflu, mi amflu",
+      "etymon": "Lat. inflo, -are"
+    },
+    {
+      "no": 147,
+      "romanian": "soare",
+      "megleno_romanian": "soari",
+      "etymon": "Lat. solem"
+    },
+    {
+      "no": 148,
+      "romanian": "lună",
+      "megleno_romanian": "lună",
+      "etymon": "Lat. luna"
+    },
+    {
+      "no": 149,
+      "romanian": "stea",
+      "megleno_romanian": "ste(a)u̯ă",
+      "etymon": "Lat. stella"
+    },
+    {
+      "no": 150,
+      "romanian": "apă",
+      "megleno_romanian": "apu, apă",
+      "etymon": "Lat. aqua"
+    },
+    {
+      "no": 151,
+      "romanian": "ploaie",
+      "megleno_romanian": "ploaiă",
+      "etymon": "Lat. *plovia (= pluvia)"
+    },
+    {
+      "no": 152,
+      "romanian": "râu",
+      "megleno_romanian": "vali",
+      "etymon": "Lat. vallis"
+    },
+    {
+      "no": 153,
+      "romanian": "lac",
+      "megleno_romanian": "lac",
+      "etymon": "Lat. lacus"
+    },
+    {
+      "no": 154,
+      "romanian": "mare (substantiv)",
+      "megleno_romanian": "mari",
+      "etymon": "Lat. mare"
+    },
+    {
+      "no": 155,
+      "romanian": "sare",
+      "megleno_romanian": "sari",
+      "etymon": "Lat. sale (= sal)"
+    },
+    {
+      "no": 156,
+      "romanian": "piatră",
+      "megleno_romanian": "rǫpă",
+      "etymon": "Lat. ripa"
+    },
+    {
+      "no": 157,
+      "romanian": "nisip",
+      "megleno_romanian": "pisoc",
+      "etymon": "Mbg. pĕsok"
+    },
+    {
+      "no": 158,
+      "romanian": "praf",
+      "megleno_romanian": "prau̯",
+      "etymon": "Sl. prachŭ"
+    },
+    {
+      "no": 159,
+      "romanian": "pământ",
+      "megleno_romanian": "pimint",
+      "etymon": "Lat. pavimentum"
+    },
+    {
+      "no": 159,
+      "romanian": "pământ",
+      "megleno_romanian": "tsară",
+      "etymon": "Lat. terra"
+    },
+    {
+      "no": 160,
+      "romanian": "nor",
+      "megleno_romanian": "nor",
+      "etymon": "Lat. nubilus"
+    },
+    {
+      "no": 162,
+      "romanian": "cer",
+      "megleno_romanian": "tser",
+      "etymon": "Lat. caelum"
+    },
+    {
+      "no": 163,
+      "romanian": "vânt",
+      "megleno_romanian": "vint",
+      "etymon": "Lat. ventus"
+    },
+    {
+      "no": 164,
+      "romanian": "nea",
+      "megleno_romanian": "ne(a)u̯ă",
+      "etymon": "Lat. nivem"
+    },
+    {
+      "no": 165,
+      "romanian": "gheață",
+      "megleno_romanian": "gl'ets",
+      "etymon": "Lat. *glacia (= glacies)"
+    },
+    {
+      "no": 166,
+      "romanian": "fum",
+      "megleno_romanian": "fum",
+      "etymon": "Lat. fumus"
+    },
+    {
+      "no": 167,
+      "romanian": "foc",
+      "megleno_romanian": "foc",
+      "etymon": "Lat. focus"
+    },
+    {
+      "no": 168,
+      "romanian": "cenușă",
+      "megleno_romanian": "tšănușă, tsănușă",
+      "etymon": "Lat. *cinusia"
+    },
+    {
+      "no": 169,
+      "romanian": "a arde",
+      "megleno_romanian": "ard",
+      "etymon": "Lat. *ardeo, -ere"
+    },
+    {
+      "no": 170,
+      "romanian": "drum",
+      "megleno_romanian": "drum",
+      "etymon": "Sl. drumŭ"
+    },
+    {
+      "no": 170,
+      "romanian": "cale",
+      "megleno_romanian": "cale, cali",
+      "etymon": "Lat. callis"
+    },
+    {
+      "no": 171,
+      "romanian": "munte",
+      "megleno_romanian": "munti",
+      "etymon": "Lat. montem"
+    },
+    {
+      "no": 172,
+      "romanian": "roșu",
+      "megleno_romanian": "roș",
+      "etymon": "Lat. russus"
+    },
+    {
+      "no": 173,
+      "romanian": "verde",
+      "megleno_romanian": "ve(a)rdi",
+      "etymon": "Lat. virdis"
+    },
+    {
+      "no": 174,
+      "romanian": "galben",
+      "megleno_romanian": "galbin",
+      "etymon": "Lat. galbinus"
+    },
+    {
+      "no": 175,
+      "romanian": "alb",
+      "megleno_romanian": "alb",
+      "etymon": "Lat. album"
+    },
+    {
+      "no": 175,
+      "romanian": "alb",
+      "megleno_romanian": "beal",
+      "etymon": "Sl. bĕl"
+    },
+    {
+      "no": 176,
+      "romanian": "negru",
+      "megleno_romanian": "negru",
+      "etymon": "Lat. nigrum"
+    },
+    {
+      "no": 177,
+      "romanian": "noapte",
+      "megleno_romanian": "noapti",
+      "etymon": "Lat. noctem"
+    },
+    {
+      "no": 178,
+      "romanian": "zi",
+      "megleno_romanian": "zuu̯ă",
+      "etymon": "Lat. dies"
+    },
+    {
+      "no": 179,
+      "romanian": "an",
+      "megleno_romanian": "an",
+      "etymon": "Lat. annus"
+    },
+    {
+      "no": 180,
+      "romanian": "cald",
+      "megleno_romanian": "cald",
+      "etymon": "Lat. caldus"
+    },
+    {
+      "no": 181,
+      "romanian": "rece",
+      "megleno_romanian": "ratsi",
+      "etymon": "Lat. reces"
+    },
+    {
+      "no": 181,
+      "romanian": "frig",
+      "megleno_romanian": "frig",
+      "etymon": "Lat. frigus"
+    },
+    {
+      "no": 182,
+      "romanian": "plin",
+      "megleno_romanian": "(ạm)plin",
+      "etymon": "Lat. plenus"
+    },
+    {
+      "no": 183,
+      "romanian": "nou",
+      "megleno_romanian": "nou̯",
+      "etymon": "Lat. novus"
+    },
+    {
+      "no": 184,
+      "romanian": "vechi",
+      "megleno_romanian": "vecl'u",
+      "etymon": "Lat. veclus (= vetulus)"
+    },
+    {
+      "no": 185,
+      "romanian": "bun",
+      "megleno_romanian": "bun",
+      "etymon": "Lat. bonus"
+    },
+    {
+      "no": 186,
+      "romanian": "rău",
+      "megleno_romanian": "rǫu̯",
+      "etymon": "Lat. reus"
+    },
+    {
+      "no": 187,
+      "romanian": "putred",
+      "megleno_romanian": "putrid",
+      "etymon": "Lat. putridus"
+    },
+    {
+      "no": 188,
+      "romanian": "murdar",
+      "megleno_romanian": "murdar",
+      "etymon": "Tc. murdar"
+    },
+    {
+      "no": 189,
+      "romanian": "drept (rectiliniu)",
+      "megleno_romanian": "dirept",
+      "etymon": "Lat. *derectus (= directus)"
+    },
+    {
+      "no": 190,
+      "romanian": "rotund",
+      "megleno_romanian": "gurgul'at",
+      "etymon": "< gurgul' < Lat. gurgulio = beregată"
+    },
+    {
+      "no": 191,
+      "romanian": "ascuțit",
+      "megleno_romanian": "tutšot, tutšit",
+      "etymon": "Mac. toča"
+    },
+    {
+      "no": 191,
+      "romanian": "tăios",
+      "megleno_romanian": "tăl'ătos",
+      "etymon": "< tăia / tal' < Lat. talio, -are"
+    },
+    {
+      "no": 192,
+      "romanian": "tocit",
+      "megleno_romanian": "nitutšot",
+      "etymon": "ni + tutšot"
+    },
+    {
+      "no": 194,
+      "romanian": "ud",
+      "megleno_romanian": "ud",
+      "etymon": "Lat. udus"
+    },
+    {
+      "no": 194,
+      "romanian": "ud",
+      "megleno_romanian": "vlajnic",
+      "etymon": "< vlagă < Mac. vlaga"
+    },
+    {
+      "no": 195,
+      "romanian": "uscat",
+      "megleno_romanian": "uscat",
+      "etymon": "Lat. exsucatus"
+    },
+    {
+      "no": 197,
+      "romanian": "aproape",
+      "megleno_romanian": "proapi",
+      "etymon": "Lat. ad prope"
+    },
+    {
+      "no": 198,
+      "romanian": "departe",
+      "megleno_romanian": "diparti",
+      "etymon": "de + parte < Lat. de + pars, -tis"
+    },
+    {
+      "no": 199,
+      "romanian": "drept (contrarul lui „stâng”)",
+      "megleno_romanian": "dirept",
+      "etymon": "Lat. *derectus (= directus)"
+    },
+    {
+      "no": 200,
+      "romanian": "stâng",
+      "megleno_romanian": "stǫng",
+      "etymon": "Lat. *stancus"
+    },
+    {
+      "no": 201,
+      "romanian": "la",
+      "megleno_romanian": "la, lă",
+      "etymon": "Lat. illac-ad"
+    },
+    {
+      "no": 202,
+      "romanian": "în",
+      "megleno_romanian": "ăn",
+      "etymon": "Lat. in"
+    },
+    {
+      "no": 203,
+      "romanian": "cu",
+      "megleno_romanian": "cu",
+      "etymon": "Lat. cum"
+    },
+    {
+      "no": 204,
+      "romanian": "și",
+      "megleno_romanian": "și",
+      "etymon": "Lat. sic"
+    },
+    {
+      "no": 205,
+      "romanian": "dacă",
+      "megleno_romanian": "acu",
+      "etymon": "Mac. aku"
+    },
+    {
+      "no": 206,
+      "romanian": "pentru că",
+      "megleno_romanian": "că",
+      "etymon": "Lat. quod"
+    },
+    {
+      "no": 206,
+      "romanian": "pentru că",
+      "megleno_romanian": "pri tse",
+      "etymon": "Lat. per + quid"
+    },
+    {
+      "no": 206,
+      "romanian": "pentru că",
+      "megleno_romanian": "dintru că",
+      "etymon": "Lat. de + intro + quod"
+    },
+    {
+      "no": 207,
+      "romanian": "nume",
+      "megleno_romanian": "numi",
+      "etymon": "Lat. nomen"
+    }
+  ],
+  "meta": {
+    "title": "Lista Swadesh a limbii meglenoromâne (cu etimologii) - Free Download",
+    "description": "Lista Swadesh a cuvintelor de bază în meglenoromână, cu echivalentul în limba română și cuvântul sursă (latin, slav, grecesc, turcesc etc.), după Wikipedia în limba română. Contains 226 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Lista Swadesh a limbii meglenoromâne (cu etimologii) | ListBase",
+    "seo_description": "Download Lista Swadesh a limbii meglenoromâne (cu etimologii) — 226 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 226 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ro.wikipedia.org/wiki/Lista_Swadesh_a_limbii_meglenoromâne"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-06T02:31:22.514Z",
-  "total_datasets": 563,
-  "total_records": 172290,
+  "generated": "2026-12-06T02:31:34.059Z",
+  "total_datasets": 564,
+  "total_records": 172516,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "law",
@@ -6964,6 +6964,31 @@
         "xlsx": {
           "name": "ro-lista-swadesh-istroromana_RO.xlsx",
           "size": 13355
+        }
+      }
+    },
+    {
+      "id": "ro-lista-swadesh-meglenoromana",
+      "name": "Lista Swadesh a limbii meglenoromâne (cu etimologii)",
+      "category": "language",
+      "record_count": 226,
+      "columns": [
+        "no",
+        "romanian",
+        "megleno_romanian",
+        "etymon"
+      ],
+      "source": "https://ro.wikipedia.org/wiki/Lista_Swadesh_a_limbii_meglenoromâne",
+      "updated": "2026-12",
+      "size": 30742,
+      "files": {
+        "csv": {
+          "name": "ro-lista-swadesh-meglenoromana_RO.csv",
+          "size": 9503
+        },
+        "xlsx": {
+          "name": "ro-lista-swadesh-meglenoromana_RO.xlsx",
+          "size": 15070
         }
       }
     },
