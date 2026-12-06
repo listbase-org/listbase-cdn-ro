@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-06T02:31:34.059Z",
-  "total_datasets": 564,
-  "total_records": 172516,
+  "generated": "2026-12-06T02:31:46.085Z",
+  "total_datasets": 565,
+  "total_records": 172668,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "language",
@@ -6793,6 +6793,31 @@
         "xlsx": {
           "name": "ro-regii-romaniei_RO.xlsx",
           "size": 7681
+        }
+      }
+    },
+    {
+      "id": "ro-voievozi-si-principi-ai-transilvaniei",
+      "name": "Voievozii și principii Transilvaniei",
+      "category": "history",
+      "record_count": 152,
+      "columns": [
+        "name",
+        "title",
+        "period",
+        "note"
+      ],
+      "source": "https://ro.wikipedia.org/wiki/Listă_de_voievozi_și_principi_ai_Transilvaniei",
+      "updated": "2026-12",
+      "size": 22880,
+      "files": {
+        "csv": {
+          "name": "ro-voievozi-si-principi-ai-transilvaniei_RO.csv",
+          "size": 9564
+        },
+        "xlsx": {
+          "name": "ro-voievozi-si-principi-ai-transilvaniei_RO.xlsx",
+          "size": 12714
         }
       }
     },

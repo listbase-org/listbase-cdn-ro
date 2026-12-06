@@ -1,0 +1,958 @@
+{
+  "id": "ro-voievozi-si-principi-ai-transilvaniei",
+  "name": "Voievozii și principii Transilvaniei",
+  "title": "Voievozii și principii Transilvaniei",
+  "description": "Lista conducătorilor Transilvaniei — de la Gelu și Tuhutum, prin voievozii Voievodatului Transilvaniei și principii Principatului autonom, până la marii principi habsburgi (1765–1867), cu perioada de domnie și observații, după Wikipedia în limba română.",
+  "category": "history",
+  "source": "https://ro.wikipedia.org/wiki/Listă_de_voievozi_și_principi_ai_Transilvaniei",
+  "source_url": "https://ro.wikipedia.org/wiki/Listă_de_voievozi_și_principi_ai_Transilvaniei",
+  "updated": "2026-12",
+  "record_count": 152,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "title",
+      "label": "Title",
+      "type": "string"
+    },
+    {
+      "key": "period",
+      "label": "Period",
+      "type": "string"
+    },
+    {
+      "key": "note",
+      "label": "Note",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Gelou /Gyalu/Gelu",
+      "title": "conducător timpuriu",
+      "period": "?–904",
+      "note": "conducătorul unei formațiuni statale cu populație românească (vlahă) și slavă într-o regiune a Transilvaniei."
+    },
+    {
+      "name": "Tuhutum /Töhötöm/Tétény",
+      "title": "conducător timpuriu",
+      "period": "904–?",
+      "note": "conducătorul tribului maghiar Keszi."
+    },
+    {
+      "name": "Horca /Horka/Harka",
+      "title": "conducător timpuriu",
+      "period": "?",
+      "note": "fiul lui Tuhutum. Gesta Hungarorum nu specifică teritoriile stăpânite."
+    },
+    {
+      "name": "Zombor gyula",
+      "title": "conducător timpuriu",
+      "period": "?",
+      "note": "fiul lui Horka"
+    },
+    {
+      "name": "Iula /Gyula",
+      "title": "conducător timpuriu",
+      "period": "",
+      "note": "conducător al Transilvaniei, cu centrul în actuala Alba Iulie."
+    },
+    {
+      "name": "Zoltán Erdőelvi",
+      "title": "voievod",
+      "period": "c. 1002",
+      "note": ""
+    },
+    {
+      "name": "Mercurius",
+      "title": "voievod",
+      "period": "1103, 1111–1113",
+      "note": "princeps Ultrasilvanus"
+    },
+    {
+      "name": "Leustachius Rátót (Eustachius)",
+      "title": "voievod",
+      "period": "cca. 1164–1176",
+      "note": "voievod al Transilvaniei"
+    },
+    {
+      "name": "Legforus (Szegfor)",
+      "title": "voievod",
+      "period": "1199–1200",
+      "note": ""
+    },
+    {
+      "name": "Eth",
+      "title": "voievod",
+      "period": "1200",
+      "note": ""
+    },
+    {
+      "name": "Gyula Kán",
+      "title": "voievod",
+      "period": "1201–1202",
+      "note": "prima oară"
+    },
+    {
+      "name": "Nicolae",
+      "title": "voievod",
+      "period": "1201–1202",
+      "note": ""
+    },
+    {
+      "name": "Benedict, fiul lui Conrad",
+      "title": "voievod",
+      "period": "1202–1206",
+      "note": "prima oară"
+    },
+    {
+      "name": "Smaragdus Zsámboki",
+      "title": "voievod",
+      "period": "1206–1208",
+      "note": ""
+    },
+    {
+      "name": "Benedict, fiul lui Conrad",
+      "title": "voievod",
+      "period": "1208–1209",
+      "note": "a doua oară"
+    },
+    {
+      "name": "Mihail Kacsics",
+      "title": "voievod",
+      "period": "1209–1212",
+      "note": ""
+    },
+    {
+      "name": "Berthold de Andechs-Meran",
+      "title": "voievod",
+      "period": "1212–1213",
+      "note": "arhiepiscop de Kalocsa"
+    },
+    {
+      "name": "Nicolae",
+      "title": "voievod",
+      "period": "1213",
+      "note": ""
+    },
+    {
+      "name": "Gyula Kán",
+      "title": "voievod",
+      "period": "1213–1214",
+      "note": "a doua oară"
+    },
+    {
+      "name": "Simion",
+      "title": "voievod",
+      "period": "1215",
+      "note": ""
+    },
+    {
+      "name": "Ipoth (Ipolit)",
+      "title": "voievod",
+      "period": "1216–1217",
+      "note": ""
+    },
+    {
+      "name": "Rafail (Rafain/Rafaion)",
+      "title": "voievod",
+      "period": "1217–1218",
+      "note": ""
+    },
+    {
+      "name": "Neuka (Nevke/Leuka)",
+      "title": "voievod",
+      "period": "1219–1221",
+      "note": ""
+    },
+    {
+      "name": "Paul",
+      "title": "voievod",
+      "period": "1221–1222",
+      "note": "fiul lui Petru"
+    },
+    {
+      "name": "Mihail Kacsics",
+      "title": "voievod",
+      "period": "1222",
+      "note": "a doua oară"
+    },
+    {
+      "name": "Pósa Csáki",
+      "title": "voievod",
+      "period": "1226–1231",
+      "note": "fiul lui Solum/Sólyom; prima oară"
+    },
+    {
+      "name": "Gyula Rátót",
+      "title": "voievod",
+      "period": "1229–1233",
+      "note": "fiul lui Leustachius"
+    },
+    {
+      "name": "Dionisie Tomaj",
+      "title": "voievod",
+      "period": "1233–1234",
+      "note": ""
+    },
+    {
+      "name": "Serafin",
+      "title": "voievod",
+      "period": "1235",
+      "note": ""
+    },
+    {
+      "name": "Andrei",
+      "title": "voievod",
+      "period": "1235 fiul lui Serafin",
+      "note": ""
+    },
+    {
+      "name": "Pósa Csáki, fiul lui Solum/Sólyom",
+      "title": "voievod",
+      "period": "1235–1241",
+      "note": "a doua oară"
+    },
+    {
+      "name": "Laurențiu Aba",
+      "title": "voievod",
+      "period": "1242–1252",
+      "note": ""
+    },
+    {
+      "name": "Ștefan (Dux Transilvaniae)",
+      "title": "voievod",
+      "period": "1257–1258",
+      "note": "fiul regelui Bela IV, prima oară"
+    },
+    {
+      "name": "Ernye Ákos",
+      "title": "voievod",
+      "period": "1258–1261",
+      "note": "ban al Transilvaniei"
+    },
+    {
+      "name": "Ștefan",
+      "title": "voievod",
+      "period": "1260–1270",
+      "note": "a doua oară"
+    },
+    {
+      "name": "Ladislau I Kan",
+      "title": "voievod",
+      "period": "1261–1265",
+      "note": "prima oară"
+    },
+    {
+      "name": "Nicolae Geregye",
+      "title": "voievod",
+      "period": "1265–1270",
+      "note": "prima oară"
+    },
+    {
+      "name": "Matei Csáki",
+      "title": "voievod",
+      "period": "1270–1272",
+      "note": "prima oară"
+    },
+    {
+      "name": "Nicolae Geregye",
+      "title": "voievod",
+      "period": "1272–[",
+      "note": "a doua oară"
+    },
+    {
+      "name": "Ioan Kőszegi",
+      "title": "voievod",
+      "period": "1273",
+      "note": ""
+    },
+    {
+      "name": "Egidius Monoszló",
+      "title": "voievod",
+      "period": "1274",
+      "note": ""
+    },
+    {
+      "name": "Matei Csáki",
+      "title": "voievod",
+      "period": "1274–1275",
+      "note": "a doua oară"
+    },
+    {
+      "name": "Ugrinus Csáki",
+      "title": "voievod",
+      "period": "1275",
+      "note": "prima oară"
+    },
+    {
+      "name": "Ladislau I Kan",
+      "title": "voievod",
+      "period": "1275–1276",
+      "note": "a doua oară"
+    },
+    {
+      "name": "Ugrinus Csáki",
+      "title": "voievod",
+      "period": "1276",
+      "note": "a doua oară"
+    },
+    {
+      "name": "Matei Csáki",
+      "title": "voievod",
+      "period": "1276–1277",
+      "note": "a treia oară"
+    },
+    {
+      "name": "Nicolae Meggyesi din neamul Pok",
+      "title": "voievod",
+      "period": "1277",
+      "note": "prima oară"
+    },
+    {
+      "name": "Finta Aba",
+      "title": "voievod",
+      "period": "1278–1280",
+      "note": ""
+    },
+    {
+      "name": "Ștefan Merai",
+      "title": "voievod",
+      "period": "1280",
+      "note": ""
+    },
+    {
+      "name": "Petru",
+      "title": "voievod",
+      "period": "1280",
+      "note": "fiul lui Dominic"
+    },
+    {
+      "name": "Roland Borșa",
+      "title": "voievod",
+      "period": "1282",
+      "note": "prima oară"
+    },
+    {
+      "name": "Apor Péc",
+      "title": "voievod",
+      "period": "1283–1284",
+      "note": ""
+    },
+    {
+      "name": "Roland Borșa",
+      "title": "voievod",
+      "period": "1284–1285",
+      "note": "a doua oară"
+    },
+    {
+      "name": "Moise/Moyus Ákos",
+      "title": "voievod",
+      "period": "1287–1288",
+      "note": ""
+    },
+    {
+      "name": "Roland Borșa",
+      "title": "voievod",
+      "period": "1288–1294",
+      "note": "a treia oară"
+    },
+    {
+      "name": "Ladislau Kán al II-lea",
+      "title": "voievod",
+      "period": "1294–1315",
+      "note": ""
+    },
+    {
+      "name": "Ladislau Kán al III-lea",
+      "title": "voievod",
+      "period": "1315",
+      "note": "neconfirmat de rege"
+    },
+    {
+      "name": "Nicolae Meggyesi din neamul Pok",
+      "title": "voievod",
+      "period": "1315–1316",
+      "note": "a doua oară"
+    },
+    {
+      "name": "Doja Debreceni",
+      "title": "voievod",
+      "period": "1318–1321",
+      "note": "fiul lui Andrei"
+    },
+    {
+      "name": "Toma Szécsényi",
+      "title": "voievod",
+      "period": "1321–1342",
+      "note": ""
+    },
+    {
+      "name": "Nicolae Sirokai",
+      "title": "voievod",
+      "period": "1342–1344",
+      "note": ""
+    },
+    {
+      "name": "Ștefan Lackfi",
+      "title": "voievod",
+      "period": "1344–1350",
+      "note": ""
+    },
+    {
+      "name": "Toma Gönyűi",
+      "title": "voievod",
+      "period": "1351",
+      "note": "din neamul Csor"
+    },
+    {
+      "name": "Nicolae Raholcai Kont",
+      "title": "voievod",
+      "period": "1351–1356",
+      "note": ""
+    },
+    {
+      "name": "Andrei Lackfi",
+      "title": "voievod",
+      "period": "1356–1359",
+      "note": ""
+    },
+    {
+      "name": "Dionisie Lackfi",
+      "title": "voievod",
+      "period": "1359–1367",
+      "note": ""
+    },
+    {
+      "name": "Nicolae Lackfi",
+      "title": "voievod",
+      "period": "1367–1368",
+      "note": ""
+    },
+    {
+      "name": "Emeric Lackfi",
+      "title": "voievod",
+      "period": "1369–1372",
+      "note": ""
+    },
+    {
+      "name": "Ștefan Lackfi al II-lea",
+      "title": "voievod",
+      "period": "1373–1376",
+      "note": "fratele lui Emeric"
+    },
+    {
+      "name": "Ladislau Losonczi",
+      "title": "voievod",
+      "period": "1376–1391",
+      "note": ""
+    },
+    {
+      "name": "Emeric Bebek I (Bubek)",
+      "title": "voievod",
+      "period": "1392–1393",
+      "note": ""
+    },
+    {
+      "name": "Frank Szécsényi",
+      "title": "voievod",
+      "period": "1393–1395",
+      "note": ""
+    },
+    {
+      "name": "Stibor de Stiboricz",
+      "title": "voievod",
+      "period": "1395–1401",
+      "note": "prima oară"
+    },
+    {
+      "name": "Nicolae Csáki și Nicolae Marcali",
+      "title": "voievod",
+      "period": "1401–1403",
+      "note": "prima oară"
+    },
+    {
+      "name": "Ioan Tamási și Iacob Lackfi",
+      "title": "voievod",
+      "period": "1403–1409",
+      "note": ""
+    },
+    {
+      "name": "Stibor de Stiboricz",
+      "title": "voievod",
+      "period": "1410–1414",
+      "note": "a doua oară"
+    },
+    {
+      "name": "Nicolae Csáki",
+      "title": "voievod",
+      "period": "1415–1426",
+      "note": "a doua oară"
+    },
+    {
+      "name": "Ladislau al IV-lea Csaki",
+      "title": "voievod",
+      "period": "1426–1435",
+      "note": "fiul lui Nicolea Csaki"
+    },
+    {
+      "name": "Ladislau al IV-lea Csaki și Petru Cseh (Cheeh)",
+      "title": "voievod",
+      "period": "1436–1437",
+      "note": ""
+    },
+    {
+      "name": "Petru Cseh",
+      "title": "voievod",
+      "period": "1437–1438",
+      "note": "a doua oară"
+    },
+    {
+      "name": "Desideriu Losonczi",
+      "title": "voievod",
+      "period": "1438–1440",
+      "note": ""
+    },
+    {
+      "name": "Ladislau al V-lea Jakcs",
+      "title": "voievod",
+      "period": "ianuarie 1441",
+      "note": ""
+    },
+    {
+      "name": "Ioan de Hunedoara",
+      "title": "voievod",
+      "period": "1441–1446",
+      "note": "fiul cneazului Voicu (Vajk)"
+    },
+    {
+      "name": "Emeric Bebek al II-lea și Nicolae Újlaki",
+      "title": "voievod",
+      "period": "1446–1447",
+      "note": ""
+    },
+    {
+      "name": "Emeric Bebek al II-lea și Ioan de Hunedoara",
+      "title": "voievod",
+      "period": "mai–octombrie 1448",
+      "note": ""
+    },
+    {
+      "name": "Ioan Rozgonyi",
+      "title": "voievod",
+      "period": "1449–1460",
+      "note": ""
+    },
+    {
+      "name": "Nicolae Újlaki",
+      "title": "voievod",
+      "period": "1449–1458",
+      "note": "a doua oară"
+    },
+    {
+      "name": "Sebastian Rozgonyi",
+      "title": "voievod",
+      "period": "1458–1461",
+      "note": ""
+    },
+    {
+      "name": "Nicolae Újlaki",
+      "title": "voievod",
+      "period": "1460",
+      "note": "a treia oară"
+    },
+    {
+      "name": "Ladislau Kanizsai",
+      "title": "voievod",
+      "period": "1460",
+      "note": ""
+    },
+    {
+      "name": "Nicolae Újlaki și Ioan Dindelegi Pongrácz",
+      "title": "voievod",
+      "period": "1462–1465",
+      "note": ""
+    },
+    {
+      "name": "Sigismund Szentgyörgyi și Ioan Szentgyörgyi (de Sancto Giorgia)",
+      "title": "voievod",
+      "period": "1465–1467",
+      "note": ""
+    },
+    {
+      "name": "Ioan Dindelegi Pongrácz și Nicolae Csupor",
+      "title": "voievod",
+      "period": "1468–1472",
+      "note": ""
+    },
+    {
+      "name": "Blazius Magyar",
+      "title": "voievod",
+      "period": "1472–1475",
+      "note": ""
+    },
+    {
+      "name": "Ioan Dindelegi Pongrácz",
+      "title": "voievod",
+      "period": "1475–1476",
+      "note": "a doua oară"
+    },
+    {
+      "name": "Petru Vingárti Geréb",
+      "title": "voievod",
+      "period": "1478–1479",
+      "note": ""
+    },
+    {
+      "name": "Ștefan Bathory I de Ecsed",
+      "title": "voievod",
+      "period": "1479–1493",
+      "note": ""
+    },
+    {
+      "name": "Bartolomeu Dragfi",
+      "title": "voievod",
+      "period": "1493–1499",
+      "note": "decendent din Drag de Maramureș"
+    },
+    {
+      "name": "Ladislau Losonczi al II-lea",
+      "title": "voievod",
+      "period": "1493–1495",
+      "note": ""
+    },
+    {
+      "name": "Petru Szentgyörgyi și de Bozin",
+      "title": "voievod",
+      "period": "1499–1510",
+      "note": ""
+    },
+    {
+      "name": "Ioan Zápolya",
+      "title": "voievod",
+      "period": "1510–1526",
+      "note": "apoi rege al Ungariei"
+    },
+    {
+      "name": "Petru Perényi",
+      "title": "voievod",
+      "period": "1526–1529",
+      "note": ""
+    },
+    {
+      "name": "Ștefan Bathory II de Șimleu",
+      "title": "voievod",
+      "period": "1529–1530",
+      "note": ""
+    },
+    {
+      "name": "Ieronim Laski",
+      "title": "voievod",
+      "period": "1531–1534",
+      "note": ""
+    },
+    {
+      "name": "Ștefan Mailat",
+      "title": "voievod",
+      "period": "1534–1538",
+      "note": ""
+    },
+    {
+      "name": "Emeric Balassa",
+      "title": "voievod",
+      "period": "1538–1540",
+      "note": ""
+    },
+    {
+      "name": "Gheorghe Martinuzzi",
+      "title": "principe",
+      "period": "1541–1552",
+      "note": "guvernator"
+    },
+    {
+      "name": "Andrei Bathori de Ecsed",
+      "title": "principe",
+      "period": "1552–1553",
+      "note": ""
+    },
+    {
+      "name": "Ștefan Dobó și Francisc Kendi",
+      "title": "principe",
+      "period": "1553–1556",
+      "note": ""
+    },
+    {
+      "name": "Isabella Jagiello Zapolya",
+      "title": "principe",
+      "period": "1540–1551",
+      "note": "soția lui Ioan I Zápolya, regentă"
+    },
+    {
+      "name": "George Fráter",
+      "title": "principe",
+      "period": "1542–1551",
+      "note": "regent"
+    },
+    {
+      "name": "Ferdinand I de Habsburg",
+      "title": "principe",
+      "period": "1551–1556",
+      "note": "fiul lui Filip I (Spania)"
+    },
+    {
+      "name": "Isabella Jagiello Zapolya",
+      "title": "principe",
+      "period": "1556–1559",
+      "note": "a doua oară"
+    },
+    {
+      "name": "Ioan al II-lea Sigismund Zápolya",
+      "title": "principe",
+      "period": "1570–1571",
+      "note": ""
+    },
+    {
+      "name": "Ștefan Báthory",
+      "title": "principe",
+      "period": "1571–1575",
+      "note": ""
+    },
+    {
+      "name": "Cristofor Báthory",
+      "title": "principe",
+      "period": "1575–1581",
+      "note": "fratele lui Ștefan Báthory"
+    },
+    {
+      "name": "Sigismund Báthory",
+      "title": "principe",
+      "period": "1581–1594",
+      "note": "fiul lui Cristofor Báthory, prima oară"
+    },
+    {
+      "name": "Baltazar Báthory",
+      "title": "principe",
+      "period": "1594",
+      "note": ""
+    },
+    {
+      "name": "Sigismund Báthory",
+      "title": "principe",
+      "period": "1594–1598",
+      "note": "a doua oară (extinde autoritatea sa asupra Țării Moldovei și Tării Românești, realizând așa-zisul \"plan dacic\")"
+    },
+    {
+      "name": "Maria Cristina de Habsburg",
+      "title": "principe",
+      "period": "1597",
+      "note": "prima oară"
+    },
+    {
+      "name": "Rudolf al II-lea de Habsburg",
+      "title": "principe",
+      "period": "1598",
+      "note": ""
+    },
+    {
+      "name": "Maria Cristina de Habsburg",
+      "title": "principe",
+      "period": "1598",
+      "note": "a doua oară"
+    },
+    {
+      "name": "Sigismund Bathory",
+      "title": "principe",
+      "period": "1598–1599",
+      "note": "a treia oară"
+    },
+    {
+      "name": "Andrei Báthory",
+      "title": "principe",
+      "period": "1599",
+      "note": "vărul lui Sigismund Bathory"
+    },
+    {
+      "name": "Mihai Viteazul",
+      "title": "principe",
+      "period": "1599–1601",
+      "note": "în numele împăratului Rudolf al II-lea"
+    },
+    {
+      "name": "Gheorghe Basta",
+      "title": "principe",
+      "period": "1601–1603",
+      "note": "în numele împăratului Rudolf al II-lea"
+    },
+    {
+      "name": "Moise Székely (Secuiul)",
+      "title": "principe",
+      "period": "1603–1604",
+      "note": ""
+    },
+    {
+      "name": "Ștefan Bocskay",
+      "title": "principe",
+      "period": "1604–1606",
+      "note": ""
+    },
+    {
+      "name": "Sigismund Rákóczi",
+      "title": "principe",
+      "period": "1607–1608",
+      "note": ""
+    },
+    {
+      "name": "Gabriel Báthory",
+      "title": "principe",
+      "period": "1608–1613",
+      "note": "fratele lui Ștefan Báthory"
+    },
+    {
+      "name": "Gabriel Bethlen",
+      "title": "principe",
+      "period": "1613–1629",
+      "note": ""
+    },
+    {
+      "name": "Ecaterina de Brandenburg",
+      "title": "principe",
+      "period": "1629–1630",
+      "note": "soția lui Gabril Bethlen"
+    },
+    {
+      "name": "Ștefan Bethlen",
+      "title": "principe",
+      "period": "1630",
+      "note": "fiul lui Gabriel Bethlen"
+    },
+    {
+      "name": "Gheorghe Rákóczi I",
+      "title": "principe",
+      "period": "1630–1648",
+      "note": "fiul lui Sigismund Rákóczi"
+    },
+    {
+      "name": "Gheorghe Rákóczi al II-lea",
+      "title": "principe",
+      "period": "1648–1657",
+      "note": "fiul lui Rákóczi I"
+    },
+    {
+      "name": "Francisc Rhédei",
+      "title": "principe",
+      "period": "1657–1658",
+      "note": ""
+    },
+    {
+      "name": "Acațiu Barcsai",
+      "title": "principe",
+      "period": "1658–1660",
+      "note": ""
+    },
+    {
+      "name": "Gheorghe Rakoczi al II-lea",
+      "title": "principe",
+      "period": "1659–1660",
+      "note": "a doua oară"
+    },
+    {
+      "name": "Ioan Kemény",
+      "title": "principe",
+      "period": "1661–1662",
+      "note": ""
+    },
+    {
+      "name": "Mihai Apafi I",
+      "title": "principe",
+      "period": "1662–1690",
+      "note": ""
+    },
+    {
+      "name": "Emeric Thököly",
+      "title": "principe",
+      "period": "1690–1691",
+      "note": ""
+    },
+    {
+      "name": "Mihai Apafi al II-lea",
+      "title": "principe",
+      "period": "1690–1696",
+      "note": "fiul lui Mihai Apafi I"
+    },
+    {
+      "name": "Leopold I",
+      "title": "principe",
+      "period": "1691–1705",
+      "note": ""
+    },
+    {
+      "name": "Francisc Rákóczi al II-lea",
+      "title": "principe",
+      "period": "1704–1711. La 7 iulie 1704, Dieta Transilvaniei întrunită la Alba Iulia l–a proclamat pe Francisc Rákóczi al II–lea ca principe al Transilvaniei. Revolta antihabsburgică condusă de acesta a eșuat, autoritatea Casei de Habsburg în Transilvania și Ungaria fiind restabilită efectiv în anul 1711, prin Pacea de la Satu Mare.",
+      "note": ""
+    },
+    {
+      "name": "Carol al VI-lea, Împărat romano-german",
+      "title": "principe",
+      "period": "1711–1740",
+      "note": "fiul lui Leopold I"
+    },
+    {
+      "name": "Maria Tereza",
+      "title": "principe",
+      "period": "1740–1765",
+      "note": "fiica lui Carol al VI-lea"
+    },
+    {
+      "name": "Maria Tereza",
+      "title": "mare principe",
+      "period": "1765–1780",
+      "note": ""
+    },
+    {
+      "name": "Iosif al II-lea",
+      "title": "mare principe",
+      "period": "1780–1790",
+      "note": "fiul Mariei Terezia"
+    },
+    {
+      "name": "Leopold al II-lea",
+      "title": "mare principe",
+      "period": "1790–1792",
+      "note": "fiul Mariei Terezia"
+    },
+    {
+      "name": "Francisc al II-lea",
+      "title": "mare principe",
+      "period": "1792–1835",
+      "note": "ultimul împărat romano-german, devenit apoi Francisc I, împărat austriac; fiul lui Leopold al II-lea"
+    },
+    {
+      "name": "Ferdinand I",
+      "title": "mare principe",
+      "period": "1835–1848",
+      "note": "fiul lui Francisc al II-lea"
+    },
+    {
+      "name": "Francisc Iosif",
+      "title": "mare principe",
+      "period": "1848–1867",
+      "note": "nepotul lui Ferdinand I"
+    }
+  ],
+  "meta": {
+    "title": "Voievozii și principii Transilvaniei - Free Download",
+    "description": "Lista conducătorilor Transilvaniei — de la Gelu și Tuhutum, prin voievozii Voievodatului Transilvaniei și principii Principatului autonom, până la marii principi habsburgi (1765–1867), cu perioada de domnie și observații, după Wikipedia în limba română. Contains 152 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Voievozii și principii Transilvaniei | ListBase",
+    "seo_description": "Download Voievozii și principii Transilvaniei — 152 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 152 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ro.wikipedia.org/wiki/Listă_de_voievozi_și_principi_ai_Transilvaniei"
+    ]
+  }
+}
