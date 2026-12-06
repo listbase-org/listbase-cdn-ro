@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-05T02:20:46.052Z",
-  "total_datasets": 562,
-  "total_records": 172081,
+  "generated": "2026-12-06T02:31:22.514Z",
+  "total_datasets": 563,
+  "total_records": 172290,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "law",
@@ -6939,6 +6939,31 @@
         "xlsx": {
           "name": "ro-limbi-minoritare-numar-vorbitori_RO.xlsx",
           "size": 7095
+        }
+      }
+    },
+    {
+      "id": "ro-lista-swadesh-istroromana",
+      "name": "Lista Swadesh a limbii istroromâne (cu echivalente în română)",
+      "category": "language",
+      "record_count": 209,
+      "columns": [
+        "no",
+        "romanian",
+        "istro_romanian_south",
+        "istro_romanian_jeian"
+      ],
+      "source": "https://ro.wikipedia.org/wiki/Lista_Swadesh_a_limbii_istroromâne",
+      "updated": "2026-12",
+      "size": 31087,
+      "files": {
+        "csv": {
+          "name": "ro-lista-swadesh-istroromana_RO.csv",
+          "size": 7462
+        },
+        "xlsx": {
+          "name": "ro-lista-swadesh-istroromana_RO.xlsx",
+          "size": 13355
         }
       }
     },

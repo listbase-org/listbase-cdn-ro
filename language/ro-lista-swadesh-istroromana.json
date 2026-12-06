@@ -1,0 +1,1300 @@
+{
+  "id": "ro-lista-swadesh-istroromana",
+  "name": "Lista Swadesh a limbii istroromâne (cu echivalente în română)",
+  "title": "Lista Swadesh a limbii istroromâne (cu echivalente în română)",
+  "description": "Lista Swadesh de 207 cuvinte de bază în istroromână — graiurile din sud și graiul din Jeiăn (Žejane, Istria) — cu echivalentele în limba română, după Wikipedia în limba română.",
+  "category": "language",
+  "source": "https://ro.wikipedia.org/wiki/Lista_Swadesh_a_limbii_istroromâne",
+  "source_url": "https://ro.wikipedia.org/wiki/Lista_Swadesh_a_limbii_istroromâne",
+  "updated": "2026-12",
+  "record_count": 209,
+  "columns": [
+    {
+      "key": "no",
+      "label": "No",
+      "type": "number"
+    },
+    {
+      "key": "romanian",
+      "label": "Romanian",
+      "type": "string"
+    },
+    {
+      "key": "istro_romanian_south",
+      "label": "Istro Romanian South",
+      "type": "string"
+    },
+    {
+      "key": "istro_romanian_jeian",
+      "label": "Istro Romanian Jeian",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "no": 1,
+      "romanian": "eu",
+      "istro_romanian_south": "i̭o",
+      "istro_romanian_jeian": "i̭o"
+    },
+    {
+      "no": 2,
+      "romanian": "tu",
+      "istro_romanian_south": "tu",
+      "istro_romanian_jeian": "tu"
+    },
+    {
+      "no": 3,
+      "romanian": "el",
+      "istro_romanian_south": "i̭e",
+      "istro_romanian_jeian": "i̭e"
+    },
+    {
+      "no": 4,
+      "romanian": "noi",
+      "istro_romanian_south": "noi̭",
+      "istro_romanian_jeian": "noi̭"
+    },
+    {
+      "no": 5,
+      "romanian": "voi",
+      "istro_romanian_south": "voi̭",
+      "istro_romanian_jeian": "voi̭"
+    },
+    {
+      "no": 6,
+      "romanian": "ei",
+      "istro_romanian_south": "i̭el’",
+      "istro_romanian_jeian": "i̭el’"
+    },
+    {
+      "no": 7,
+      "romanian": "acest(a)",
+      "istro_romanian_south": "čâsta, țâsta",
+      "istro_romanian_jeian": "čåsta"
+    },
+    {
+      "no": 8,
+      "romanian": "acel(a)",
+      "istro_romanian_south": "čâla/čela, țâla/țela",
+      "istro_romanian_jeian": "čela"
+    },
+    {
+      "no": 9,
+      "romanian": "aici",
+      "istro_romanian_south": "ånča/ânča, ânț(a)",
+      "istro_romanian_jeian": "ånča/ânča, ânț(a)"
+    },
+    {
+      "no": 10,
+      "romanian": "acolo",
+      "istro_romanian_south": "colo",
+      "istro_romanian_jeian": "colo"
+    },
+    {
+      "no": 11,
+      "romanian": "cine",
+      "istro_romanian_south": "čire, țire",
+      "istro_romanian_jeian": "čire, țire"
+    },
+    {
+      "no": 12,
+      "romanian": "ce",
+      "istro_romanian_south": "če, țe",
+      "istro_romanian_jeian": "če, țe"
+    },
+    {
+      "no": 13,
+      "romanian": "unde",
+      "istro_romanian_south": "i̭uvę",
+      "istro_romanian_jeian": "i̭uva"
+    },
+    {
+      "no": 14,
+      "romanian": "când",
+      "istro_romanian_south": "cân(d)",
+      "istro_romanian_jeian": "cân(d)"
+    },
+    {
+      "no": 15,
+      "romanian": "cum",
+      "istro_romanian_south": "cum",
+      "istro_romanian_jeian": "cum"
+    },
+    {
+      "no": 16,
+      "romanian": "nu",
+      "istro_romanian_south": "nu (negarea verbului) ne (fără verb)",
+      "istro_romanian_jeian": "nu (negarea verbului) ne (fără verb)"
+    },
+    {
+      "no": 17,
+      "romanian": "tot",
+      "istro_romanian_south": "tot(u)",
+      "istro_romanian_jeian": "tot, totile"
+    },
+    {
+      "no": 18,
+      "romanian": "mulți",
+      "istro_romanian_south": "čudę, țudę",
+      "istro_romanian_jeian": "čuda"
+    },
+    {
+      "no": 19,
+      "romanian": "niște",
+      "istro_romanian_south": "nușcât",
+      "istro_romanian_jeian": "nușcât"
+    },
+    {
+      "no": 20,
+      "romanian": "puțin",
+      "istro_romanian_south": "puțin",
+      "istro_romanian_jeian": "puțin"
+    },
+    {
+      "no": 21,
+      "romanian": "alt",
+      "istro_romanian_south": "åt",
+      "istro_romanian_jeian": "åt"
+    },
+    {
+      "no": 22,
+      "romanian": "unu",
+      "istro_romanian_south": "ur",
+      "istro_romanian_jeian": "ur"
+    },
+    {
+      "no": 23,
+      "romanian": "doi",
+      "istro_romanian_south": "doi̭",
+      "istro_romanian_jeian": "doi̭"
+    },
+    {
+      "no": 24,
+      "romanian": "trei",
+      "istro_romanian_south": "trei̭",
+      "istro_romanian_jeian": "trei̭"
+    },
+    {
+      "no": 25,
+      "romanian": "patru",
+      "istro_romanian_south": "påtru",
+      "istro_romanian_jeian": "påtru"
+    },
+    {
+      "no": 26,
+      "romanian": "cinci",
+      "istro_romanian_south": "činč, ținț",
+      "istro_romanian_jeian": "činč, ținț"
+    },
+    {
+      "no": 27,
+      "romanian": "mare (adjectiv)",
+      "istro_romanian_south": "mår(e)",
+      "istro_romanian_jeian": "mår(e)"
+    },
+    {
+      "no": 28,
+      "romanian": "lung",
+      "istro_romanian_south": "lung",
+      "istro_romanian_jeian": "lung"
+    },
+    {
+      "no": 29,
+      "romanian": "larg",
+      "istro_romanian_south": "lårg",
+      "istro_romanian_jeian": "lårg"
+    },
+    {
+      "no": 30,
+      "romanian": "gros",
+      "istro_romanian_south": "gros",
+      "istro_romanian_jeian": "ɣros(u)"
+    },
+    {
+      "no": 31,
+      "romanian": "greu",
+      "istro_romanian_south": "grev",
+      "istro_romanian_jeian": "ɣrev"
+    },
+    {
+      "no": 32,
+      "romanian": "mic",
+      "istro_romanian_south": "mic",
+      "istro_romanian_jeian": "mic(u)"
+    },
+    {
+      "no": 33,
+      "romanian": "scurt",
+      "istro_romanian_south": "scurt",
+      "istro_romanian_jeian": "scurt"
+    },
+    {
+      "no": 34,
+      "romanian": "strâmt",
+      "istro_romanian_south": "strimt, strint",
+      "istro_romanian_jeian": "strimt, strint"
+    },
+    {
+      "no": 35,
+      "romanian": "subțire",
+      "istro_romanian_south": "supțire",
+      "istro_romanian_jeian": "supțire"
+    },
+    {
+      "no": 36,
+      "romanian": "femeie",
+      "istro_romanian_south": "mul’ere, žensca, zenskę/zensca",
+      "istro_romanian_jeian": "mulʼåre"
+    },
+    {
+      "no": 37,
+      "romanian": "bărbat",
+      "istro_romanian_south": "om",
+      "istro_romanian_jeian": "om"
+    },
+    {
+      "no": 38,
+      "romanian": "om",
+      "istro_romanian_south": "om",
+      "istro_romanian_jeian": "om"
+    },
+    {
+      "no": 39,
+      "romanian": "copil",
+      "istro_romanian_south": "fečor, fețor",
+      "istro_romanian_jeian": "fečor, fețor"
+    },
+    {
+      "no": 40,
+      "romanian": "soție",
+      "istro_romanian_south": "mul’ere",
+      "istro_romanian_jeian": "mulʼåre"
+    },
+    {
+      "no": 41,
+      "romanian": "soț",
+      "istro_romanian_south": "om",
+      "istro_romanian_jeian": "om"
+    },
+    {
+      "no": 42,
+      "romanian": "mamă",
+      "istro_romanian_south": "måi̭e",
+      "istro_romanian_jeian": "måi̭e"
+    },
+    {
+      "no": 43,
+      "romanian": "tată",
+      "istro_romanian_south": "čåče, țåțe",
+      "istro_romanian_jeian": "čåi̭e"
+    },
+    {
+      "no": 44,
+      "romanian": "animal",
+      "istro_romanian_south": "",
+      "istro_romanian_jeian": ""
+    },
+    {
+      "no": 45,
+      "romanian": "pește",
+      "istro_romanian_south": "ribę",
+      "istro_romanian_jeian": "riba"
+    },
+    {
+      "no": 46,
+      "romanian": "pasăre",
+      "istro_romanian_south": "pul’",
+      "istro_romanian_jeian": "pul’"
+    },
+    {
+      "no": 47,
+      "romanian": "câine",
+      "istro_romanian_south": "brec, câre",
+      "istro_romanian_jeian": "câre"
+    },
+    {
+      "no": 48,
+      "romanian": "păduche",
+      "istro_romanian_south": "peducl’u",
+      "istro_romanian_jeian": "peducl’u"
+    },
+    {
+      "no": 49,
+      "romanian": "șarpe",
+      "istro_romanian_south": "șårpe",
+      "istro_romanian_jeian": "șårpe"
+    },
+    {
+      "no": 50,
+      "romanian": "vierme",
+      "istro_romanian_south": "l’ermu",
+      "istro_romanian_jeian": "ɣlʼermu"
+    },
+    {
+      "no": 51,
+      "romanian": "copac",
+      "istro_romanian_south": "stâblę",
+      "istro_romanian_jeian": "stâbla"
+    },
+    {
+      "no": 52,
+      "romanian": "pădure",
+      "istro_romanian_south": "boșkę, boskę",
+      "istro_romanian_jeian": "codru"
+    },
+    {
+      "no": 53,
+      "romanian": "băț",
+      "istro_romanian_south": "bât",
+      "istro_romanian_jeian": "bât"
+    },
+    {
+      "no": 54,
+      "romanian": "fruct",
+      "istro_romanian_south": "frut",
+      "istro_romanian_jeian": "frut"
+    },
+    {
+      "no": 55,
+      "romanian": "sămânță",
+      "istro_romanian_south": "semințę",
+      "istro_romanian_jeian": "semința"
+    },
+    {
+      "no": 56,
+      "romanian": "frunză",
+      "istro_romanian_south": "fol’e",
+      "istro_romanian_jeian": "fol’e"
+    },
+    {
+      "no": 57,
+      "romanian": "rădăcină",
+      "istro_romanian_south": "coren",
+      "istro_romanian_jeian": "coren"
+    },
+    {
+      "no": 58,
+      "romanian": "scoarță (de arbore)",
+      "istro_romanian_south": "cora",
+      "istro_romanian_jeian": "scorța"
+    },
+    {
+      "no": 59,
+      "romanian": "floare",
+      "istro_romanian_south": "",
+      "istro_romanian_jeian": "rože"
+    },
+    {
+      "no": 60,
+      "romanian": "iarbă",
+      "istro_romanian_south": "i̭årbę",
+      "istro_romanian_jeian": "i̭årba"
+    },
+    {
+      "no": 61,
+      "romanian": "frânghie",
+      "istro_romanian_south": "",
+      "istro_romanian_jeian": ""
+    },
+    {
+      "no": 62,
+      "romanian": "piele",
+      "istro_romanian_south": "cože",
+      "istro_romanian_jeian": "cože"
+    },
+    {
+      "no": 63,
+      "romanian": "carne",
+      "istro_romanian_south": "cårne",
+      "istro_romanian_jeian": "cårne"
+    },
+    {
+      "no": 64,
+      "romanian": "sânge",
+      "istro_romanian_south": "sânže, sânze",
+      "istro_romanian_jeian": "sânže, sânze"
+    },
+    {
+      "no": 65,
+      "romanian": "os",
+      "istro_romanian_south": "os",
+      "istro_romanian_jeian": "os"
+    },
+    {
+      "no": 66,
+      "romanian": "grăsime",
+      "istro_romanian_south": "måst",
+      "istro_romanian_jeian": "måst"
+    },
+    {
+      "no": 67,
+      "romanian": "ou",
+      "istro_romanian_south": "ov",
+      "istro_romanian_jeian": "ov"
+    },
+    {
+      "no": 68,
+      "romanian": "corn",
+      "istro_romanian_south": "corn",
+      "istro_romanian_jeian": "corn"
+    },
+    {
+      "no": 69,
+      "romanian": "coadă",
+      "istro_romanian_south": "codę",
+      "istro_romanian_jeian": "coda"
+    },
+    {
+      "no": 70,
+      "romanian": "pană",
+      "istro_romanian_south": "",
+      "istro_romanian_jeian": "pęna"
+    },
+    {
+      "no": 71,
+      "romanian": "păr (de pe cap)",
+      "istro_romanian_south": "per",
+      "istro_romanian_jeian": "per"
+    },
+    {
+      "no": 72,
+      "romanian": "cap",
+      "istro_romanian_south": "cåp",
+      "istro_romanian_jeian": "cåp"
+    },
+    {
+      "no": 73,
+      "romanian": "ureche",
+      "istro_romanian_south": "urecl’ę",
+      "istro_romanian_jeian": "urecl’ę"
+    },
+    {
+      "no": 74,
+      "romanian": "ochi",
+      "istro_romanian_south": "ocl’u",
+      "istro_romanian_jeian": "ocl’u"
+    },
+    {
+      "no": 75,
+      "romanian": "nas",
+      "istro_romanian_south": "nås",
+      "istro_romanian_jeian": "nås"
+    },
+    {
+      "no": 76,
+      "romanian": "gură",
+      "istro_romanian_south": "gurę",
+      "istro_romanian_jeian": "ɣura"
+    },
+    {
+      "no": 77,
+      "romanian": "dinte",
+      "istro_romanian_south": "dint",
+      "istro_romanian_jeian": "dinte"
+    },
+    {
+      "no": 78,
+      "romanian": "limbă",
+      "istro_romanian_south": "limbę",
+      "istro_romanian_jeian": "limba"
+    },
+    {
+      "no": 79,
+      "romanian": "unghie",
+      "istro_romanian_south": "ungl’e",
+      "istro_romanian_jeian": "ungl’e"
+    },
+    {
+      "no": 80,
+      "romanian": "laba piciorului",
+      "istro_romanian_south": "pičor, pițor",
+      "istro_romanian_jeian": "pičor, pițor"
+    },
+    {
+      "no": 81,
+      "romanian": "picior",
+      "istro_romanian_south": "pičor, pițor",
+      "istro_romanian_jeian": "pičor, pițor"
+    },
+    {
+      "no": 82,
+      "romanian": "genunchi",
+      "istro_romanian_south": "žeruncl’u, zeruncl’u",
+      "istro_romanian_jeian": "žeruncl’u, zeruncl’u"
+    },
+    {
+      "no": 83,
+      "romanian": "mână",
+      "istro_romanian_south": "mâr(e)",
+      "istro_romanian_jeian": "mâr(e)"
+    },
+    {
+      "no": 84,
+      "romanian": "aripă",
+      "istro_romanian_south": "crelutę",
+      "istro_romanian_jeian": "creluta"
+    },
+    {
+      "no": 85,
+      "romanian": "burtă",
+      "istro_romanian_south": "târbuh",
+      "istro_romanian_jeian": "fole"
+    },
+    {
+      "no": 86,
+      "romanian": "mațe",
+      "istro_romanian_south": "måțe",
+      "istro_romanian_jeian": "måțe"
+    },
+    {
+      "no": 87,
+      "romanian": "gât",
+      "istro_romanian_south": "čerbiče, țârbițe/țerbițe",
+      "istro_romanian_jeian": "čerbiče, țârbițe/țerbițe"
+    },
+    {
+      "no": 88,
+      "romanian": "spate",
+      "istro_romanian_south": "spåte",
+      "istro_romanian_jeian": "spåte"
+    },
+    {
+      "no": 89,
+      "romanian": "piept",
+      "istro_romanian_south": "cl’ept",
+      "istro_romanian_jeian": "cl’ept"
+    },
+    {
+      "no": 90,
+      "romanian": "inimă",
+      "istro_romanian_south": "i̭irimę",
+      "istro_romanian_jeian": "i̭irima"
+    },
+    {
+      "no": 91,
+      "romanian": "ficat",
+      "istro_romanian_south": "ficåț (numai plural)",
+      "istro_romanian_jeian": "ficåț (numai plural)"
+    },
+    {
+      "no": 92,
+      "romanian": "a bea",
+      "istro_romanian_south": "bę",
+      "istro_romanian_jeian": "bę"
+    },
+    {
+      "no": 93,
+      "romanian": "a mânca",
+      "istro_romanian_south": "mâŋcå",
+      "istro_romanian_jeian": "mâŋcå"
+    },
+    {
+      "no": 94,
+      "romanian": "a mușca",
+      "istro_romanian_south": "mučcå",
+      "istro_romanian_jeian": "mučcå"
+    },
+    {
+      "no": 95,
+      "romanian": "a suge",
+      "istro_romanian_south": "suže",
+      "istro_romanian_jeian": "suže"
+    },
+    {
+      "no": 96,
+      "romanian": "a scuipa",
+      "istro_romanian_south": "plʼucní (perfectiv) plʼukęi̭ (imperfectiv)",
+      "istro_romanian_jeian": "plʼucní (perfectiv) plʼukęi̭ (imperfectiv)"
+    },
+    {
+      "no": 97,
+      "romanian": "a voma",
+      "istro_romanian_south": "rigę́i̭",
+      "istro_romanian_jeian": "rigę́i̭"
+    },
+    {
+      "no": 98,
+      "romanian": "a sufla",
+      "istro_romanian_south": "suflå",
+      "istro_romanian_jeian": "suflå"
+    },
+    {
+      "no": 99,
+      "romanian": "a respira",
+      "istro_romanian_south": "dihę́i̭",
+      "istro_romanian_jeian": "dihę́i̭"
+    },
+    {
+      "no": 100,
+      "romanian": "a râde",
+      "istro_romanian_south": "ârde",
+      "istro_romanian_jeian": "ârde"
+    },
+    {
+      "no": 101,
+      "romanian": "a vedea",
+      "istro_romanian_south": "vedę",
+      "istro_romanian_jeian": "vedę"
+    },
+    {
+      "no": 102,
+      "romanian": "a auzi",
+      "istro_romanian_south": "avzi",
+      "istro_romanian_jeian": "avzi"
+    },
+    {
+      "no": 103,
+      "romanian": "a ști",
+      "istro_romanian_south": "ști",
+      "istro_romanian_jeian": "ști"
+    },
+    {
+      "no": 104,
+      "romanian": "a (se) gândi",
+      "istro_romanian_south": "misli",
+      "istro_romanian_jeian": "misli"
+    },
+    {
+      "no": 105,
+      "romanian": "a mirosi",
+      "istro_romanian_south": "disi",
+      "istro_romanian_jeian": "disi"
+    },
+    {
+      "no": 106,
+      "romanian": "a se teme",
+      "istro_romanian_south": "teme",
+      "istro_romanian_jeian": "teme"
+    },
+    {
+      "no": 107,
+      "romanian": "a dormi",
+      "istro_romanian_south": "durmi",
+      "istro_romanian_jeian": "durmi"
+    },
+    {
+      "no": 108,
+      "romanian": "a trăi",
+      "istro_romanian_south": "živi, zivi",
+      "istro_romanian_jeian": "živi, zivi"
+    },
+    {
+      "no": 109,
+      "romanian": "a muri",
+      "istro_romanian_south": "muri",
+      "istro_romanian_jeian": "muri"
+    },
+    {
+      "no": 110,
+      "romanian": "ucide",
+      "istro_romanian_south": "učide, uțide",
+      "istro_romanian_jeian": "učide, uțide"
+    },
+    {
+      "no": 111,
+      "romanian": "a lupta",
+      "istro_romanian_south": "bori se",
+      "istro_romanian_jeian": "bori se"
+    },
+    {
+      "no": 112,
+      "romanian": "a vâna",
+      "istro_romanian_south": "lovi",
+      "istro_romanian_jeian": "lovi"
+    },
+    {
+      "no": 113,
+      "romanian": "a lovi",
+      "istro_romanian_south": "tuči, tuți",
+      "istro_romanian_jeian": "tuči, tuți"
+    },
+    {
+      "no": 114,
+      "romanian": "a tăia",
+      "istro_romanian_south": "talʼå",
+      "istro_romanian_jeian": "talʼå"
+    },
+    {
+      "no": 115,
+      "romanian": "a despica",
+      "istro_romanian_south": "peștęi̭",
+      "istro_romanian_jeian": "sțipęi̭"
+    },
+    {
+      "no": 116,
+      "romanian": "a împunge",
+      "istro_romanian_south": "nebodi",
+      "istro_romanian_jeian": "nebodi"
+    },
+    {
+      "no": 117,
+      "romanian": "a zgâria",
+      "istro_romanian_south": "",
+      "istro_romanian_jeian": ""
+    },
+    {
+      "no": 118,
+      "romanian": "a săpa",
+      "istro_romanian_south": "sapå",
+      "istro_romanian_jeian": "sapå"
+    },
+    {
+      "no": 119,
+      "romanian": "a înota",
+      "istro_romanian_south": "plivi",
+      "istro_romanian_jeian": "plivi"
+    },
+    {
+      "no": 120,
+      "romanian": "a zbura",
+      "istro_romanian_south": "leti",
+      "istro_romanian_jeian": "leti"
+    },
+    {
+      "no": 121,
+      "romanian": "a umbla",
+      "istro_romanian_south": "âmnå",
+      "istro_romanian_jeian": "âmnå"
+    },
+    {
+      "no": 122,
+      "romanian": "a veni",
+      "istro_romanian_south": "veri, viri",
+      "istro_romanian_jeian": "veri, viri"
+    },
+    {
+      "no": 123,
+      "romanian": "a se culca",
+      "istro_romanian_south": "cucå se",
+      "istro_romanian_jeian": "cucå se"
+    },
+    {
+      "no": 123,
+      "romanian": "a sta culcat",
+      "istro_romanian_south": "začå, zațå",
+      "istro_romanian_jeian": "začå, zațå"
+    },
+    {
+      "no": 124,
+      "romanian": "a se așeza a ședea",
+      "istro_romanian_south": "ședę, sedę",
+      "istro_romanian_jeian": "ședę, sedę"
+    },
+    {
+      "no": 125,
+      "romanian": "a sta",
+      "istro_romanian_south": "stå",
+      "istro_romanian_jeian": "stå"
+    },
+    {
+      "no": 126,
+      "romanian": "a se întoarce",
+      "istro_romanian_south": "turnå (se)",
+      "istro_romanian_jeian": "turnå (se)"
+    },
+    {
+      "no": 127,
+      "romanian": "a cădea",
+      "istro_romanian_south": "cadę",
+      "istro_romanian_jeian": "cadę"
+    },
+    {
+      "no": 128,
+      "romanian": "a da",
+      "istro_romanian_south": "då",
+      "istro_romanian_jeian": "då"
+    },
+    {
+      "no": 129,
+      "romanian": "a ține",
+      "istro_romanian_south": "țire",
+      "istro_romanian_jeian": "țire"
+    },
+    {
+      "no": 130,
+      "romanian": "a strânge",
+      "istro_romanian_south": "",
+      "istro_romanian_jeian": ""
+    },
+    {
+      "no": 131,
+      "romanian": "a freca",
+      "istro_romanian_south": "",
+      "istro_romanian_jeian": ""
+    },
+    {
+      "no": 132,
+      "romanian": "a spăla",
+      "istro_romanian_south": "spelå",
+      "istro_romanian_jeian": "spelå"
+    },
+    {
+      "no": 133,
+      "romanian": "a șterge",
+      "istro_romanian_south": "",
+      "istro_romanian_jeian": ""
+    },
+    {
+      "no": 134,
+      "romanian": "a trage",
+      "istro_romanian_south": "tråže",
+      "istro_romanian_jeian": "tråže"
+    },
+    {
+      "no": 135,
+      "romanian": "a împinge",
+      "istro_romanian_south": "porini (perfectiv) porivui̭ (imperfectiv)",
+      "istro_romanian_jeian": "porini (perfectiv) porivui̭ (imperfectiv)"
+    },
+    {
+      "no": 136,
+      "romanian": "a arunca",
+      "istro_romanian_south": "trisni",
+      "istro_romanian_jeian": "trisni"
+    },
+    {
+      "no": 137,
+      "romanian": "a lega",
+      "istro_romanian_south": "legå",
+      "istro_romanian_jeian": "legå"
+    },
+    {
+      "no": 138,
+      "romanian": "a coase",
+      "istro_romanian_south": "cose",
+      "istro_romanian_jeian": "cose"
+    },
+    {
+      "no": 139,
+      "romanian": "a număra",
+      "istro_romanian_south": "",
+      "istro_romanian_jeian": ""
+    },
+    {
+      "no": 140,
+      "romanian": "a spune",
+      "istro_romanian_south": "spure",
+      "istro_romanian_jeian": "spure"
+    },
+    {
+      "no": 140,
+      "romanian": "a zice",
+      "istro_romanian_south": "ziče, zițe",
+      "istro_romanian_jeian": "ziče, zițe"
+    },
+    {
+      "no": 141,
+      "romanian": "a cânta",
+      "istro_romanian_south": "cântå",
+      "istro_romanian_jeian": "cântå"
+    },
+    {
+      "no": 142,
+      "romanian": "a (se) juca",
+      "istro_romanian_south": "igręi̭ (se)",
+      "istro_romanian_jeian": "igręi̭ (se)"
+    },
+    {
+      "no": 143,
+      "romanian": "a pluti",
+      "istro_romanian_south": "plivi",
+      "istro_romanian_jeian": "plivi"
+    },
+    {
+      "no": 144,
+      "romanian": "a curge",
+      "istro_romanian_south": "",
+      "istro_romanian_jeian": ""
+    },
+    {
+      "no": 145,
+      "romanian": "a îngheța",
+      "istro_romanian_south": "ledi (imperfectiv) zaledi (perfectiv)",
+      "istro_romanian_jeian": "ledi (imperfectiv) zaledi (perfectiv)"
+    },
+    {
+      "no": 146,
+      "romanian": "a se umfla",
+      "istro_romanian_south": "âmflå se",
+      "istro_romanian_jeian": "âmflå se"
+    },
+    {
+      "no": 147,
+      "romanian": "soare",
+      "istro_romanian_south": "sore",
+      "istro_romanian_jeian": "sore"
+    },
+    {
+      "no": 148,
+      "romanian": "lună",
+      "istro_romanian_south": "lurę",
+      "istro_romanian_jeian": "lurę"
+    },
+    {
+      "no": 149,
+      "romanian": "stea",
+      "istro_romanian_south": "stę",
+      "istro_romanian_jeian": "stę"
+    },
+    {
+      "no": 150,
+      "romanian": "apă",
+      "istro_romanian_south": "åpę",
+      "istro_romanian_jeian": "åpa"
+    },
+    {
+      "no": 151,
+      "romanian": "ploaie",
+      "istro_romanian_south": "ploi̭e",
+      "istro_romanian_jeian": "ɣodina"
+    },
+    {
+      "no": 152,
+      "romanian": "râu",
+      "istro_romanian_south": "potoc",
+      "istro_romanian_jeian": "potoc"
+    },
+    {
+      "no": 153,
+      "romanian": "lac",
+      "istro_romanian_south": "låc",
+      "istro_romanian_jeian": "låc"
+    },
+    {
+      "no": 154,
+      "romanian": "mare (substantiv)",
+      "istro_romanian_south": "måre",
+      "istro_romanian_jeian": "måre"
+    },
+    {
+      "no": 155,
+      "romanian": "sare",
+      "istro_romanian_south": "såre",
+      "istro_romanian_jeian": "såre"
+    },
+    {
+      "no": 156,
+      "romanian": "piatră",
+      "istro_romanian_south": "ârpę",
+      "istro_romanian_jeian": "ârpa"
+    },
+    {
+      "no": 157,
+      "romanian": "nisip",
+      "istro_romanian_south": "salbun",
+      "istro_romanian_jeian": "salbun"
+    },
+    {
+      "no": 158,
+      "romanian": "praf",
+      "istro_romanian_south": "",
+      "istro_romanian_jeian": ""
+    },
+    {
+      "no": 159,
+      "romanian": "pământ",
+      "istro_romanian_south": "pemint",
+      "istro_romanian_jeian": "pemint"
+    },
+    {
+      "no": 160,
+      "romanian": "nor",
+      "istro_romanian_south": "oblåc",
+      "istro_romanian_jeian": "oblåc"
+    },
+    {
+      "no": 161,
+      "romanian": "ceață",
+      "istro_romanian_south": "",
+      "istro_romanian_jeian": "mâɣla"
+    },
+    {
+      "no": 162,
+      "romanian": "cer",
+      "istro_romanian_south": "čer, țer",
+      "istro_romanian_jeian": "čer, țer"
+    },
+    {
+      "no": 163,
+      "romanian": "vânt",
+      "istro_romanian_south": "",
+      "istro_romanian_jeian": ""
+    },
+    {
+      "no": 164,
+      "romanian": "zăpadă",
+      "istro_romanian_south": "nę",
+      "istro_romanian_jeian": "nę"
+    },
+    {
+      "no": 165,
+      "romanian": "gheață",
+      "istro_romanian_south": "glʼåțę",
+      "istro_romanian_jeian": "ɣlʼåța"
+    },
+    {
+      "no": 166,
+      "romanian": "fum",
+      "istro_romanian_south": "dim",
+      "istro_romanian_jeian": "dim"
+    },
+    {
+      "no": 167,
+      "romanian": "foc",
+      "istro_romanian_south": "foc",
+      "istro_romanian_jeian": "foc"
+    },
+    {
+      "no": 168,
+      "romanian": "cenușă",
+      "istro_romanian_south": "čerușe, țeruse/țerușe",
+      "istro_romanian_jeian": "čerușe, țeruse/țerușe"
+    },
+    {
+      "no": 169,
+      "romanian": "a arde",
+      "istro_romanian_south": "årde (intranzitiv) pali (tranzitiv)",
+      "istro_romanian_jeian": "årde (intranzitiv) pali (tranzitiv)"
+    },
+    {
+      "no": 170,
+      "romanian": "drum, cale",
+      "istro_romanian_south": "cåle",
+      "istro_romanian_jeian": "cåle"
+    },
+    {
+      "no": 171,
+      "romanian": "munte",
+      "istro_romanian_south": "codru",
+      "istro_romanian_jeian": "codru"
+    },
+    {
+      "no": 172,
+      "romanian": "roșu",
+      "istro_romanian_south": "roi̭șu",
+      "istro_romanian_jeian": "roi̭șu"
+    },
+    {
+      "no": 173,
+      "romanian": "verde",
+      "istro_romanian_south": "vęrde, zelen",
+      "istro_romanian_jeian": "vęrde, zelen"
+    },
+    {
+      "no": 174,
+      "romanian": "galben",
+      "istro_romanian_south": "žut",
+      "istro_romanian_jeian": "žut"
+    },
+    {
+      "no": 175,
+      "romanian": "alb",
+      "istro_romanian_south": "åb",
+      "istro_romanian_jeian": "åb"
+    },
+    {
+      "no": 176,
+      "romanian": "negru",
+      "istro_romanian_south": "negru",
+      "istro_romanian_jeian": "negru"
+    },
+    {
+      "no": 177,
+      "romanian": "noapte",
+      "istro_romanian_south": "nopte",
+      "istro_romanian_jeian": "nopte"
+    },
+    {
+      "no": 178,
+      "romanian": "zi",
+      "istro_romanian_south": "zi",
+      "istro_romanian_jeian": "zi"
+    },
+    {
+      "no": 179,
+      "romanian": "an",
+      "istro_romanian_south": "ån",
+      "istro_romanian_jeian": "ån"
+    },
+    {
+      "no": 180,
+      "romanian": "cald",
+      "istro_romanian_south": "cåd",
+      "istro_romanian_jeian": "cåd"
+    },
+    {
+      "no": 181,
+      "romanian": "rece",
+      "istro_romanian_south": "råče, råțe",
+      "istro_romanian_jeian": "råče, råțe"
+    },
+    {
+      "no": 182,
+      "romanian": "plin",
+      "istro_romanian_south": "pl’ir",
+      "istro_romanian_jeian": "pl’ir"
+    },
+    {
+      "no": 183,
+      "romanian": "nou",
+      "istro_romanian_south": "nov",
+      "istro_romanian_jeian": "nov"
+    },
+    {
+      "no": 184,
+      "romanian": "vechi",
+      "istro_romanian_south": "betâr",
+      "istro_romanian_jeian": "betâr"
+    },
+    {
+      "no": 185,
+      "romanian": "bun",
+      "istro_romanian_south": "bur",
+      "istro_romanian_jeian": "bur"
+    },
+    {
+      "no": 186,
+      "romanian": "rău",
+      "istro_romanian_south": "rev",
+      "istro_romanian_jeian": "rev"
+    },
+    {
+      "no": 187,
+      "romanian": "putred",
+      "istro_romanian_south": "gńivu",
+      "istro_romanian_jeian": "ɣńii̭u"
+    },
+    {
+      "no": 188,
+      "romanian": "murdar",
+      "istro_romanian_south": "sporâc",
+      "istro_romanian_jeian": "sporâc"
+    },
+    {
+      "no": 189,
+      "romanian": "drept (rectiliniu)",
+      "istro_romanian_south": "drit",
+      "istro_romanian_jeian": "drit"
+    },
+    {
+      "no": 190,
+      "romanian": "rotund",
+      "istro_romanian_south": "tond",
+      "istro_romanian_jeian": "tond"
+    },
+    {
+      "no": 191,
+      "romanian": "ascuțit",
+      "istro_romanian_south": "",
+      "istro_romanian_jeian": "oștâr, oștrile"
+    },
+    {
+      "no": 192,
+      "romanian": "tocit, bont",
+      "istro_romanian_south": "tup",
+      "istro_romanian_jeian": "tup"
+    },
+    {
+      "no": 193,
+      "romanian": "neted",
+      "istro_romanian_south": "ravân",
+      "istro_romanian_jeian": "ravân"
+    },
+    {
+      "no": 194,
+      "romanian": "umed, ud",
+      "istro_romanian_south": "ud",
+      "istro_romanian_jeian": "ud"
+    },
+    {
+      "no": 195,
+      "romanian": "uscat",
+      "istro_romanian_south": "uscåt",
+      "istro_romanian_jeian": "uscåt"
+    },
+    {
+      "no": 196,
+      "romanian": "corect",
+      "istro_romanian_south": "",
+      "istro_romanian_jeian": ""
+    },
+    {
+      "no": 197,
+      "romanian": "aproape",
+      "istro_romanian_south": "(a)prope",
+      "istro_romanian_jeian": "(a)prope"
+    },
+    {
+      "no": 198,
+      "romanian": "departe",
+      "istro_romanian_south": "lårgo",
+      "istro_romanian_jeian": "lårgo"
+    },
+    {
+      "no": 199,
+      "romanian": "drept (contrarul lui „stâng”)",
+      "istro_romanian_south": "desni(le)",
+      "istro_romanian_jeian": "desni(le)"
+    },
+    {
+      "no": 200,
+      "romanian": "stâng",
+      "istro_romanian_south": "livi",
+      "istro_romanian_jeian": "livi"
+    },
+    {
+      "no": 201,
+      "romanian": "la",
+      "istro_romanian_south": "la",
+      "istro_romanian_jeian": "la"
+    },
+    {
+      "no": 202,
+      "romanian": "în",
+      "istro_romanian_south": "ân",
+      "istro_romanian_jeian": "ân"
+    },
+    {
+      "no": 203,
+      "romanian": "cu",
+      "istro_romanian_south": "cu",
+      "istro_romanian_jeian": "cu"
+    },
+    {
+      "no": 204,
+      "romanian": "și",
+      "istro_romanian_south": "și",
+      "istro_romanian_jeian": "și"
+    },
+    {
+      "no": 205,
+      "romanian": "dacă",
+      "istro_romanian_south": "se",
+      "istro_romanian_jeian": "se"
+    },
+    {
+      "no": 206,
+      "romanian": "pentru că",
+      "istro_romanian_south": "perke",
+      "istro_romanian_jeian": "perke"
+    },
+    {
+      "no": 207,
+      "romanian": "nume",
+      "istro_romanian_south": "lume",
+      "istro_romanian_jeian": "lume"
+    }
+  ],
+  "meta": {
+    "title": "Lista Swadesh a limbii istroromâne (cu echivalente în română) - Free Download",
+    "description": "Lista Swadesh de 207 cuvinte de bază în istroromână — graiurile din sud și graiul din Jeiăn (Žejane, Istria) — cu echivalentele în limba română, după Wikipedia în limba română. Contains 209 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Lista Swadesh a limbii istroromâne (cu echivalente în română) | ListBase",
+    "seo_description": "Download Lista Swadesh a limbii istroromâne (cu echivalente în română) — 209 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 209 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ro.wikipedia.org/wiki/Lista_Swadesh_a_limbii_istroromâne"
+    ]
+  }
+}
