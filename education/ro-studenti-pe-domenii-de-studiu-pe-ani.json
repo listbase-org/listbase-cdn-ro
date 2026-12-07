@@ -1,0 +1,286 @@
+{
+  "id": "ro-studenti-pe-domenii-de-studiu-pe-ani",
+  "name": "Studenți în învățământul terțiar din România pe domenii de studiu (2013–2025)",
+  "title": "Studenți în învățământul terțiar din România pe domenii de studiu (2013–2025)",
+  "description": "Numărul studenților înscriși în învățământul terțiar (ISCED 5–8) din România pe ani — total, femei și pe domenii largi de studiu (educație, arte și științe umaniste, științe sociale, afaceri și drept, științe naturale și matematică, TIC, inginerie, agricultură și veterinară, sănătate și asistență socială, servicii), conform datelor Eurostat.",
+  "category": "education",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_enrt03/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_enrt03/default/table",
+  "updated": "2026-12",
+  "record_count": 13,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "students_total",
+      "label": "Students Total",
+      "type": "number"
+    },
+    {
+      "key": "female_students",
+      "label": "Female Students",
+      "type": "number"
+    },
+    {
+      "key": "education",
+      "label": "Education",
+      "type": "number"
+    },
+    {
+      "key": "arts_humanities",
+      "label": "Arts Humanities",
+      "type": "number"
+    },
+    {
+      "key": "social_sciences_journalism_information",
+      "label": "Social Sciences Journalism Information",
+      "type": "number"
+    },
+    {
+      "key": "business_administration_law",
+      "label": "Business Administration Law",
+      "type": "number"
+    },
+    {
+      "key": "natural_sciences_mathematics_statistics",
+      "label": "Natural Sciences Mathematics Statistics",
+      "type": "number"
+    },
+    {
+      "key": "ict",
+      "label": "Ict",
+      "type": "number"
+    },
+    {
+      "key": "engineering_manufacturing_construction",
+      "label": "Engineering Manufacturing Construction",
+      "type": "number"
+    },
+    {
+      "key": "agriculture_forestry_fisheries_veterinary",
+      "label": "Agriculture Forestry Fisheries Veterinary",
+      "type": "number"
+    },
+    {
+      "key": "health_welfare",
+      "label": "Health Welfare",
+      "type": "number"
+    },
+    {
+      "key": "services",
+      "label": "Services",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2013,
+      "students_total": 618157,
+      "female_students": 333226,
+      "education": 12137,
+      "arts_humanities": 54194,
+      "social_sciences_journalism_information": 89088,
+      "business_administration_law": 155504,
+      "natural_sciences_mathematics_statistics": 26752,
+      "ict": 8243,
+      "engineering_manufacturing_construction": 160669,
+      "agriculture_forestry_fisheries_veterinary": 17436,
+      "health_welfare": 77074,
+      "services": 17060
+    },
+    {
+      "year": 2014,
+      "students_total": 578706,
+      "female_students": 311256,
+      "education": 11071,
+      "arts_humanities": 52824,
+      "social_sciences_journalism_information": 81510,
+      "business_administration_law": 133393,
+      "natural_sciences_mathematics_statistics": 30092,
+      "ict": 11287,
+      "engineering_manufacturing_construction": 148307,
+      "agriculture_forestry_fisheries_veterinary": 18387,
+      "health_welfare": 74880,
+      "services": 16955
+    },
+    {
+      "year": 2015,
+      "students_total": 541653,
+      "female_students": 290671,
+      "education": 14236,
+      "arts_humanities": 49579,
+      "social_sciences_journalism_information": 46493,
+      "business_administration_law": 136930,
+      "natural_sciences_mathematics_statistics": 28592,
+      "ict": 34610,
+      "engineering_manufacturing_construction": 116655,
+      "agriculture_forestry_fisheries_veterinary": 25562,
+      "health_welfare": 68230,
+      "services": 20766
+    },
+    {
+      "year": 2016,
+      "students_total": 535218,
+      "female_students": 288432,
+      "education": 16160,
+      "arts_humanities": 49168,
+      "social_sciences_journalism_information": 46527,
+      "business_administration_law": 128471,
+      "natural_sciences_mathematics_statistics": 27385,
+      "ict": 32661,
+      "engineering_manufacturing_construction": 118621,
+      "agriculture_forestry_fisheries_veterinary": 25742,
+      "health_welfare": 68933,
+      "services": 21550
+    },
+    {
+      "year": 2017,
+      "students_total": 531586,
+      "female_students": 286636,
+      "education": 17247,
+      "arts_humanities": 48397,
+      "social_sciences_journalism_information": 45244,
+      "business_administration_law": 127233,
+      "natural_sciences_mathematics_statistics": 24473,
+      "ict": 34814,
+      "engineering_manufacturing_construction": 114623,
+      "agriculture_forestry_fisheries_veterinary": 25669,
+      "health_welfare": 72490,
+      "services": 21396
+    },
+    {
+      "year": 2018,
+      "students_total": 538871,
+      "female_students": 291843,
+      "education": 17860,
+      "arts_humanities": 48979,
+      "social_sciences_journalism_information": 47433,
+      "business_administration_law": 128375,
+      "natural_sciences_mathematics_statistics": 24486,
+      "ict": 36662,
+      "engineering_manufacturing_construction": 113047,
+      "agriculture_forestry_fisheries_veterinary": 25102,
+      "health_welfare": 74065,
+      "services": 22862
+    },
+    {
+      "year": 2019,
+      "students_total": 533749,
+      "female_students": 290865,
+      "education": 17637,
+      "arts_humanities": 48385,
+      "social_sciences_journalism_information": 46858,
+      "business_administration_law": 128096,
+      "natural_sciences_mathematics_statistics": 23396,
+      "ict": 37545,
+      "engineering_manufacturing_construction": 111578,
+      "agriculture_forestry_fisheries_veterinary": 23999,
+      "health_welfare": 73430,
+      "services": 22825
+    },
+    {
+      "year": 2020,
+      "students_total": 543299,
+      "female_students": 296622,
+      "education": 18984,
+      "arts_humanities": 48446,
+      "social_sciences_journalism_information": 49108,
+      "business_administration_law": 130972,
+      "natural_sciences_mathematics_statistics": 23722,
+      "ict": 39147,
+      "engineering_manufacturing_construction": 110940,
+      "agriculture_forestry_fisheries_veterinary": 24191,
+      "health_welfare": 75651,
+      "services": 22138
+    },
+    {
+      "year": 2021,
+      "students_total": 560490,
+      "female_students": 308222,
+      "education": 20866,
+      "arts_humanities": 49617,
+      "social_sciences_journalism_information": 49063,
+      "business_administration_law": 137132,
+      "natural_sciences_mathematics_statistics": 24200,
+      "ict": 39458,
+      "engineering_manufacturing_construction": 113605,
+      "agriculture_forestry_fisheries_veterinary": 25368,
+      "health_welfare": 78536,
+      "services": 22645
+    },
+    {
+      "year": 2022,
+      "students_total": 554007,
+      "female_students": 307677,
+      "education": 21764,
+      "arts_humanities": 48973,
+      "social_sciences_journalism_information": 48597,
+      "business_administration_law": 135968,
+      "natural_sciences_mathematics_statistics": 23670,
+      "ict": 40063,
+      "engineering_manufacturing_construction": 107435,
+      "agriculture_forestry_fisheries_veterinary": 25107,
+      "health_welfare": 79646,
+      "services": 22784
+    },
+    {
+      "year": 2023,
+      "students_total": 538720,
+      "female_students": 298137,
+      "education": 21464,
+      "arts_humanities": 47100,
+      "social_sciences_journalism_information": 47392,
+      "business_administration_law": 129303,
+      "natural_sciences_mathematics_statistics": 22673,
+      "ict": 39973,
+      "engineering_manufacturing_construction": 103611,
+      "agriculture_forestry_fisheries_veterinary": 24903,
+      "health_welfare": 80998,
+      "services": 21303
+    },
+    {
+      "year": 2024,
+      "students_total": 544623,
+      "female_students": 301564,
+      "education": 22774,
+      "arts_humanities": 46743,
+      "social_sciences_journalism_information": 48367,
+      "business_administration_law": 129296,
+      "natural_sciences_mathematics_statistics": 22818,
+      "ict": 39766,
+      "engineering_manufacturing_construction": 107079,
+      "agriculture_forestry_fisheries_veterinary": 25674,
+      "health_welfare": 82767,
+      "services": 19339
+    },
+    {
+      "year": 2025,
+      "students_total": 568608,
+      "female_students": 315076,
+      "education": 24521,
+      "arts_humanities": 48280,
+      "social_sciences_journalism_information": 51185,
+      "business_administration_law": 135566,
+      "natural_sciences_mathematics_statistics": 23981,
+      "ict": 40884,
+      "engineering_manufacturing_construction": 113118,
+      "agriculture_forestry_fisheries_veterinary": 25236,
+      "health_welfare": 85322,
+      "services": 20515
+    }
+  ],
+  "meta": {
+    "title": "Studenți în învățământul terțiar din România pe domenii de studiu (2013–2025) - Free Download",
+    "description": "Numărul studenților înscriși în învățământul terțiar (ISCED 5–8) din România pe ani — total, femei și pe domenii largi de studiu (educație, arte și științe umaniste, științe sociale, afaceri și drept, științe naturale și matematică, TIC, inginerie, agricultură și veterinară, sănătate și asistență socială, servicii), conform datelor Eurostat. Contains 13 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Studenți în învățământul terțiar din România pe domenii de studiu (2013–2025) | ListBase",
+    "seo_description": "Download Studenți în învățământul terțiar din România pe domenii de studiu (2013–2025) — 13 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 13 records / 13 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_enrt03/default/table"
+    ]
+  }
+}
