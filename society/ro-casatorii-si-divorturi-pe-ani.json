@@ -1,0 +1,358 @@
+{
+  "id": "ro-casatorii-si-divorturi-pe-ani",
+  "name": "Căsătorii și divorțuri în România pe ani (1990–2024)",
+  "title": "Căsătorii și divorțuri în România pe ani (1990–2024)",
+  "description": "Numărul căsătoriilor și divorțurilor din România pe ani, ratele la 1.000 de locuitori și vârsta medie la prima căsătorie pentru bărbați și femei, conform datelor Eurostat.",
+  "category": "society",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/demo_nind/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_nind/default/table",
+  "updated": "2026-12",
+  "record_count": 33,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "marriages",
+      "label": "Marriages",
+      "type": "number"
+    },
+    {
+      "key": "crude_marriage_rate_per_1000",
+      "label": "Crude Marriage Rate Per 1000",
+      "type": "number"
+    },
+    {
+      "key": "mean_age_first_marriage_men",
+      "label": "Mean Age First Marriage Men",
+      "type": "number"
+    },
+    {
+      "key": "mean_age_first_marriage_women",
+      "label": "Mean Age First Marriage Women",
+      "type": "number"
+    },
+    {
+      "key": "divorces",
+      "label": "Divorces",
+      "type": "number"
+    },
+    {
+      "key": "crude_divorce_rate_per_1000",
+      "label": "Crude Divorce Rate Per 1000",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 1990,
+      "marriages": 192652,
+      "crude_marriage_rate_per_1000": 8.3,
+      "mean_age_first_marriage_men": 25.6,
+      "mean_age_first_marriage_women": 22.4,
+      "divorces": 32966,
+      "crude_divorce_rate_per_1000": 1.4
+    },
+    {
+      "year": 1991,
+      "marriages": 183388,
+      "crude_marriage_rate_per_1000": 8,
+      "mean_age_first_marriage_men": 25.6,
+      "mean_age_first_marriage_women": 22.3,
+      "divorces": 37031,
+      "crude_divorce_rate_per_1000": 1.6
+    },
+    {
+      "year": 1992,
+      "marriages": 174593,
+      "crude_marriage_rate_per_1000": 7.7,
+      "mean_age_first_marriage_men": 25.7,
+      "mean_age_first_marriage_women": 22.4,
+      "divorces": 29290,
+      "crude_divorce_rate_per_1000": 1.3
+    },
+    {
+      "year": 1993,
+      "marriages": 161595,
+      "crude_marriage_rate_per_1000": 7.1,
+      "mean_age_first_marriage_men": 25.8,
+      "mean_age_first_marriage_women": 22.5,
+      "divorces": 31193,
+      "crude_divorce_rate_per_1000": 1.4
+    },
+    {
+      "year": 1994,
+      "marriages": 154221,
+      "crude_marriage_rate_per_1000": 6.8,
+      "mean_age_first_marriage_men": 26,
+      "mean_age_first_marriage_women": 22.7,
+      "divorces": 39663,
+      "crude_divorce_rate_per_1000": 1.7
+    },
+    {
+      "year": 1995,
+      "marriages": 153943,
+      "crude_marriage_rate_per_1000": 6.8,
+      "mean_age_first_marriage_men": 26.5,
+      "mean_age_first_marriage_women": 23.1,
+      "divorces": 34906,
+      "crude_divorce_rate_per_1000": 1.5
+    },
+    {
+      "year": 1996,
+      "marriages": 150338,
+      "crude_marriage_rate_per_1000": 6.6,
+      "mean_age_first_marriage_men": 26.5,
+      "mean_age_first_marriage_women": 23.1,
+      "divorces": 35586,
+      "crude_divorce_rate_per_1000": 1.6
+    },
+    {
+      "year": 1997,
+      "marriages": 147105,
+      "crude_marriage_rate_per_1000": 6.5,
+      "mean_age_first_marriage_men": 26.6,
+      "mean_age_first_marriage_women": 23.2,
+      "divorces": 34752,
+      "crude_divorce_rate_per_1000": 1.5
+    },
+    {
+      "year": 1998,
+      "marriages": 145303,
+      "crude_marriage_rate_per_1000": 6.5,
+      "mean_age_first_marriage_men": 26.9,
+      "mean_age_first_marriage_women": 23.4,
+      "divorces": 39985,
+      "crude_divorce_rate_per_1000": 1.8
+    },
+    {
+      "year": 1999,
+      "marriages": 140014,
+      "crude_marriage_rate_per_1000": 6.2,
+      "mean_age_first_marriage_men": 27,
+      "mean_age_first_marriage_women": 23.4,
+      "divorces": 34408,
+      "crude_divorce_rate_per_1000": 1.5
+    },
+    {
+      "year": 2000,
+      "marriages": 135808,
+      "crude_marriage_rate_per_1000": 6.1,
+      "mean_age_first_marriage_men": 27.3,
+      "mean_age_first_marriage_women": 23.7,
+      "divorces": 30725,
+      "crude_divorce_rate_per_1000": 1.4
+    },
+    {
+      "year": 2001,
+      "marriages": 129930,
+      "crude_marriage_rate_per_1000": 5.9,
+      "mean_age_first_marriage_men": 27.6,
+      "mean_age_first_marriage_women": 23.9,
+      "divorces": 31135,
+      "crude_divorce_rate_per_1000": 1.4
+    },
+    {
+      "year": 2002,
+      "marriages": 129018,
+      "crude_marriage_rate_per_1000": 5.9,
+      "mean_age_first_marriage_men": 27.7,
+      "mean_age_first_marriage_women": 24.1,
+      "divorces": 31790,
+      "crude_divorce_rate_per_1000": 1.5
+    },
+    {
+      "year": 2003,
+      "marriages": 133953,
+      "crude_marriage_rate_per_1000": 6.2,
+      "mean_age_first_marriage_men": 28,
+      "mean_age_first_marriage_women": 24.4,
+      "divorces": 33073,
+      "crude_divorce_rate_per_1000": 1.5
+    },
+    {
+      "year": 2004,
+      "marriages": 143304,
+      "crude_marriage_rate_per_1000": 6.7,
+      "mean_age_first_marriage_men": 28.7,
+      "mean_age_first_marriage_women": 25,
+      "divorces": 35225,
+      "crude_divorce_rate_per_1000": 1.6
+    },
+    {
+      "year": 2005,
+      "marriages": 141832,
+      "crude_marriage_rate_per_1000": 6.7,
+      "mean_age_first_marriage_men": 28.8,
+      "mean_age_first_marriage_women": 25.1,
+      "divorces": 33193,
+      "crude_divorce_rate_per_1000": 1.6
+    },
+    {
+      "year": 2006,
+      "marriages": 146637,
+      "crude_marriage_rate_per_1000": 6.9,
+      "mean_age_first_marriage_men": 28.8,
+      "mean_age_first_marriage_women": 25.2,
+      "divorces": 32672,
+      "crude_divorce_rate_per_1000": 1.5
+    },
+    {
+      "year": 2007,
+      "marriages": 189240,
+      "crude_marriage_rate_per_1000": 9.1,
+      "mean_age_first_marriage_men": 30,
+      "mean_age_first_marriage_women": 26.2,
+      "divorces": 36308,
+      "crude_divorce_rate_per_1000": 1.7
+    },
+    {
+      "year": 2008,
+      "marriages": 149439,
+      "crude_marriage_rate_per_1000": 7.3,
+      "mean_age_first_marriage_men": 29.1,
+      "mean_age_first_marriage_women": 25.6,
+      "divorces": 35685,
+      "crude_divorce_rate_per_1000": 1.7
+    },
+    {
+      "year": 2009,
+      "marriages": 134275,
+      "crude_marriage_rate_per_1000": 6.6,
+      "mean_age_first_marriage_men": 28.9,
+      "mean_age_first_marriage_women": 25.5,
+      "divorces": 32341,
+      "crude_divorce_rate_per_1000": 1.6
+    },
+    {
+      "year": 2010,
+      "marriages": 115778,
+      "crude_marriage_rate_per_1000": 5.7,
+      "mean_age_first_marriage_men": 29,
+      "mean_age_first_marriage_women": 25.6,
+      "divorces": 32632,
+      "crude_divorce_rate_per_1000": 1.6
+    },
+    {
+      "year": 2011,
+      "marriages": 105599,
+      "crude_marriage_rate_per_1000": 5.2,
+      "mean_age_first_marriage_men": 29.2,
+      "mean_age_first_marriage_women": 25.8,
+      "divorces": 35780,
+      "crude_divorce_rate_per_1000": 1.8
+    },
+    {
+      "year": 2013,
+      "marriages": 107507,
+      "crude_marriage_rate_per_1000": 5.4,
+      "mean_age_first_marriage_men": 29.7,
+      "mean_age_first_marriage_women": 26.3,
+      "divorces": 28507,
+      "crude_divorce_rate_per_1000": 1.4
+    },
+    {
+      "year": 2014,
+      "marriages": 118075,
+      "crude_marriage_rate_per_1000": 5.9,
+      "mean_age_first_marriage_men": 30.2,
+      "mean_age_first_marriage_women": 26.7,
+      "divorces": 27188,
+      "crude_divorce_rate_per_1000": 1.4
+    },
+    {
+      "year": 2015,
+      "marriages": 125454,
+      "crude_marriage_rate_per_1000": 6.3,
+      "mean_age_first_marriage_men": 30.3,
+      "mean_age_first_marriage_women": 26.8,
+      "divorces": 31527,
+      "crude_divorce_rate_per_1000": 1.6
+    },
+    {
+      "year": 2016,
+      "marriages": 133183,
+      "crude_marriage_rate_per_1000": 6.8,
+      "mean_age_first_marriage_men": 30.4,
+      "mean_age_first_marriage_women": 27,
+      "divorces": 30497,
+      "crude_divorce_rate_per_1000": 1.5
+    },
+    {
+      "year": 2017,
+      "marriages": 142613,
+      "crude_marriage_rate_per_1000": 7.3,
+      "mean_age_first_marriage_men": 31,
+      "mean_age_first_marriage_women": 27.5,
+      "divorces": 31147,
+      "crude_divorce_rate_per_1000": 1.6
+    },
+    {
+      "year": 2018,
+      "marriages": 143292,
+      "crude_marriage_rate_per_1000": 7.4,
+      "mean_age_first_marriage_men": 31.8,
+      "mean_age_first_marriage_women": 28.4,
+      "divorces": 30857,
+      "crude_divorce_rate_per_1000": 1.6
+    },
+    {
+      "year": 2019,
+      "marriages": 128610,
+      "crude_marriage_rate_per_1000": 6.6,
+      "mean_age_first_marriage_men": 31.7,
+      "mean_age_first_marriage_women": 28.3,
+      "divorces": 30197,
+      "crude_divorce_rate_per_1000": 1.6
+    },
+    {
+      "year": 2020,
+      "marriages": 81343,
+      "crude_marriage_rate_per_1000": 4.2,
+      "mean_age_first_marriage_men": 30.6,
+      "mean_age_first_marriage_women": 27.3,
+      "divorces": 22785,
+      "crude_divorce_rate_per_1000": 1.2
+    },
+    {
+      "year": 2022,
+      "marriages": 118300,
+      "crude_marriage_rate_per_1000": 6.2,
+      "mean_age_first_marriage_men": 31.2,
+      "mean_age_first_marriage_women": 28,
+      "divorces": 23289,
+      "crude_divorce_rate_per_1000": 1.2
+    },
+    {
+      "year": 2023,
+      "marriages": 111122,
+      "crude_marriage_rate_per_1000": 5.8,
+      "mean_age_first_marriage_men": 31.5,
+      "mean_age_first_marriage_women": 28.3,
+      "divorces": 22715,
+      "crude_divorce_rate_per_1000": 1.2
+    },
+    {
+      "year": 2024,
+      "marriages": 101442,
+      "crude_marriage_rate_per_1000": 5.3,
+      "mean_age_first_marriage_men": 31.5,
+      "mean_age_first_marriage_women": 28.4,
+      "divorces": 20692,
+      "crude_divorce_rate_per_1000": 1.1
+    }
+  ],
+  "meta": {
+    "title": "Căsătorii și divorțuri în România pe ani (1990–2024) - Free Download",
+    "description": "Numărul căsătoriilor și divorțurilor din România pe ani, ratele la 1.000 de locuitori și vârsta medie la prima căsătorie pentru bărbați și femei, conform datelor Eurostat. Contains 33 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Căsătorii și divorțuri în România pe ani (1990–2024) | ListBase",
+    "seo_description": "Download Căsătorii și divorțuri în România pe ani (1990–2024) — 33 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 33 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/demo_nind/default/table"
+    ]
+  }
+}

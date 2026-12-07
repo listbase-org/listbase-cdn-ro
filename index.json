@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-06T02:31:46.085Z",
-  "total_datasets": 565,
-  "total_records": 172668,
+  "generated": "2026-12-07T02:17:39.901Z",
+  "total_datasets": 566,
+  "total_records": 172701,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "sports",
@@ -14661,6 +14661,34 @@
         "xlsx": {
           "name": "ro-reptile-din-romania_RO.xlsx",
           "size": 8820
+        }
+      }
+    },
+    {
+      "id": "ro-casatorii-si-divorturi-pe-ani",
+      "name": "Căsătorii și divorțuri în România pe ani (1990–2024)",
+      "category": "society",
+      "record_count": 33,
+      "columns": [
+        "year",
+        "marriages",
+        "crude_marriage_rate_per_1000",
+        "mean_age_first_marriage_men",
+        "mean_age_first_marriage_women",
+        "divorces",
+        "crude_divorce_rate_per_1000"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/demo_nind/default/table",
+      "updated": "2026-12",
+      "size": 10762,
+      "files": {
+        "csv": {
+          "name": "ro-casatorii-si-divorturi-pe-ani_RO.csv",
+          "size": 1784
+        },
+        "xlsx": {
+          "name": "ro-casatorii-si-divorturi-pe-ani_RO.xlsx",
+          "size": 8134
         }
       }
     },
