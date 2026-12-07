@@ -1,0 +1,198 @@
+{
+  "id": "ro-ponderea-energiei-din-surse-regenerabile-pe-ani",
+  "name": "Ponderea energiei din surse regenerabile în România pe ani (2004–2024)",
+  "title": "Ponderea energiei din surse regenerabile în România pe ani (2004–2024)",
+  "description": "Ponderea (%) energiei din surse regenerabile în consumul final brut de energie al României — total și în transporturi, electricitate, încălzire și răcire, conform datelor Eurostat.",
+  "category": "environment",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ren/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ren/default/table",
+  "updated": "2026-12",
+  "record_count": 21,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "renewable_share_gross_final_consumption_pct",
+      "label": "Renewable Share Gross Final Consumption Pct",
+      "type": "number"
+    },
+    {
+      "key": "transport_pct",
+      "label": "Transport Pct",
+      "type": "number"
+    },
+    {
+      "key": "electricity_pct",
+      "label": "Electricity Pct",
+      "type": "number"
+    },
+    {
+      "key": "heating_cooling_pct",
+      "label": "Heating Cooling Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2004,
+      "renewable_share_gross_final_consumption_pct": 16.81,
+      "transport_pct": 1.82,
+      "electricity_pct": 28.43,
+      "heating_cooling_pct": 17.34
+    },
+    {
+      "year": 2005,
+      "renewable_share_gross_final_consumption_pct": 17.57,
+      "transport_pct": 1.87,
+      "electricity_pct": 28.77,
+      "heating_cooling_pct": 17.93
+    },
+    {
+      "year": 2006,
+      "renewable_share_gross_final_consumption_pct": 17.1,
+      "transport_pct": 1.54,
+      "electricity_pct": 28.05,
+      "heating_cooling_pct": 17.58
+    },
+    {
+      "year": 2007,
+      "renewable_share_gross_final_consumption_pct": 18.2,
+      "transport_pct": 1.64,
+      "electricity_pct": 28.11,
+      "heating_cooling_pct": 19.46
+    },
+    {
+      "year": 2008,
+      "renewable_share_gross_final_consumption_pct": 20.2,
+      "transport_pct": 1.34,
+      "electricity_pct": 28.07,
+      "heating_cooling_pct": 23.17
+    },
+    {
+      "year": 2009,
+      "renewable_share_gross_final_consumption_pct": 22.16,
+      "transport_pct": 1.3,
+      "electricity_pct": 30.89,
+      "heating_cooling_pct": 26.43
+    },
+    {
+      "year": 2010,
+      "renewable_share_gross_final_consumption_pct": 22.83,
+      "transport_pct": 1.37,
+      "electricity_pct": 30.38,
+      "heating_cooling_pct": 27.23
+    },
+    {
+      "year": 2011,
+      "renewable_share_gross_final_consumption_pct": 21.74,
+      "transport_pct": 5.54,
+      "electricity_pct": 31.13,
+      "heating_cooling_pct": 24.31
+    },
+    {
+      "year": 2012,
+      "renewable_share_gross_final_consumption_pct": 22.82,
+      "transport_pct": 4.96,
+      "electricity_pct": 33.57,
+      "heating_cooling_pct": 25.75
+    },
+    {
+      "year": 2013,
+      "renewable_share_gross_final_consumption_pct": 23.89,
+      "transport_pct": 5.45,
+      "electricity_pct": 37.52,
+      "heating_cooling_pct": 26.2
+    },
+    {
+      "year": 2014,
+      "renewable_share_gross_final_consumption_pct": 24.84,
+      "transport_pct": 4.67,
+      "electricity_pct": 41.68,
+      "heating_cooling_pct": 26.74
+    },
+    {
+      "year": 2015,
+      "renewable_share_gross_final_consumption_pct": 24.79,
+      "transport_pct": 5.49,
+      "electricity_pct": 43.16,
+      "heating_cooling_pct": 25.89
+    },
+    {
+      "year": 2016,
+      "renewable_share_gross_final_consumption_pct": 25.03,
+      "transport_pct": 6.17,
+      "electricity_pct": 42.71,
+      "heating_cooling_pct": 26.86
+    },
+    {
+      "year": 2017,
+      "renewable_share_gross_final_consumption_pct": 24.45,
+      "transport_pct": 6.56,
+      "electricity_pct": 41.97,
+      "heating_cooling_pct": 26.58
+    },
+    {
+      "year": 2018,
+      "renewable_share_gross_final_consumption_pct": 23.88,
+      "transport_pct": 6.34,
+      "electricity_pct": 41.79,
+      "heating_cooling_pct": 25.43
+    },
+    {
+      "year": 2019,
+      "renewable_share_gross_final_consumption_pct": 24.29,
+      "transport_pct": 7.85,
+      "electricity_pct": 42.62,
+      "heating_cooling_pct": 25.74
+    },
+    {
+      "year": 2020,
+      "renewable_share_gross_final_consumption_pct": 24.48,
+      "transport_pct": 8.54,
+      "electricity_pct": 43.37,
+      "heating_cooling_pct": 25.33
+    },
+    {
+      "year": 2021,
+      "renewable_share_gross_final_consumption_pct": 23.87,
+      "transport_pct": 8.92,
+      "electricity_pct": 42.68,
+      "heating_cooling_pct": 24.57
+    },
+    {
+      "year": 2022,
+      "renewable_share_gross_final_consumption_pct": 24.23,
+      "transport_pct": 8.92,
+      "electricity_pct": 43.73,
+      "heating_cooling_pct": 26.25
+    },
+    {
+      "year": 2023,
+      "renewable_share_gross_final_consumption_pct": 25.76,
+      "transport_pct": 8.39,
+      "electricity_pct": 47.39,
+      "heating_cooling_pct": 29.13
+    },
+    {
+      "year": 2024,
+      "renewable_share_gross_final_consumption_pct": 25.38,
+      "transport_pct": 8.39,
+      "electricity_pct": 47.65,
+      "heating_cooling_pct": 28.1
+    }
+  ],
+  "meta": {
+    "title": "Ponderea energiei din surse regenerabile în România pe ani (2004–2024) - Free Download",
+    "description": "Ponderea (%) energiei din surse regenerabile în consumul final brut de energie al României — total și în transporturi, electricitate, încălzire și răcire, conform datelor Eurostat. Contains 21 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Ponderea energiei din surse regenerabile în România pe ani (2004–2024) | ListBase",
+    "seo_description": "Download Ponderea energiei din surse regenerabile în România pe ani (2004–2024) — 21 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 21 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ren/default/table"
+    ]
+  }
+}

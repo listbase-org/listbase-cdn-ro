@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-07T02:17:52.125Z",
-  "total_datasets": 567,
-  "total_records": 172726,
+  "generated": "2026-12-07T02:18:03.911Z",
+  "total_datasets": 568,
+  "total_records": 172747,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "finance",
@@ -2725,6 +2725,32 @@
         "xlsx": {
           "name": "ro-parcuri-nationale-naturale_RO.xlsx",
           "size": 9033
+        }
+      }
+    },
+    {
+      "id": "ro-ponderea-energiei-din-surse-regenerabile-pe-ani",
+      "name": "Ponderea energiei din surse regenerabile în România pe ani (2004–2024)",
+      "category": "environment",
+      "record_count": 21,
+      "columns": [
+        "year",
+        "renewable_share_gross_final_consumption_pct",
+        "transport_pct",
+        "electricity_pct",
+        "heating_cooling_pct"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ren/default/table",
+      "updated": "2026-12",
+      "size": 6155,
+      "files": {
+        "csv": {
+          "name": "ro-ponderea-energiei-din-surse-regenerabile-pe-ani_RO.csv",
+          "size": 903
+        },
+        "xlsx": {
+          "name": "ro-ponderea-energiei-din-surse-regenerabile-pe-ani_RO.xlsx",
+          "size": 7457
         }
       }
     },
