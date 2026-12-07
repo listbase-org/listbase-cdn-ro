@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-07T02:17:39.901Z",
-  "total_datasets": 566,
-  "total_records": 172701,
+  "generated": "2026-12-07T02:17:52.125Z",
+  "total_datasets": 567,
+  "total_records": 172726,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 46
+      "dataset_count": 47
     },
     {
       "id": "units",
@@ -16605,6 +16605,36 @@
         "xlsx": {
           "name": "ro-dambovita-unlocode_RO.xlsx",
           "size": 9923
+        }
+      }
+    },
+    {
+      "id": "ro-decese-in-accidente-rutiere-pe-ani",
+      "name": "Persoane decedate în accidente rutiere în România pe ani (2000–2024)",
+      "category": "transport",
+      "record_count": 25,
+      "columns": [
+        "year",
+        "deaths_total",
+        "deaths_per_100k_inhabitants",
+        "on_motorways",
+        "on_urban_roads",
+        "on_rural_roads",
+        "drivers_killed",
+        "passengers_killed",
+        "pedestrians_killed"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/sdg_11_40/default/table",
+      "updated": "2026-12",
+      "size": 9707,
+      "files": {
+        "csv": {
+          "name": "ro-decese-in-accidente-rutiere-pe-ani_RO.csv",
+          "size": 1579
+        },
+        "xlsx": {
+          "name": "ro-decese-in-accidente-rutiere-pe-ani_RO.xlsx",
+          "size": 8084
         }
       }
     },
