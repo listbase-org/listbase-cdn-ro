@@ -1,0 +1,366 @@
+{
+  "id": "ro-productia-de-energie-electrica-pe-surse-pe-ani",
+  "name": "Producția brută de energie electrică în România pe surse (2005–2024)",
+  "title": "Producția brută de energie electrică în România pe surse (2005–2024)",
+  "description": "Producția brută de energie electrică a României pe ani (GWh): total și pe surse — combustibili fosili solizi (cărbune), gaze naturale, produse petroliere, energie nucleară, hidroenergie, energie eoliană și fotovoltaică, bioenergie — și ponderea surselor regenerabile, conform datelor Eurostat.",
+  "category": "environment",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table",
+  "updated": "2026-12",
+  "record_count": 20,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "total_gwh",
+      "label": "Total Gwh",
+      "type": "number"
+    },
+    {
+      "key": "solid_fossil_fuels_gwh",
+      "label": "Solid Fossil Fuels Gwh",
+      "type": "number"
+    },
+    {
+      "key": "natural_gas_gwh",
+      "label": "Natural Gas Gwh",
+      "type": "number"
+    },
+    {
+      "key": "oil_products_gwh",
+      "label": "Oil Products Gwh",
+      "type": "number"
+    },
+    {
+      "key": "nuclear_gwh",
+      "label": "Nuclear Gwh",
+      "type": "number"
+    },
+    {
+      "key": "hydro_gwh",
+      "label": "Hydro Gwh",
+      "type": "number"
+    },
+    {
+      "key": "wind_gwh",
+      "label": "Wind Gwh",
+      "type": "number"
+    },
+    {
+      "key": "solar_pv_gwh",
+      "label": "Solar Pv Gwh",
+      "type": "number"
+    },
+    {
+      "key": "bioenergy_gwh",
+      "label": "Bioenergy Gwh",
+      "type": "number"
+    },
+    {
+      "key": "renewables_total_gwh",
+      "label": "Renewables Total Gwh",
+      "type": "number"
+    },
+    {
+      "key": "renewables_share_pct",
+      "label": "Renewables Share Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2005,
+      "total_gwh": 59413.1,
+      "solid_fossil_fuels_gwh": 21916,
+      "natural_gas_gwh": 9612,
+      "oil_products_gwh": 1894,
+      "nuclear_gwh": 5555,
+      "hydro_gwh": 20206.9,
+      "wind_gwh": 0.2,
+      "solar_pv_gwh": 0,
+      "bioenergy_gwh": 6,
+      "renewables_total_gwh": 20213.1,
+      "renewables_share_pct": 34
+    },
+    {
+      "year": 2006,
+      "total_gwh": 62697.4,
+      "solid_fossil_fuels_gwh": 25146,
+      "natural_gas_gwh": 11831,
+      "oil_products_gwh": 1606,
+      "nuclear_gwh": 5632,
+      "hydro_gwh": 18355.3,
+      "wind_gwh": 0.6,
+      "solar_pv_gwh": 0,
+      "bioenergy_gwh": 4.5,
+      "renewables_total_gwh": 18360.4,
+      "renewables_share_pct": 29.3
+    },
+    {
+      "year": 2007,
+      "total_gwh": 61673.5,
+      "solid_fossil_fuels_gwh": 25096,
+      "natural_gas_gwh": 11559,
+      "oil_products_gwh": 1096,
+      "nuclear_gwh": 7709,
+      "hydro_gwh": 15966,
+      "wind_gwh": 2.5,
+      "solar_pv_gwh": 0,
+      "bioenergy_gwh": 36,
+      "renewables_total_gwh": 16004.5,
+      "renewables_share_pct": 26
+    },
+    {
+      "year": 2008,
+      "total_gwh": 64956.6,
+      "solid_fossil_fuels_gwh": 25823,
+      "natural_gas_gwh": 9924,
+      "oil_products_gwh": 700,
+      "nuclear_gwh": 11226,
+      "hydro_gwh": 17195.8,
+      "wind_gwh": 5,
+      "solar_pv_gwh": 0,
+      "bioenergy_gwh": 23.9,
+      "renewables_total_gwh": 17224.6,
+      "renewables_share_pct": 26.5
+    },
+    {
+      "year": 2009,
+      "total_gwh": 58014.1,
+      "solid_fossil_fuels_gwh": 21748,
+      "natural_gas_gwh": 7632,
+      "oil_products_gwh": 1031,
+      "nuclear_gwh": 11752,
+      "hydro_gwh": 15533.5,
+      "wind_gwh": 9.1,
+      "solar_pv_gwh": 0,
+      "bioenergy_gwh": 10.5,
+      "renewables_total_gwh": 15553.1,
+      "renewables_share_pct": 26.8
+    },
+    {
+      "year": 2010,
+      "total_gwh": 60978.9,
+      "solid_fossil_fuels_gwh": 20681,
+      "natural_gas_gwh": 7262,
+      "oil_products_gwh": 692,
+      "nuclear_gwh": 11623,
+      "hydro_gwh": 19882.9,
+      "wind_gwh": 306.3,
+      "solar_pv_gwh": 0,
+      "bioenergy_gwh": 110.5,
+      "renewables_total_gwh": 20299.8,
+      "renewables_share_pct": 33.3
+    },
+    {
+      "year": 2011,
+      "total_gwh": 62215,
+      "solid_fossil_fuels_gwh": 24782,
+      "natural_gas_gwh": 8365,
+      "oil_products_gwh": 769,
+      "nuclear_gwh": 11747,
+      "hydro_gwh": 14727.7,
+      "wind_gwh": 1387.2,
+      "solar_pv_gwh": 1.4,
+      "bioenergy_gwh": 196.7,
+      "renewables_total_gwh": 16313,
+      "renewables_share_pct": 26.2
+    },
+    {
+      "year": 2012,
+      "total_gwh": 59044.9,
+      "solid_fossil_fuels_gwh": 22901,
+      "natural_gas_gwh": 8719,
+      "oil_products_gwh": 751,
+      "nuclear_gwh": 11466,
+      "hydro_gwh": 12066.3,
+      "wind_gwh": 2639.9,
+      "solar_pv_gwh": 8,
+      "bioenergy_gwh": 211.7,
+      "renewables_total_gwh": 14925.9,
+      "renewables_share_pct": 25.3
+    },
+    {
+      "year": 2013,
+      "total_gwh": 58886.2,
+      "solid_fossil_fuels_gwh": 16936,
+      "natural_gas_gwh": 9255,
+      "oil_products_gwh": 560,
+      "nuclear_gwh": 11618,
+      "hydro_gwh": 14956.2,
+      "wind_gwh": 4520.2,
+      "solar_pv_gwh": 420.2,
+      "bioenergy_gwh": 251.3,
+      "renewables_total_gwh": 20147.8,
+      "renewables_share_pct": 34.2
+    },
+    {
+      "year": 2014,
+      "total_gwh": 65674.6,
+      "solid_fossil_fuels_gwh": 17763,
+      "natural_gas_gwh": 8104,
+      "oil_products_gwh": 486,
+      "nuclear_gwh": 11676,
+      "hydro_gwh": 18804.6,
+      "wind_gwh": 6200.9,
+      "solar_pv_gwh": 1616,
+      "bioenergy_gwh": 504.2,
+      "renewables_total_gwh": 27125.8,
+      "renewables_share_pct": 41.3
+    },
+    {
+      "year": 2015,
+      "total_gwh": 66294.9,
+      "solid_fossil_fuels_gwh": 18125,
+      "natural_gas_gwh": 9386,
+      "oil_products_gwh": 474,
+      "nuclear_gwh": 11640,
+      "hydro_gwh": 16632.1,
+      "wind_gwh": 7062.9,
+      "solar_pv_gwh": 1982,
+      "bioenergy_gwh": 523,
+      "renewables_total_gwh": 26200.2,
+      "renewables_share_pct": 39.5
+    },
+    {
+      "year": 2016,
+      "total_gwh": 65103,
+      "solid_fossil_fuels_gwh": 15881,
+      "natural_gas_gwh": 9655,
+      "oil_products_gwh": 704,
+      "nuclear_gwh": 11286,
+      "hydro_gwh": 18028.2,
+      "wind_gwh": 6590,
+      "solar_pv_gwh": 1819.7,
+      "bioenergy_gwh": 530.7,
+      "renewables_total_gwh": 26968.7,
+      "renewables_share_pct": 41.4
+    },
+    {
+      "year": 2017,
+      "total_gwh": 64296,
+      "solid_fossil_fuels_gwh": 16780.2,
+      "natural_gas_gwh": 10656.1,
+      "oil_products_gwh": 632.8,
+      "nuclear_gwh": 11508.9,
+      "hydro_gwh": 14494.5,
+      "wind_gwh": 7406.7,
+      "solar_pv_gwh": 1855.7,
+      "bioenergy_gwh": 525.2,
+      "renewables_total_gwh": 24282,
+      "renewables_share_pct": 37.8
+    },
+    {
+      "year": 2018,
+      "total_gwh": 64876.5,
+      "solid_fossil_fuels_gwh": 15645.5,
+      "natural_gas_gwh": 10521,
+      "oil_products_gwh": 598.8,
+      "nuclear_gwh": 11377.4,
+      "hydro_gwh": 17664.2,
+      "wind_gwh": 6322.2,
+      "solar_pv_gwh": 1771,
+      "bioenergy_gwh": 437.1,
+      "renewables_total_gwh": 26194.6,
+      "renewables_share_pct": 40.4
+    },
+    {
+      "year": 2019,
+      "total_gwh": 59622.8,
+      "solid_fossil_fuels_gwh": 13618.5,
+      "natural_gas_gwh": 8954.1,
+      "oil_products_gwh": 598.4,
+      "nuclear_gwh": 11280.2,
+      "hydro_gwh": 15580.6,
+      "wind_gwh": 6772.8,
+      "solar_pv_gwh": 1777.6,
+      "bioenergy_gwh": 504.1,
+      "renewables_total_gwh": 24635.2,
+      "renewables_share_pct": 41.3
+    },
+    {
+      "year": 2020,
+      "total_gwh": 55934.9,
+      "solid_fossil_fuels_gwh": 9359.9,
+      "natural_gas_gwh": 9459.6,
+      "oil_products_gwh": 600.4,
+      "nuclear_gwh": 11466.4,
+      "hydro_gwh": 15381.2,
+      "wind_gwh": 6945.5,
+      "solar_pv_gwh": 1733.4,
+      "bioenergy_gwh": 546.5,
+      "renewables_total_gwh": 24606.6,
+      "renewables_share_pct": 44
+    },
+    {
+      "year": 2021,
+      "total_gwh": 59470.3,
+      "solid_fossil_fuels_gwh": 10688.6,
+      "natural_gas_gwh": 9907,
+      "oil_products_gwh": 756.1,
+      "nuclear_gwh": 11284.3,
+      "hydro_gwh": 17411.9,
+      "wind_gwh": 6575.6,
+      "solar_pv_gwh": 1703.3,
+      "bioenergy_gwh": 652.8,
+      "renewables_total_gwh": 26343.6,
+      "renewables_share_pct": 44.3
+    },
+    {
+      "year": 2022,
+      "total_gwh": 56002.6,
+      "solid_fossil_fuels_gwh": 10365.8,
+      "natural_gas_gwh": 9333.5,
+      "oil_products_gwh": 1113.7,
+      "nuclear_gwh": 11088.7,
+      "hydro_gwh": 13976.7,
+      "wind_gwh": 6996.9,
+      "solar_pv_gwh": 1988.4,
+      "bioenergy_gwh": 647,
+      "renewables_total_gwh": 23609,
+      "renewables_share_pct": 42.2
+    },
+    {
+      "year": 2023,
+      "total_gwh": 57982.7,
+      "solid_fossil_fuels_gwh": 8058.5,
+      "natural_gas_gwh": 9151.3,
+      "oil_products_gwh": 679.8,
+      "nuclear_gwh": 11191.1,
+      "hydro_gwh": 18137,
+      "wind_gwh": 7548,
+      "solar_pv_gwh": 2227.1,
+      "bioenergy_gwh": 444.5,
+      "renewables_total_gwh": 28356.6,
+      "renewables_share_pct": 48.9
+    },
+    {
+      "year": 2024,
+      "total_gwh": 53376,
+      "solid_fossil_fuels_gwh": 7959.7,
+      "natural_gas_gwh": 9154.5,
+      "oil_products_gwh": 573.3,
+      "nuclear_gwh": 10912,
+      "hydro_gwh": 14192.6,
+      "wind_gwh": 6350.3,
+      "solar_pv_gwh": 3422.7,
+      "bioenergy_gwh": 476.5,
+      "renewables_total_gwh": 24442.1,
+      "renewables_share_pct": 45.8
+    }
+  ],
+  "meta": {
+    "title": "Producția brută de energie electrică în România pe surse (2005–2024) - Free Download",
+    "description": "Producția brută de energie electrică a României pe ani (GWh): total și pe surse — combustibili fosili solizi (cărbune), gaze naturale, produse petroliere, energie nucleară, hidroenergie, energie eoliană și fotovoltaică, bioenergie — și ponderea surselor regenerabile, conform datelor Eurostat. Contains 20 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Producția brută de energie electrică în România pe surse (2005–2024) | ListBase",
+    "seo_description": "Download Producția brută de energie electrică în România pe surse (2005–2024) — 20 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 20 records / 12 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-08T02:18:36.341Z",
-  "total_datasets": 572,
-  "total_records": 173195,
+  "generated": "2026-12-08T02:18:47.597Z",
+  "total_datasets": 573,
+  "total_records": 173215,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "finance",
@@ -2810,6 +2810,39 @@
         "xlsx": {
           "name": "ro-ponderea-energiei-din-surse-regenerabile-pe-ani_RO.xlsx",
           "size": 7457
+        }
+      }
+    },
+    {
+      "id": "ro-productia-de-energie-electrica-pe-surse-pe-ani",
+      "name": "Producția brută de energie electrică în România pe surse (2005–2024)",
+      "category": "environment",
+      "record_count": 20,
+      "columns": [
+        "year",
+        "total_gwh",
+        "solid_fossil_fuels_gwh",
+        "natural_gas_gwh",
+        "oil_products_gwh",
+        "nuclear_gwh",
+        "hydro_gwh",
+        "wind_gwh",
+        "solar_pv_gwh",
+        "bioenergy_gwh",
+        "renewables_total_gwh",
+        "renewables_share_pct"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table",
+      "updated": "2026-12",
+      "size": 10582,
+      "files": {
+        "csv": {
+          "name": "ro-productia-de-energie-electrica-pe-surse-pe-ani_RO.csv",
+          "size": 2132
+        },
+        "xlsx": {
+          "name": "ro-productia-de-energie-electrica-pe-surse-pe-ani_RO.xlsx",
+          "size": 8436
         }
       }
     },
