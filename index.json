@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-08T02:18:25.260Z",
-  "total_datasets": 571,
-  "total_records": 172778,
+  "generated": "2026-12-08T02:18:36.341Z",
+  "total_datasets": 572,
+  "total_records": 173195,
   "categories": [
     {
       "id": "agriculture",
@@ -22,7 +22,7 @@
     },
     {
       "id": "entertainment",
-      "dataset_count": 13
+      "dataset_count": 14
     },
     {
       "id": "environment",
@@ -2520,6 +2520,31 @@
         "xlsx": {
           "name": "ro-filme-propuse-oscar_RO.xlsx",
           "size": 8400
+        }
+      }
+    },
+    {
+      "id": "ro-filme-romanesti-dupa-1990-si-regizori",
+      "name": "Filme românești de după 1990 și regizorii lor (1990–2025)",
+      "category": "entertainment",
+      "record_count": 417,
+      "columns": [
+        "title",
+        "year",
+        "director",
+        "wikidata_id"
+      ],
+      "source": "https://www.wikidata.org/wiki/Wikidata:Main_Page",
+      "updated": "2026-12",
+      "size": 59504,
+      "files": {
+        "csv": {
+          "name": "ro-filme-romanesti-dupa-1990-si-regizori_RO.csv",
+          "size": 23601
+        },
+        "xlsx": {
+          "name": "ro-filme-romanesti-dupa-1990-si-regizori_RO.xlsx",
+          "size": 24087
         }
       }
     },
