@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-08T02:18:13.520Z",
-  "total_datasets": 570,
-  "total_records": 172770,
+  "generated": "2026-12-08T02:18:25.260Z",
+  "total_datasets": 571,
+  "total_records": 172778,
   "categories": [
     {
       "id": "agriculture",
@@ -94,7 +94,7 @@
     },
     {
       "id": "transport",
-      "dataset_count": 47
+      "dataset_count": 48
     },
     {
       "id": "units",
@@ -16077,6 +16077,34 @@
         "xlsx": {
           "name": "ro-arges-unlocode_RO.xlsx",
           "size": 9701
+        }
+      }
+    },
+    {
+      "id": "ro-autoturisme-pe-tip-de-combustibil-pe-ani",
+      "name": "Autoturisme înmatriculate în România pe tip de combustibil (2018–2025)",
+      "category": "transport",
+      "record_count": 8,
+      "columns": [
+        "year",
+        "cars_total",
+        "petrol",
+        "diesel",
+        "battery_electric",
+        "hybrid_petrol_electric",
+        "hybrid_diesel_electric"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/road_eqs_carpda/default/table",
+      "updated": "2026-12",
+      "size": 4176,
+      "files": {
+        "csv": {
+          "name": "ro-autoturisme-pe-tip-de-combustibil-pe-ani_RO.csv",
+          "size": 595
+        },
+        "xlsx": {
+          "name": "ro-autoturisme-pe-tip-de-combustibil-pe-ani_RO.xlsx",
+          "size": 7185
         }
       }
     },

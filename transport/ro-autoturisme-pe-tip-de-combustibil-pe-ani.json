@@ -1,0 +1,133 @@
+{
+  "id": "ro-autoturisme-pe-tip-de-combustibil-pe-ani",
+  "name": "Autoturisme înmatriculate în România pe tip de combustibil (2018–2025)",
+  "title": "Autoturisme înmatriculate în România pe tip de combustibil (2018–2025)",
+  "description": "Numărul de autoturisme înmatriculate (parcul auto) în România pe ani: total și pe tip de combustibil/propulsie — benzină, motorină, electrice și hibride (benzină-electric, motorină-electric), conform datelor Eurostat.",
+  "category": "transport",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/road_eqs_carpda/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/road_eqs_carpda/default/table",
+  "updated": "2026-12",
+  "record_count": 8,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "cars_total",
+      "label": "Cars Total",
+      "type": "number"
+    },
+    {
+      "key": "petrol",
+      "label": "Petrol",
+      "type": "number"
+    },
+    {
+      "key": "diesel",
+      "label": "Diesel",
+      "type": "number"
+    },
+    {
+      "key": "battery_electric",
+      "label": "Battery Electric",
+      "type": "number"
+    },
+    {
+      "key": "hybrid_petrol_electric",
+      "label": "Hybrid Petrol Electric",
+      "type": "number"
+    },
+    {
+      "key": "hybrid_diesel_electric",
+      "label": "Hybrid Diesel Electric",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2018,
+      "cars_total": 6452536,
+      "petrol": 3548968,
+      "diesel": 2892922,
+      "battery_electric": 1103,
+      "hybrid_petrol_electric": 13651,
+      "hybrid_diesel_electric": 1782
+    },
+    {
+      "year": 2019,
+      "cars_total": 6902984,
+      "petrol": 3653648,
+      "diesel": 3233944,
+      "battery_electric": 2798,
+      "hybrid_petrol_electric": 23119,
+      "hybrid_diesel_electric": 3327
+    },
+    {
+      "year": 2020,
+      "cars_total": 7274728,
+      "petrol": 3727421,
+      "diesel": 3518101,
+      "battery_electric": 5803,
+      "hybrid_petrol_electric": 39509,
+      "hybrid_diesel_electric": 5479
+    },
+    {
+      "year": 2021,
+      "cars_total": 7611039,
+      "petrol": 3779048,
+      "diesel": 3779497,
+      "battery_electric": 12433,
+      "hybrid_petrol_electric": 72316,
+      "hybrid_diesel_electric": 11043
+    },
+    {
+      "year": 2022,
+      "cars_total": 7865186,
+      "petrol": 3822436,
+      "diesel": 3963472,
+      "battery_electric": 24691,
+      "hybrid_petrol_electric": 110302,
+      "hybrid_diesel_electric": 17021
+    },
+    {
+      "year": 2023,
+      "cars_total": 8106570,
+      "petrol": 3869506,
+      "diesel": 4125373,
+      "battery_electric": 39271,
+      "hybrid_petrol_electric": 147724,
+      "hybrid_diesel_electric": 26018
+    },
+    {
+      "year": 2024,
+      "cars_total": 8449781,
+      "petrol": 3988219,
+      "diesel": 4322854,
+      "battery_electric": 49594,
+      "hybrid_petrol_electric": 215706,
+      "hybrid_diesel_electric": 36250
+    },
+    {
+      "year": 2025,
+      "cars_total": 8774808,
+      "petrol": 4100252,
+      "diesel": 4499536,
+      "battery_electric": 61453,
+      "hybrid_petrol_electric": 309047,
+      "hybrid_diesel_electric": 50809
+    }
+  ],
+  "meta": {
+    "title": "Autoturisme înmatriculate în România pe tip de combustibil (2018–2025) - Free Download",
+    "description": "Numărul de autoturisme înmatriculate (parcul auto) în România pe ani: total și pe tip de combustibil/propulsie — benzină, motorină, electrice și hibride (benzină-electric, motorină-electric), conform datelor Eurostat. Contains 8 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Autoturisme înmatriculate în România pe tip de combustibil (2018–2025) | ListBase",
+    "seo_description": "Download Autoturisme înmatriculate în România pe tip de combustibil (2018–2025) — 8 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 8 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/road_eqs_carpda/default/table"
+    ]
+  }
+}
