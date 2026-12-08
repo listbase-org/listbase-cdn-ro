@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-08T02:18:47.597Z",
-  "total_datasets": 573,
-  "total_records": 173215,
+  "generated": "2026-12-08T02:24:04.942Z",
+  "total_datasets": 574,
+  "total_records": 173232,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "music",
@@ -7189,6 +7189,32 @@
         "xlsx": {
           "name": "ro-studiul-limbilor-straine-in-scoli_RO.xlsx",
           "size": 7550
+        }
+      }
+    },
+    {
+      "id": "ro-capacitatea-penitenciarelor-si-numarul-detinutilor-pe-ani",
+      "name": "Capacitatea penitenciarelor și numărul deținuților în România (2008–2024)",
+      "category": "law",
+      "record_count": 17,
+      "columns": [
+        "year",
+        "official_capacity",
+        "prisoners",
+        "prisoners_per_100k",
+        "occupancy_pct"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/crim_pris_cap/default/table",
+      "updated": "2026-12",
+      "size": 4946,
+      "files": {
+        "csv": {
+          "name": "ro-capacitatea-penitenciarelor-si-numarul-detinutilor-pe-ani_RO.csv",
+          "size": 731
+        },
+        "xlsx": {
+          "name": "ro-capacitatea-penitenciarelor-si-numarul-detinutilor-pe-ani_RO.xlsx",
+          "size": 7319
         }
       }
     },

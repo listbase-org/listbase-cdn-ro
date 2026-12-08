@@ -1,0 +1,170 @@
+{
+  "id": "ro-capacitatea-penitenciarelor-si-numarul-detinutilor-pe-ani",
+  "name": "Capacitatea penitenciarelor și numărul deținuților în România (2008–2024)",
+  "title": "Capacitatea penitenciarelor și numărul deținuților în România (2008–2024)",
+  "description": "Capacitatea oficială a penitenciarelor, numărul efectiv de persoane private de libertate (arestați preventiv și condamnați), numărul de deținuți la 100.000 de locuitori și gradul de ocupare (%) în România pe ani, conform datelor Eurostat.",
+  "category": "law",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/crim_pris_cap/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/crim_pris_cap/default/table",
+  "updated": "2026-12",
+  "record_count": 17,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "official_capacity",
+      "label": "Official Capacity",
+      "type": "number"
+    },
+    {
+      "key": "prisoners",
+      "label": "Prisoners",
+      "type": "number"
+    },
+    {
+      "key": "prisoners_per_100k",
+      "label": "Prisoners Per 100k",
+      "type": "number"
+    },
+    {
+      "key": "occupancy_pct",
+      "label": "Occupancy Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2008,
+      "official_capacity": 34299,
+      "prisoners": 26212,
+      "prisoners_per_100k": 127,
+      "occupancy_pct": 76.4
+    },
+    {
+      "year": 2009,
+      "official_capacity": 33960,
+      "prisoners": 26716,
+      "prisoners_per_100k": 130.7,
+      "occupancy_pct": 78.7
+    },
+    {
+      "year": 2010,
+      "official_capacity": 34165,
+      "prisoners": 28244,
+      "prisoners_per_100k": 131.6,
+      "occupancy_pct": 82.7
+    },
+    {
+      "year": 2011,
+      "official_capacity": 26618,
+      "prisoners": 30694,
+      "prisoners_per_100k": 143.3,
+      "occupancy_pct": 115.3
+    },
+    {
+      "year": 2012,
+      "official_capacity": 27125,
+      "prisoners": 31817,
+      "prisoners_per_100k": 158.3,
+      "occupancy_pct": 117.3
+    },
+    {
+      "year": 2013,
+      "official_capacity": 29389,
+      "prisoners": 33434,
+      "prisoners_per_100k": 167,
+      "occupancy_pct": 113.8
+    },
+    {
+      "year": 2014,
+      "official_capacity": 28901,
+      "prisoners": 30156,
+      "prisoners_per_100k": 151.2,
+      "occupancy_pct": 104.3
+    },
+    {
+      "year": 2015,
+      "official_capacity": 27479,
+      "prisoners": 28334,
+      "prisoners_per_100k": 142.6,
+      "occupancy_pct": 103.1
+    },
+    {
+      "year": 2016,
+      "official_capacity": 27889,
+      "prisoners": 27455,
+      "prisoners_per_100k": 138.9,
+      "occupancy_pct": 98.4
+    },
+    {
+      "year": 2017,
+      "official_capacity": 20408,
+      "prisoners": 23450,
+      "prisoners_per_100k": 119.4,
+      "occupancy_pct": 114.9
+    },
+    {
+      "year": 2018,
+      "official_capacity": 19414,
+      "prisoners": 20792,
+      "prisoners_per_100k": 106.5,
+      "occupancy_pct": 107.1
+    },
+    {
+      "year": 2019,
+      "official_capacity": 19522,
+      "prisoners": 20578,
+      "prisoners_per_100k": 106,
+      "occupancy_pct": 105.4
+    },
+    {
+      "year": 2020,
+      "official_capacity": 19532,
+      "prisoners": 21753,
+      "prisoners_per_100k": 112.5,
+      "occupancy_pct": 111.4
+    },
+    {
+      "year": 2021,
+      "official_capacity": 19774,
+      "prisoners": 22989,
+      "prisoners_per_100k": 119.7,
+      "occupancy_pct": 116.3
+    },
+    {
+      "year": 2022,
+      "official_capacity": 20571,
+      "prisoners": 23082,
+      "prisoners_per_100k": 121.2,
+      "occupancy_pct": 112.2
+    },
+    {
+      "year": 2023,
+      "official_capacity": 21587,
+      "prisoners": 23650,
+      "prisoners_per_100k": 124.1,
+      "occupancy_pct": 109.6
+    },
+    {
+      "year": 2024,
+      "official_capacity": 20795,
+      "prisoners": 24606,
+      "prisoners_per_100k": 129.1,
+      "occupancy_pct": 118.3
+    }
+  ],
+  "meta": {
+    "title": "Capacitatea penitenciarelor și numărul deținuților în România (2008–2024) - Free Download",
+    "description": "Capacitatea oficială a penitenciarelor, numărul efectiv de persoane private de libertate (arestați preventiv și condamnați), numărul de deținuți la 100.000 de locuitori și gradul de ocupare (%) în România pe ani, conform datelor Eurostat. Contains 17 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Capacitatea penitenciarelor și numărul deținuților în România (2008–2024) | ListBase",
+    "seo_description": "Download Capacitatea penitenciarelor și numărul deținuților în România (2008–2024) — 17 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 17 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/crim_pris_cap/default/table"
+    ]
+  }
+}
