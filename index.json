@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-07T02:18:15.854Z",
-  "total_datasets": 569,
-  "total_records": 172760,
+  "generated": "2026-12-08T02:18:13.520Z",
+  "total_datasets": 570,
+  "total_records": 172770,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "reference",
@@ -7573,6 +7573,34 @@
         "xlsx": {
           "name": "ro-interpreti-muzica-populara_RO.xlsx",
           "size": 13928
+        }
+      }
+    },
+    {
+      "id": "ro-alegeri-parlamentare-prezenta-si-castigatori",
+      "name": "Alegerile parlamentare din România — prezența la vot și partidul de pe primul loc (1990–2024)",
+      "category": "politics",
+      "record_count": 10,
+      "columns": [
+        "an",
+        "votanti",
+        "prezenta_pct",
+        "partid_primul_loc_camera",
+        "mandate_primul_loc_camera",
+        "partid_primul_loc_senat",
+        "mandate_primul_loc_senat"
+      ],
+      "source": "https://ro.wikipedia.org/wiki/Alegeri_în_România",
+      "updated": "2026-12",
+      "size": 5548,
+      "files": {
+        "csv": {
+          "name": "ro-alegeri-parlamentare-prezenta-si-castigatori_RO.csv",
+          "size": 1250
+        },
+        "xlsx": {
+          "name": "ro-alegeri-parlamentare-prezenta-si-castigatori_RO.xlsx",
+          "size": 7364
         }
       }
     },

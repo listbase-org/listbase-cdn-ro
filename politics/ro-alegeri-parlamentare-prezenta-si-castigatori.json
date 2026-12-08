@@ -1,0 +1,151 @@
+{
+  "id": "ro-alegeri-parlamentare-prezenta-si-castigatori",
+  "name": "Alegerile parlamentare din România — prezența la vot și partidul de pe primul loc (1990–2024)",
+  "title": "Alegerile parlamentare din România — prezența la vot și partidul de pe primul loc (1990–2024)",
+  "description": "Alegerile parlamentare din România după 1989: numărul de votanți, prezența la vot (%), partidul sau alianța clasată pe primul loc și numărul de mandate obținute în Camera Deputaților și în Senat.",
+  "category": "politics",
+  "source": "https://ro.wikipedia.org/wiki/Alegeri_în_România",
+  "source_url": "https://ro.wikipedia.org/wiki/Alegeri_în_România",
+  "updated": "2026-12",
+  "record_count": 10,
+  "columns": [
+    {
+      "key": "an",
+      "label": "An",
+      "type": "number"
+    },
+    {
+      "key": "votanti",
+      "label": "Votanti",
+      "type": "number"
+    },
+    {
+      "key": "prezenta_pct",
+      "label": "Prezenta Pct",
+      "type": "number"
+    },
+    {
+      "key": "partid_primul_loc_camera",
+      "label": "Partid Primul Loc Camera",
+      "type": "string"
+    },
+    {
+      "key": "mandate_primul_loc_camera",
+      "label": "Mandate Primul Loc Camera",
+      "type": "number"
+    },
+    {
+      "key": "partid_primul_loc_senat",
+      "label": "Partid Primul Loc Senat",
+      "type": "string"
+    },
+    {
+      "key": "mandate_primul_loc_senat",
+      "label": "Mandate Primul Loc Senat",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "an": 1990,
+      "votanti": 14826616,
+      "prezenta_pct": 86.19,
+      "partid_primul_loc_camera": "Frontul Salvării Naționale (FSN)",
+      "mandate_primul_loc_camera": 263,
+      "partid_primul_loc_senat": "Frontul Salvării Naționale (FSN)",
+      "mandate_primul_loc_senat": 91
+    },
+    {
+      "an": 1992,
+      "votanti": 12496430,
+      "prezenta_pct": 76.29,
+      "partid_primul_loc_camera": "Frontul Democrat al Salvării Naționale (FDSN)",
+      "mandate_primul_loc_camera": 117,
+      "partid_primul_loc_senat": "Frontul Democrat al Salvării Naționale (FDSN)",
+      "mandate_primul_loc_senat": 49
+    },
+    {
+      "an": 1996,
+      "votanti": 13088388,
+      "prezenta_pct": 76.01,
+      "partid_primul_loc_camera": "Convenția Democrată Română (CDR)",
+      "mandate_primul_loc_camera": 122,
+      "partid_primul_loc_senat": "Convenția Democrată Română (CDR)",
+      "mandate_primul_loc_senat": 53
+    },
+    {
+      "an": 2000,
+      "votanti": 11559458,
+      "prezenta_pct": 65.31,
+      "partid_primul_loc_camera": "Partidul Democrației Sociale în România (PDSR)",
+      "mandate_primul_loc_camera": 155,
+      "partid_primul_loc_senat": "Partidul Democrației Sociale în România (PDSR)",
+      "mandate_primul_loc_senat": 65
+    },
+    {
+      "an": 2004,
+      "votanti": 10452205,
+      "prezenta_pct": 58.5,
+      "partid_primul_loc_camera": "Uniunea Națională PSD+PUR",
+      "mandate_primul_loc_camera": 132,
+      "partid_primul_loc_senat": "Uniunea Națională PSD+PUR",
+      "mandate_primul_loc_senat": 57
+    },
+    {
+      "an": 2008,
+      "votanti": 7238871,
+      "prezenta_pct": 39.2,
+      "partid_primul_loc_camera": "Partidul Democrat Liberal (PDL)",
+      "mandate_primul_loc_camera": 115,
+      "partid_primul_loc_senat": "Partidul Democrat Liberal (PDL)",
+      "mandate_primul_loc_senat": 51
+    },
+    {
+      "an": 2012,
+      "votanti": 7694180,
+      "prezenta_pct": 41.76,
+      "partid_primul_loc_camera": "Uniunea Social-Liberală (USL)",
+      "mandate_primul_loc_camera": 273,
+      "partid_primul_loc_senat": "Uniunea Social-Liberală (USL)",
+      "mandate_primul_loc_senat": 122
+    },
+    {
+      "an": 2016,
+      "votanti": 7212022,
+      "prezenta_pct": 39.49,
+      "partid_primul_loc_camera": "Partidul Social Democrat (PSD)",
+      "mandate_primul_loc_camera": 154,
+      "partid_primul_loc_senat": "Partidul Social Democrat (PSD)",
+      "mandate_primul_loc_senat": 67
+    },
+    {
+      "an": 2020,
+      "votanti": 6057760,
+      "prezenta_pct": 31.95,
+      "partid_primul_loc_camera": "Partidul Social Democrat (PSD)",
+      "mandate_primul_loc_camera": 110,
+      "partid_primul_loc_senat": "Partidul Social Democrat (PSD)",
+      "mandate_primul_loc_senat": 47
+    },
+    {
+      "an": 2024,
+      "votanti": 9455072,
+      "prezenta_pct": 52.5,
+      "partid_primul_loc_camera": "Partidul Social Democrat (PSD)",
+      "mandate_primul_loc_camera": 86,
+      "partid_primul_loc_senat": "Partidul Social Democrat (PSD)",
+      "mandate_primul_loc_senat": 36
+    }
+  ],
+  "meta": {
+    "title": "Alegerile parlamentare din România — prezența la vot și partidul de pe primul loc (1990–2024) - Free Download",
+    "description": "Alegerile parlamentare din România după 1989: numărul de votanți, prezența la vot (%), partidul sau alianța clasată pe primul loc și numărul de mandate obținute în Camera Deputaților și în Senat. Contains 10 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Alegerile parlamentare din România — prezența la vot și partidul de pe primul loc (1990–2024) | ListBase",
+    "seo_description": "Download Alegerile parlamentare din România — prezența la vot și partidul de pe primul loc (1990–2024) — 10 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 10 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ro.wikipedia.org/wiki/Alegeri_în_România"
+    ]
+  }
+}
