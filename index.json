@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-09T02:32:30.802Z",
-  "total_datasets": 575,
-  "total_records": 173339,
+  "generated": "2026-12-09T02:32:42.708Z",
+  "total_datasets": 576,
+  "total_records": 173435,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "tech",
@@ -15143,6 +15143,31 @@
         "xlsx": {
           "name": "ro-campioane-rugby-liga-nationala_RO.xlsx",
           "size": 9683
+        }
+      }
+    },
+    {
+      "id": "ro-campioane-volei-masculin",
+      "name": "Campioanele României la volei masculin (1931–2026)",
+      "category": "sports",
+      "record_count": 96,
+      "columns": [
+        "sezon",
+        "campioana",
+        "vicecampioana",
+        "locul_3"
+      ],
+      "source": "https://ro.wikipedia.org/wiki/Divizia_A1_de_volei_masculin",
+      "updated": "2026-12",
+      "size": 16986,
+      "files": {
+        "csv": {
+          "name": "ro-campioane-volei-masculin_RO.csv",
+          "size": 6615
+        },
+        "xlsx": {
+          "name": "ro-campioane-volei-masculin_RO.xlsx",
+          "size": 9483
         }
       }
     },
