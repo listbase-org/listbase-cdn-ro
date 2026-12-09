@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-08T02:24:04.942Z",
-  "total_datasets": 574,
-  "total_records": 173232,
+  "generated": "2026-12-09T02:32:30.802Z",
+  "total_datasets": 575,
+  "total_records": 173339,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "tech",
@@ -15118,6 +15118,31 @@
         "xlsx": {
           "name": "ro-campioane-handbal-feminin_RO.xlsx",
           "size": 10967
+        }
+      }
+    },
+    {
+      "id": "ro-campioane-rugby-liga-nationala",
+      "name": "Campioanele României la rugby — Liga Națională (1914–2026)",
+      "category": "sports",
+      "record_count": 107,
+      "columns": [
+        "sezon",
+        "campioana",
+        "vicecampioana",
+        "locul_3"
+      ],
+      "source": "https://ro.wikipedia.org/wiki/Liga_Națională_de_Rugby",
+      "updated": "2026-12",
+      "size": 20068,
+      "files": {
+        "csv": {
+          "name": "ro-campioane-rugby-liga-nationala_RO.csv",
+          "size": 8576
+        },
+        "xlsx": {
+          "name": "ro-campioane-rugby-liga-nationala_RO.xlsx",
+          "size": 9683
         }
       }
     },

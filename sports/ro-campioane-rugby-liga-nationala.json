@@ -1,0 +1,688 @@
+{
+  "id": "ro-campioane-rugby-liga-nationala",
+  "name": "Campioanele României la rugby — Liga Națională (1914–2026)",
+  "title": "Campioanele României la rugby — Liga Națională (1914–2026)",
+  "description": "Lista campioanelor naționale ale României la rugby în XV (Divizia Națională / SuperLiga / Liga Națională de Rugby), pe sezoane, cu echipa campioană, vicecampioana și echipa clasată pe locul 3.",
+  "category": "sports",
+  "source": "https://ro.wikipedia.org/wiki/Liga_Națională_de_Rugby",
+  "source_url": "https://ro.wikipedia.org/wiki/Liga_Națională_de_Rugby",
+  "updated": "2026-12",
+  "record_count": 107,
+  "columns": [
+    {
+      "key": "sezon",
+      "label": "Sezon",
+      "type": "number"
+    },
+    {
+      "key": "campioana",
+      "label": "Campioana",
+      "type": "string"
+    },
+    {
+      "key": "vicecampioana",
+      "label": "Vicecampioana",
+      "type": "string"
+    },
+    {
+      "key": "locul_3",
+      "label": "Locul 3",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "sezon": "1914",
+      "campioana": "Tenis Club Român București",
+      "vicecampioana": "Sporting Club Român București",
+      "locul_3": ""
+    },
+    {
+      "sezon": "1915",
+      "campioana": "Tenis Club Român București",
+      "vicecampioana": "Sporting Club Român București",
+      "locul_3": ""
+    },
+    {
+      "sezon": "1916",
+      "campioana": "Tenis Club Român București",
+      "vicecampioana": "Stadiul Român București",
+      "locul_3": ""
+    },
+    {
+      "sezon": "1919",
+      "campioana": "Stadiul Român București",
+      "vicecampioana": "SSEF București",
+      "locul_3": "Tenis Club Român București"
+    },
+    {
+      "sezon": "1920",
+      "campioana": "SSEF București",
+      "vicecampioana": "Sportul Studențesc București",
+      "locul_3": "Stadiul Român București"
+    },
+    {
+      "sezon": "1921",
+      "campioana": "Tenis Club Român București",
+      "vicecampioana": "SSEF București",
+      "locul_3": "Sportul Studențesc București"
+    },
+    {
+      "sezon": "1922",
+      "campioana": "Tenis Club Român București",
+      "vicecampioana": "Stadiul Român București",
+      "locul_3": "Sportul Studențesc București"
+    },
+    {
+      "sezon": "1923",
+      "campioana": "Tenis Club Român București",
+      "vicecampioana": "Stadiul Român București",
+      "locul_3": "Sportul Studențesc București"
+    },
+    {
+      "sezon": "1924",
+      "campioana": "Stadiul Român București",
+      "vicecampioana": "Sportul Studențesc București",
+      "locul_3": "Tenis Club Român București"
+    },
+    {
+      "sezon": "1925",
+      "campioana": "Sportul Studențesc București",
+      "vicecampioana": "Stadiul Român București",
+      "locul_3": "Tenis Club Român București"
+    },
+    {
+      "sezon": "1926",
+      "campioana": "Stadiul Român București",
+      "vicecampioana": "Sportul Studențesc București",
+      "locul_3": "Tenis Club Român București"
+    },
+    {
+      "sezon": "1927",
+      "campioana": "Tenis Club Român București",
+      "vicecampioana": "Stadiul Român București",
+      "locul_3": "Sportul Studențesc București"
+    },
+    {
+      "sezon": "1928",
+      "campioana": "Stadiul Român București",
+      "vicecampioana": "Sportul Studențesc București",
+      "locul_3": "Tenis Club Român București"
+    },
+    {
+      "sezon": "1929",
+      "campioana": "Sportul Studențesc București",
+      "vicecampioana": "Stadiul Român București",
+      "locul_3": ""
+    },
+    {
+      "sezon": "1930",
+      "campioana": "Stadiul Român București",
+      "vicecampioana": "Rugby Club București",
+      "locul_3": "Sportul Studențesc București"
+    },
+    {
+      "sezon": "1931",
+      "campioana": "Stadiul Român București",
+      "vicecampioana": "",
+      "locul_3": ""
+    },
+    {
+      "sezon": "1932",
+      "campioana": "Sportul Studențesc București",
+      "vicecampioana": "Rugby Club București",
+      "locul_3": "Tenis Club Român București"
+    },
+    {
+      "sezon": "1933",
+      "campioana": "PTT București",
+      "vicecampioana": "Sportul Studențesc București",
+      "locul_3": "Tenis Club Român București"
+    },
+    {
+      "sezon": "1934",
+      "campioana": "PTT București",
+      "vicecampioana": "Sportul Studențesc București",
+      "locul_3": "Stadiul Român București"
+    },
+    {
+      "sezon": "1935",
+      "campioana": "Sportul Studențesc București",
+      "vicecampioana": "Tenis Club Român București",
+      "locul_3": "Stadiul Român București"
+    },
+    {
+      "sezon": "1935/36",
+      "campioana": "Tenis Club Român București",
+      "vicecampioana": "Sportul Studențesc București",
+      "locul_3": "Stadiul Român București"
+    },
+    {
+      "sezon": "1937/38",
+      "campioana": "Tenis Club Român București",
+      "vicecampioana": "Sportul Studențesc București",
+      "locul_3": "Viforul Dacia București"
+    },
+    {
+      "sezon": "1938/39",
+      "campioana": "Sportul Studențesc București",
+      "vicecampioana": "Viforul Dacia București",
+      "locul_3": "Tenis Club Român București"
+    },
+    {
+      "sezon": "1939/40",
+      "campioana": "Viforul Dacia București",
+      "vicecampioana": "Stadiul Român București",
+      "locul_3": "Sportul Studențesc București"
+    },
+    {
+      "sezon": "1940/41",
+      "campioana": "Sportul Studențesc București",
+      "vicecampioana": "Viforul Dacia București",
+      "locul_3": "Tenis Club Român București"
+    },
+    {
+      "sezon": "1941/42",
+      "campioana": "Viforul Dacia București",
+      "vicecampioana": "Stadiul Român București",
+      "locul_3": "Tenis Club Român București"
+    },
+    {
+      "sezon": "1942/43",
+      "campioana": "Viforul Dacia București",
+      "vicecampioana": "Sportul Studențesc București",
+      "locul_3": "Tenis Club Român București"
+    },
+    {
+      "sezon": "1945/46",
+      "campioana": "Viforul Dacia București",
+      "vicecampioana": "Stadiul Român București",
+      "locul_3": "Sportul Studențesc București"
+    },
+    {
+      "sezon": "1946/47",
+      "campioana": "Stadiul Român București",
+      "vicecampioana": "Viforul Dacia București",
+      "locul_3": "Sportul Studențesc București"
+    },
+    {
+      "sezon": "1947/48",
+      "campioana": "Universitatea București",
+      "vicecampioana": "CFR București",
+      "locul_3": "Constructori București"
+    },
+    {
+      "sezon": "1948",
+      "campioana": "CFR București",
+      "vicecampioana": "Electrica București",
+      "locul_3": "CSCA București"
+    },
+    {
+      "sezon": "1949",
+      "campioana": "CSCA București",
+      "vicecampioana": "CFR București",
+      "locul_3": "Electrica București"
+    },
+    {
+      "sezon": "1950",
+      "campioana": "Locomotiva CFR București",
+      "vicecampioana": "CCA București",
+      "locul_3": "Dinamo București"
+    },
+    {
+      "sezon": "1951",
+      "campioana": "Dinamo București",
+      "vicecampioana": "Aripile RPR Orașul Stalin",
+      "locul_3": "CCA București Știința Cluj"
+    },
+    {
+      "sezon": "1952",
+      "campioana": "Dinamo București",
+      "vicecampioana": "Locomotiva Grivița Roșie București",
+      "locul_3": "CCA București Constructorul București"
+    },
+    {
+      "sezon": "1953",
+      "campioana": "CCA București",
+      "vicecampioana": "Locomotiva Grivița Roșie București",
+      "locul_3": "Dinamo București"
+    },
+    {
+      "sezon": "1954",
+      "campioana": "CCA București",
+      "vicecampioana": "Dinamo București",
+      "locul_3": "Locomotiva Grivița Roșie București"
+    },
+    {
+      "sezon": "1955",
+      "campioana": "Locomotiva Grivița Roșie București",
+      "vicecampioana": "CCA București",
+      "locul_3": "Dinamo București"
+    },
+    {
+      "sezon": "1956",
+      "campioana": "Dinamo București",
+      "vicecampioana": "CCA București",
+      "locul_3": "Locomotiva Grivița Roșie București"
+    },
+    {
+      "sezon": "1957",
+      "campioana": "Locomotiva Grivița Roșie București",
+      "vicecampioana": "CCA București",
+      "locul_3": "Energia ISP București"
+    },
+    {
+      "sezon": "1958",
+      "campioana": "CFR Grivița Roșie București",
+      "vicecampioana": "Dinamo București",
+      "locul_3": "CCA București"
+    },
+    {
+      "sezon": "1959",
+      "campioana": "CFR Grivița Roșie București",
+      "vicecampioana": "Dinamo București",
+      "locul_3": "CCA București"
+    },
+    {
+      "sezon": "1960",
+      "campioana": "CFR Grivița Roșie București",
+      "vicecampioana": "CCA București",
+      "locul_3": "Dinamo București"
+    },
+    {
+      "sezon": "1961",
+      "campioana": "CCA București",
+      "vicecampioana": "Grivița Roșie București",
+      "locul_3": "Dinamo București"
+    },
+    {
+      "sezon": "1962",
+      "campioana": "Grivița Roșie București",
+      "vicecampioana": "Steaua București",
+      "locul_3": "Dinamo București"
+    },
+    {
+      "sezon": "1963",
+      "campioana": "Steaua București",
+      "vicecampioana": "Dinamo București",
+      "locul_3": "Grivița Roșie București"
+    },
+    {
+      "sezon": "1964",
+      "campioana": "Steaua București",
+      "vicecampioana": "Dinamo București",
+      "locul_3": "Grivița Roșie București"
+    },
+    {
+      "sezon": "1965",
+      "campioana": "Dinamo București",
+      "vicecampioana": "Steaua București",
+      "locul_3": "Grivița Roșie București"
+    },
+    {
+      "sezon": "1966",
+      "campioana": "Grivița Roșie București",
+      "vicecampioana": "Steaua București",
+      "locul_3": "Dinamo București"
+    },
+    {
+      "sezon": "1967",
+      "campioana": "Grivița Roșie București",
+      "vicecampioana": "Dinamo București",
+      "locul_3": "Steaua București"
+    },
+    {
+      "sezon": "1968/69",
+      "campioana": "Dinamo București",
+      "vicecampioana": "Steaua București",
+      "locul_3": "Grivița Roșie București"
+    },
+    {
+      "sezon": "1969/70",
+      "campioana": "Grivița Roșie București",
+      "vicecampioana": "Steaua București",
+      "locul_3": "Universitatea Timișoara"
+    },
+    {
+      "sezon": "1970/71",
+      "campioana": "Steaua București",
+      "vicecampioana": "Grivița Roșie București",
+      "locul_3": "Dinamo București"
+    },
+    {
+      "sezon": "1971/72",
+      "campioana": "Universitatea Timișoara",
+      "vicecampioana": "Știința Petroșani",
+      "locul_3": "Dinamo București"
+    },
+    {
+      "sezon": "1972/73",
+      "campioana": "Steaua București",
+      "vicecampioana": "Universitatea Timișoara",
+      "locul_3": "Dinamo București"
+    },
+    {
+      "sezon": "1973/74",
+      "campioana": "Steaua București",
+      "vicecampioana": "Grivița Roșie București",
+      "locul_3": "Farul Constanța"
+    },
+    {
+      "sezon": "1974/75",
+      "campioana": "Farul Constanța",
+      "vicecampioana": "Dinamo București",
+      "locul_3": "Știința Petroșani"
+    },
+    {
+      "sezon": "1975/76",
+      "campioana": "Farul Constanța",
+      "vicecampioana": "Steaua București",
+      "locul_3": "Dinamo București"
+    },
+    {
+      "sezon": "1976/77",
+      "campioana": "Steaua București",
+      "vicecampioana": "Farul Constanța",
+      "locul_3": "Dinamo București"
+    },
+    {
+      "sezon": "1977/78",
+      "campioana": "Farul Constanța",
+      "vicecampioana": "Steaua București",
+      "locul_3": "Dinamo București"
+    },
+    {
+      "sezon": "1978/79",
+      "campioana": "Steaua București",
+      "vicecampioana": "Dinamo București",
+      "locul_3": "Grivița Roșie București"
+    },
+    {
+      "sezon": "1979/80",
+      "campioana": "Steaua București",
+      "vicecampioana": "Dinamo București",
+      "locul_3": "Farul Constanța"
+    },
+    {
+      "sezon": "1980/81",
+      "campioana": "Steaua București",
+      "vicecampioana": "Dinamo București",
+      "locul_3": "Știința CEMIN Baia Mare"
+    },
+    {
+      "sezon": "1981/82",
+      "campioana": "Dinamo București",
+      "vicecampioana": "Farul Constanța",
+      "locul_3": "Steaua București"
+    },
+    {
+      "sezon": "1982/83",
+      "campioana": "Steaua București",
+      "vicecampioana": "Dinamo București",
+      "locul_3": "Farul Constanța"
+    },
+    {
+      "sezon": "1983/84",
+      "campioana": "Steaua București",
+      "vicecampioana": "Dinamo București",
+      "locul_3": "Farul Constanța"
+    },
+    {
+      "sezon": "1984/85",
+      "campioana": "Steaua București",
+      "vicecampioana": "Dinamo București",
+      "locul_3": "Farul Constanța"
+    },
+    {
+      "sezon": "1985/86",
+      "campioana": "Farul Constanța",
+      "vicecampioana": "Steaua București",
+      "locul_3": "Dinamo București"
+    },
+    {
+      "sezon": "1986/87",
+      "campioana": "Steaua București",
+      "vicecampioana": "Dinamo București",
+      "locul_3": "Grivița Roșie București"
+    },
+    {
+      "sezon": "1987/88",
+      "campioana": "Steaua București",
+      "vicecampioana": "Știința CEMIN Baia Mare",
+      "locul_3": "Dinamo București"
+    },
+    {
+      "sezon": "1988/89",
+      "campioana": "Steaua București",
+      "vicecampioana": "Dinamo București",
+      "locul_3": "Știința CEMIN Baia Mare"
+    },
+    {
+      "sezon": "1989/90",
+      "campioana": "Știința CEMIN Baia Mare",
+      "vicecampioana": "Steaua București",
+      "locul_3": "Universitatea Timișoara"
+    },
+    {
+      "sezon": "1990/91",
+      "campioana": "Dinamo București",
+      "vicecampioana": "Știința CEMIN Baia Mare",
+      "locul_3": "Universitatea Timișoara"
+    },
+    {
+      "sezon": "1991/92",
+      "campioana": "Steaua București",
+      "vicecampioana": "Dinamo București",
+      "locul_3": "Universitatea Timișoara"
+    },
+    {
+      "sezon": "1992/93",
+      "campioana": "Grivița Roșie București",
+      "vicecampioana": "Steaua București",
+      "locul_3": "Universitatea Timișoara"
+    },
+    {
+      "sezon": "1993/94",
+      "campioana": "Dinamo București",
+      "vicecampioana": "Minerul Lupeni",
+      "locul_3": "Steaua București"
+    },
+    {
+      "sezon": "1994/95",
+      "campioana": "Farul Constanța",
+      "vicecampioana": "Steaua București",
+      "locul_3": "Universitatea Cluj"
+    },
+    {
+      "sezon": "1995/96",
+      "campioana": "Dinamo București",
+      "vicecampioana": "Farul Constanța",
+      "locul_3": "Universitatea Cluj"
+    },
+    {
+      "sezon": "1996/97",
+      "campioana": "Farul Constanța",
+      "vicecampioana": "Dinamo București",
+      "locul_3": "Steaua București"
+    },
+    {
+      "sezon": "1997/98",
+      "campioana": "Dinamo București",
+      "vicecampioana": "Steaua București",
+      "locul_3": "Universitatea Cluj"
+    },
+    {
+      "sezon": "1998/99",
+      "campioana": "Steaua București",
+      "vicecampioana": "Dinamo București",
+      "locul_3": "CSM Sibiu"
+    },
+    {
+      "sezon": "1999/00",
+      "campioana": "Dinamo București",
+      "vicecampioana": "Steaua București",
+      "locul_3": "Politehnica Iași"
+    },
+    {
+      "sezon": "2000/01",
+      "campioana": "Dinamo București",
+      "vicecampioana": "Universitatea Cluj",
+      "locul_3": "Steaua București"
+    },
+    {
+      "sezon": "2001/02",
+      "campioana": "Dinamo București",
+      "vicecampioana": "Steaua București",
+      "locul_3": "Știința Remin Baia Mare"
+    },
+    {
+      "sezon": "2002/03",
+      "campioana": "Steaua București",
+      "vicecampioana": "Dinamo București",
+      "locul_3": "Farul Constanța"
+    },
+    {
+      "sezon": "2003/04",
+      "campioana": "Dinamo București",
+      "vicecampioana": "Steaua București",
+      "locul_3": "Universitatea Cluj"
+    },
+    {
+      "sezon": "2004/05",
+      "campioana": "Steaua București",
+      "vicecampioana": "Dinamo București",
+      "locul_3": "Știința Remin Baia Mare"
+    },
+    {
+      "sezon": "2005/06",
+      "campioana": "Steaua București",
+      "vicecampioana": "Aurel Vlaicu Arad",
+      "locul_3": "Dinamo București"
+    },
+    {
+      "sezon": "2006/07",
+      "campioana": "Dinamo București",
+      "vicecampioana": "Steaua București",
+      "locul_3": "Știința Remin Baia Mare"
+    },
+    {
+      "sezon": "2007/08",
+      "campioana": "Dinamo București",
+      "vicecampioana": "Steaua București",
+      "locul_3": "Farul Constanța"
+    },
+    {
+      "sezon": "2008/09",
+      "campioana": "Știința Baia Mare",
+      "vicecampioana": "Steaua București",
+      "locul_3": "Dinamo București"
+    },
+    {
+      "sezon": "2010",
+      "campioana": "Știința Baia Mare",
+      "vicecampioana": "Steaua București",
+      "locul_3": "Farul Constanța"
+    },
+    {
+      "sezon": "2011",
+      "campioana": "Știința Baia Mare",
+      "vicecampioana": "Steaua București",
+      "locul_3": "Universitatea de Vest Timișoara"
+    },
+    {
+      "sezon": "2012",
+      "campioana": "Universitatea de Vest Timișoara",
+      "vicecampioana": "Știința Baia Mare",
+      "locul_3": "Steaua București"
+    },
+    {
+      "sezon": "2013",
+      "campioana": "Universitatea de Vest Timișoara",
+      "vicecampioana": "Știința Baia Mare",
+      "locul_3": "Steaua București"
+    },
+    {
+      "sezon": "2014",
+      "campioana": "Știința Baia Mare",
+      "vicecampioana": "Farul Constanța",
+      "locul_3": "Universitatea de Vest Timișoara"
+    },
+    {
+      "sezon": "2015",
+      "campioana": "Timișoara Saracens RCM UVT",
+      "vicecampioana": "Știința Baia Mare",
+      "locul_3": "Olimpia București"
+    },
+    {
+      "sezon": "2016/17",
+      "campioana": "Timișoara Saracens RCM UVT",
+      "vicecampioana": "Știința Baia Mare",
+      "locul_3": "CSM București"
+    },
+    {
+      "sezon": "2017/18",
+      "campioana": "Timișoara Saracens RCM UVT",
+      "vicecampioana": "Știința Baia Mare",
+      "locul_3": "Steaua București"
+    },
+    {
+      "sezon": "2018/19",
+      "campioana": "Știința Baia Mare",
+      "vicecampioana": "Steaua București",
+      "locul_3": "CSM București"
+    },
+    {
+      "sezon": "2019/20",
+      "campioana": "Știința Baia Mare",
+      "vicecampioana": "SCM Timișoara",
+      "locul_3": "Steaua București"
+    },
+    {
+      "sezon": "2021",
+      "campioana": "Știința Baia Mare",
+      "vicecampioana": "Steaua București",
+      "locul_3": "Dinamo București"
+    },
+    {
+      "sezon": "2022",
+      "campioana": "Știința Baia Mare",
+      "vicecampioana": "Steaua București",
+      "locul_3": "Dinamo București"
+    },
+    {
+      "sezon": "2023",
+      "campioana": "Dinamo București",
+      "vicecampioana": "Știința Baia Mare",
+      "locul_3": "SCM Timișoara"
+    },
+    {
+      "sezon": "2024",
+      "campioana": "SCM USV Timișoara",
+      "vicecampioana": "Știința Baia Mare",
+      "locul_3": "Steaua București"
+    },
+    {
+      "sezon": "2025",
+      "campioana": "Știința Baia Mare",
+      "vicecampioana": "SCM USV Timișoara",
+      "locul_3": "Dinamo București"
+    },
+    {
+      "sezon": "2026",
+      "campioana": "SCM USV Timișoara",
+      "vicecampioana": "Dinamo București",
+      "locul_3": "Steaua București"
+    }
+  ],
+  "meta": {
+    "title": "Campioanele României la rugby — Liga Națională (1914–2026) - Free Download",
+    "description": "Lista campioanelor naționale ale României la rugby în XV (Divizia Națională / SuperLiga / Liga Națională de Rugby), pe sezoane, cu echipa campioană, vicecampioana și echipa clasată pe locul 3. Contains 107 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Campioanele României la rugby — Liga Națională (1914–2026) | ListBase",
+    "seo_description": "Download Campioanele României la rugby — Liga Națională (1914–2026) — 107 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 107 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ro.wikipedia.org/wiki/Liga_Națională_de_Rugby"
+    ]
+  }
+}
