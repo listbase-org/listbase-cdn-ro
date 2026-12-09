@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-09T02:32:54.318Z",
-  "total_datasets": 577,
-  "total_records": 173460,
+  "generated": "2026-12-09T02:33:06.760Z",
+  "total_datasets": 578,
+  "total_records": 173470,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "transport",
@@ -16041,6 +16041,37 @@
         "xlsx": {
           "name": "ro-partii-schi-omologate_RO.xlsx",
           "size": 7859
+        }
+      }
+    },
+    {
+      "id": "ro-trafic-pasageri-aeroporturi-pe-ani",
+      "name": "Traficul de pasageri pe aeroporturile din România, pe ani (2019–2025)",
+      "category": "tourism",
+      "record_count": 10,
+      "columns": [
+        "aeroport",
+        "oras",
+        "cod_icao",
+        "pasageri_2019",
+        "pasageri_2020",
+        "pasageri_2021",
+        "pasageri_2022",
+        "pasageri_2023",
+        "pasageri_2024",
+        "pasageri_2025"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/avia_paoa/default/table",
+      "updated": "2026-12",
+      "size": 6167,
+      "files": {
+        "csv": {
+          "name": "ro-trafic-pasageri-aeroporturi-pe-ani_RO.csv",
+          "size": 1346
+        },
+        "xlsx": {
+          "name": "ro-trafic-pasageri-aeroporturi-pe-ani_RO.xlsx",
+          "size": 7696
         }
       }
     },

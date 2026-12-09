@@ -1,0 +1,196 @@
+{
+  "id": "ro-trafic-pasageri-aeroporturi-pe-ani",
+  "name": "Traficul de pasageri pe aeroporturile din România, pe ani (2019–2025)",
+  "title": "Traficul de pasageri pe aeroporturile din România, pe ani (2019–2025)",
+  "description": "Numărul de pasageri transportați (sosiri + plecări) pe principalele aeroporturi din România, pe ani, din 2019 până în 2025, cu orașul deservit și codul ICAO, ordonate după traficul din 2025. Date Eurostat (statistica transportului aerian, avia_paoa); celulele goale = date neraportate.",
+  "category": "tourism",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/avia_paoa/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/avia_paoa/default/table",
+  "updated": "2026-12",
+  "record_count": 10,
+  "columns": [
+    {
+      "key": "aeroport",
+      "label": "Aeroport",
+      "type": "string"
+    },
+    {
+      "key": "oras",
+      "label": "Oras",
+      "type": "string"
+    },
+    {
+      "key": "cod_icao",
+      "label": "Cod Icao",
+      "type": "string"
+    },
+    {
+      "key": "pasageri_2019",
+      "label": "Pasageri 2019",
+      "type": "number"
+    },
+    {
+      "key": "pasageri_2020",
+      "label": "Pasageri 2020",
+      "type": "number"
+    },
+    {
+      "key": "pasageri_2021",
+      "label": "Pasageri 2021",
+      "type": "number"
+    },
+    {
+      "key": "pasageri_2022",
+      "label": "Pasageri 2022",
+      "type": "number"
+    },
+    {
+      "key": "pasageri_2023",
+      "label": "Pasageri 2023",
+      "type": "number"
+    },
+    {
+      "key": "pasageri_2024",
+      "label": "Pasageri 2024",
+      "type": "number"
+    },
+    {
+      "key": "pasageri_2025",
+      "label": "Pasageri 2025",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "aeroport": "Aeroportul Internațional Henri Coandă",
+      "oras": "București (Otopeni)",
+      "cod_icao": "LROP",
+      "pasageri_2019": 14694182,
+      "pasageri_2020": 4450631,
+      "pasageri_2021": 6887617,
+      "pasageri_2022": 12589270,
+      "pasageri_2023": 14620190,
+      "pasageri_2024": 15939883,
+      "pasageri_2025": 16998844
+    },
+    {
+      "aeroport": "Aeroportul Internațional Avram Iancu",
+      "oras": "Cluj-Napoca",
+      "cod_icao": "LRCL",
+      "pasageri_2019": 2917944,
+      "pasageri_2020": 898960,
+      "pasageri_2021": 1456983,
+      "pasageri_2022": 2644612,
+      "pasageri_2023": 3238035,
+      "pasageri_2024": 3266185,
+      "pasageri_2025": 3547053
+    },
+    {
+      "aeroport": "Aeroportul Internațional Iași",
+      "oras": "Iași",
+      "cod_icao": "LRIA",
+      "pasageri_2019": 1312611,
+      "pasageri_2020": 466698,
+      "pasageri_2021": 638538,
+      "pasageri_2022": 1536415,
+      "pasageri_2023": 2336974,
+      "pasageri_2024": 2195648,
+      "pasageri_2025": 2242921
+    },
+    {
+      "aeroport": "Aeroportul Internațional Traian Vuia",
+      "oras": "Timișoara",
+      "cod_icao": "LRTR",
+      "pasageri_2019": 1594674,
+      "pasageri_2020": 470506,
+      "pasageri_2021": 628930,
+      "pasageri_2022": 1192987,
+      "pasageri_2023": 1354612,
+      "pasageri_2024": 1323446,
+      "pasageri_2025": 1458022
+    },
+    {
+      "aeroport": "Aeroportul Internațional Ștefan cel Mare",
+      "oras": "Suceava",
+      "cod_icao": "LRSV",
+      "pasageri_2019": 317875,
+      "pasageri_2020": 188328,
+      "pasageri_2021": 346120,
+      "pasageri_2022": 763220,
+      "pasageri_2023": 797789,
+      "pasageri_2024": 746350,
+      "pasageri_2025": 769248
+    },
+    {
+      "aeroport": "Aeroportul Internațional Sibiu",
+      "oras": "Sibiu",
+      "cod_icao": "LRSB",
+      "pasageri_2019": 726549,
+      "pasageri_2020": 226126,
+      "pasageri_2021": 277606,
+      "pasageri_2022": 619745,
+      "pasageri_2023": 549438,
+      "pasageri_2024": 572995,
+      "pasageri_2025": 694215
+    },
+    {
+      "aeroport": "Aeroportul Internațional Craiova",
+      "oras": "Craiova",
+      "cod_icao": "LRCV",
+      "pasageri_2019": 514110,
+      "pasageri_2020": 159114,
+      "pasageri_2021": 190610,
+      "pasageri_2022": 475587,
+      "pasageri_2023": 596869,
+      "pasageri_2024": 423998,
+      "pasageri_2025": 577693
+    },
+    {
+      "aeroport": "Aeroportul Internațional George Enescu",
+      "oras": "Bacău",
+      "cod_icao": "LRBC",
+      "pasageri_2019": 468383,
+      "pasageri_2020": 123005,
+      "pasageri_2021": 379800,
+      "pasageri_2022": 556256,
+      "pasageri_2023": 249673,
+      "pasageri_2024": 560139,
+      "pasageri_2025": 447338
+    },
+    {
+      "aeroport": "Aeroportul Internațional Oradea",
+      "oras": "Oradea",
+      "cod_icao": "LROD",
+      "pasageri_2019": 52849,
+      "pasageri_2020": 37092,
+      "pasageri_2021": "",
+      "pasageri_2022": "",
+      "pasageri_2023": "",
+      "pasageri_2024": 168085,
+      "pasageri_2025": 255945
+    },
+    {
+      "aeroport": "Aeroportul Internațional Transilvania",
+      "oras": "Târgu Mureș",
+      "cod_icao": "LRTM",
+      "pasageri_2019": 178386,
+      "pasageri_2020": 27621,
+      "pasageri_2021": 86494,
+      "pasageri_2022": "",
+      "pasageri_2023": "",
+      "pasageri_2024": 209615,
+      "pasageri_2025": 151124
+    }
+  ],
+  "meta": {
+    "title": "Traficul de pasageri pe aeroporturile din România, pe ani (2019–2025) - Free Download",
+    "description": "Numărul de pasageri transportați (sosiri + plecări) pe principalele aeroporturi din România, pe ani, din 2019 până în 2025, cu orașul deservit și codul ICAO, ordonate după traficul din 2025. Date Eurostat (statistica transportului aerian, avia_paoa); celulele goale = date neraportate. Contains 10 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Traficul de pasageri pe aeroporturile din România, pe ani (2019–2025) | ListBase",
+    "seo_description": "Download Traficul de pasageri pe aeroporturile din România, pe ani (2019–2025) — 10 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 10 records / 10 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/avia_paoa/default/table"
+    ]
+  }
+}
