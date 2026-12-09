@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-09T02:32:42.708Z",
-  "total_datasets": 576,
-  "total_records": 173435,
+  "generated": "2026-12-09T02:32:54.318Z",
+  "total_datasets": 577,
+  "total_records": 173460,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "sports",
@@ -15026,6 +15026,35 @@
         "xlsx": {
           "name": "ro-sindicate_RO.xlsx",
           "size": 7660
+        }
+      }
+    },
+    {
+      "id": "ro-solicitanti-de-azil-pe-cetatenie",
+      "name": "Solicitanți de azil în România, după țara de cetățenie (2019–2025)",
+      "category": "society",
+      "record_count": 25,
+      "columns": [
+        "tara_de_cetatenie",
+        "solicitanti_2019",
+        "solicitanti_2020",
+        "solicitanti_2021",
+        "solicitanti_2022",
+        "solicitanti_2023",
+        "solicitanti_2024",
+        "solicitanti_2025"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/migr_asyappctza/default/table",
+      "updated": "2026-12",
+      "size": 9273,
+      "files": {
+        "csv": {
+          "name": "ro-solicitanti-de-azil-pe-cetatenie_RO.csv",
+          "size": 1343
+        },
+        "xlsx": {
+          "name": "ro-solicitanti-de-azil-pe-cetatenie_RO.xlsx",
+          "size": 7865
         }
       }
     },

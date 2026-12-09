@@ -1,0 +1,316 @@
+{
+  "id": "ro-solicitanti-de-azil-pe-cetatenie",
+  "name": "Solicitanți de azil în România, după țara de cetățenie (2019–2025)",
+  "title": "Solicitanți de azil în România, după țara de cetățenie (2019–2025)",
+  "description": "Numărul persoanelor care au depus cerere de protecție internațională (azil) în România, după țara de cetățenie — primele 25 de cetățenii în perioada 2019–2025. Total solicitanți: 2019 — 2590, 2022 — 12355, 2023 — 10095, 2025 — 1190. Date Eurostat (migr_asyappctza), rotunjite la 5.",
+  "category": "society",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/migr_asyappctza/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/migr_asyappctza/default/table",
+  "updated": "2026-12",
+  "record_count": 25,
+  "columns": [
+    {
+      "key": "tara_de_cetatenie",
+      "label": "Tara De Cetatenie",
+      "type": "string"
+    },
+    {
+      "key": "solicitanti_2019",
+      "label": "Solicitanti 2019",
+      "type": "number"
+    },
+    {
+      "key": "solicitanti_2020",
+      "label": "Solicitanti 2020",
+      "type": "number"
+    },
+    {
+      "key": "solicitanti_2021",
+      "label": "Solicitanti 2021",
+      "type": "number"
+    },
+    {
+      "key": "solicitanti_2022",
+      "label": "Solicitanti 2022",
+      "type": "number"
+    },
+    {
+      "key": "solicitanti_2023",
+      "label": "Solicitanti 2023",
+      "type": "number"
+    },
+    {
+      "key": "solicitanti_2024",
+      "label": "Solicitanti 2024",
+      "type": "number"
+    },
+    {
+      "key": "solicitanti_2025",
+      "label": "Solicitanti 2025",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "tara_de_cetatenie": "Afganistan",
+      "solicitanti_2019": 200,
+      "solicitanti_2020": 2385,
+      "solicitanti_2021": 4255,
+      "solicitanti_2022": 550,
+      "solicitanti_2023": 140,
+      "solicitanti_2024": 25,
+      "solicitanti_2025": 70
+    },
+    {
+      "tara_de_cetatenie": "Siria",
+      "solicitanti_2019": 460,
+      "solicitanti_2020": 1460,
+      "solicitanti_2021": 1245,
+      "solicitanti_2022": 1315,
+      "solicitanti_2023": 1935,
+      "solicitanti_2024": 785,
+      "solicitanti_2025": 295
+    },
+    {
+      "tara_de_cetatenie": "Bangladesh",
+      "solicitanti_2019": 110,
+      "solicitanti_2020": 140,
+      "solicitanti_2021": 875,
+      "solicitanti_2022": 1365,
+      "solicitanti_2023": 2815,
+      "solicitanti_2024": 125,
+      "solicitanti_2025": 35
+    },
+    {
+      "tara_de_cetatenie": "Ucraina",
+      "solicitanti_2019": 20,
+      "solicitanti_2020": 0,
+      "solicitanti_2021": 0,
+      "solicitanti_2022": 4395,
+      "solicitanti_2023": 60,
+      "solicitanti_2024": 45,
+      "solicitanti_2025": 35
+    },
+    {
+      "tara_de_cetatenie": "Pakistan",
+      "solicitanti_2019": 50,
+      "solicitanti_2020": 195,
+      "solicitanti_2021": 415,
+      "solicitanti_2022": 805,
+      "solicitanti_2023": 1225,
+      "solicitanti_2024": 80,
+      "solicitanti_2025": 20
+    },
+    {
+      "tara_de_cetatenie": "India",
+      "solicitanti_2019": 50,
+      "solicitanti_2020": 65,
+      "solicitanti_2021": 555,
+      "solicitanti_2022": 1485,
+      "solicitanti_2023": 370,
+      "solicitanti_2024": 40,
+      "solicitanti_2025": 5
+    },
+    {
+      "tara_de_cetatenie": "Irak",
+      "solicitanti_2019": 690,
+      "solicitanti_2020": 415,
+      "solicitanti_2021": 480,
+      "solicitanti_2022": 180,
+      "solicitanti_2023": 325,
+      "solicitanti_2024": 215,
+      "solicitanti_2025": 105
+    },
+    {
+      "tara_de_cetatenie": "Turcia",
+      "solicitanti_2019": 100,
+      "solicitanti_2020": 365,
+      "solicitanti_2021": 335,
+      "solicitanti_2022": 510,
+      "solicitanti_2023": 105,
+      "solicitanti_2024": 75,
+      "solicitanti_2025": 30
+    },
+    {
+      "tara_de_cetatenie": "Nepal",
+      "solicitanti_2019": 10,
+      "solicitanti_2020": 5,
+      "solicitanti_2021": 15,
+      "solicitanti_2022": 210,
+      "solicitanti_2023": 870,
+      "solicitanti_2024": 210,
+      "solicitanti_2025": 15
+    },
+    {
+      "tara_de_cetatenie": "Somalia",
+      "solicitanti_2019": 120,
+      "solicitanti_2020": 100,
+      "solicitanti_2021": 240,
+      "solicitanti_2022": 265,
+      "solicitanti_2023": 270,
+      "solicitanti_2024": 45,
+      "solicitanti_2025": 15
+    },
+    {
+      "tara_de_cetatenie": "Sri Lanka",
+      "solicitanti_2019": 40,
+      "solicitanti_2020": 75,
+      "solicitanti_2021": 80,
+      "solicitanti_2022": 200,
+      "solicitanti_2023": 530,
+      "solicitanti_2024": 55,
+      "solicitanti_2025": 20
+    },
+    {
+      "tara_de_cetatenie": "Maroc",
+      "solicitanti_2019": 80,
+      "solicitanti_2020": 230,
+      "solicitanti_2021": 185,
+      "solicitanti_2022": 125,
+      "solicitanti_2023": 195,
+      "solicitanti_2024": 15,
+      "solicitanti_2025": 15
+    },
+    {
+      "tara_de_cetatenie": "Egipt",
+      "solicitanti_2019": 30,
+      "solicitanti_2020": 95,
+      "solicitanti_2021": 75,
+      "solicitanti_2022": 140,
+      "solicitanti_2023": 295,
+      "solicitanti_2024": 40,
+      "solicitanti_2025": 20
+    },
+    {
+      "tara_de_cetatenie": "Teritoriile Palestiniene",
+      "solicitanti_2019": 35,
+      "solicitanti_2020": 60,
+      "solicitanti_2021": 25,
+      "solicitanti_2022": 50,
+      "solicitanti_2023": 60,
+      "solicitanti_2024": 120,
+      "solicitanti_2025": 180
+    },
+    {
+      "tara_de_cetatenie": "Algeria",
+      "solicitanti_2019": 130,
+      "solicitanti_2020": 135,
+      "solicitanti_2021": 135,
+      "solicitanti_2022": 15,
+      "solicitanti_2023": 15,
+      "solicitanti_2024": 5,
+      "solicitanti_2025": 0
+    },
+    {
+      "tara_de_cetatenie": "Etiopia",
+      "solicitanti_2019": 10,
+      "solicitanti_2020": 20,
+      "solicitanti_2021": 10,
+      "solicitanti_2022": 30,
+      "solicitanti_2023": 230,
+      "solicitanti_2024": 115,
+      "solicitanti_2025": 15
+    },
+    {
+      "tara_de_cetatenie": "Tunisia",
+      "solicitanti_2019": 55,
+      "solicitanti_2020": 95,
+      "solicitanti_2021": 160,
+      "solicitanti_2022": 55,
+      "solicitanti_2023": 15,
+      "solicitanti_2024": 5,
+      "solicitanti_2025": 5
+    },
+    {
+      "tara_de_cetatenie": "Sudan",
+      "solicitanti_2019": 10,
+      "solicitanti_2020": 5,
+      "solicitanti_2021": 20,
+      "solicitanti_2022": 65,
+      "solicitanti_2023": 105,
+      "solicitanti_2024": 95,
+      "solicitanti_2025": 85
+    },
+    {
+      "tara_de_cetatenie": "Iran",
+      "solicitanti_2019": 130,
+      "solicitanti_2020": 40,
+      "solicitanti_2021": 75,
+      "solicitanti_2022": 25,
+      "solicitanti_2023": 45,
+      "solicitanti_2024": 25,
+      "solicitanti_2025": 25
+    },
+    {
+      "tara_de_cetatenie": "Vietnam",
+      "solicitanti_2019": 20,
+      "solicitanti_2020": 5,
+      "solicitanti_2021": 15,
+      "solicitanti_2022": 25,
+      "solicitanti_2023": 95,
+      "solicitanti_2024": 55,
+      "solicitanti_2025": 5
+    },
+    {
+      "tara_de_cetatenie": "Eritreea",
+      "solicitanti_2019": 15,
+      "solicitanti_2020": 30,
+      "solicitanti_2021": 125,
+      "solicitanti_2022": 15,
+      "solicitanti_2023": 15,
+      "solicitanti_2024": 5,
+      "solicitanti_2025": 0
+    },
+    {
+      "tara_de_cetatenie": "Camerun",
+      "solicitanti_2019": 25,
+      "solicitanti_2020": 25,
+      "solicitanti_2021": 35,
+      "solicitanti_2022": 15,
+      "solicitanti_2023": 50,
+      "solicitanti_2024": 25,
+      "solicitanti_2025": 20
+    },
+    {
+      "tara_de_cetatenie": "Rusia",
+      "solicitanti_2019": 5,
+      "solicitanti_2020": 0,
+      "solicitanti_2021": 0,
+      "solicitanti_2022": 75,
+      "solicitanti_2023": 20,
+      "solicitanti_2024": 10,
+      "solicitanti_2025": 35
+    },
+    {
+      "tara_de_cetatenie": "Yemen",
+      "solicitanti_2019": 10,
+      "solicitanti_2020": 20,
+      "solicitanti_2021": 35,
+      "solicitanti_2022": 20,
+      "solicitanti_2023": 30,
+      "solicitanti_2024": 10,
+      "solicitanti_2025": 15
+    },
+    {
+      "tara_de_cetatenie": "Guineea",
+      "solicitanti_2019": 10,
+      "solicitanti_2020": 10,
+      "solicitanti_2021": 10,
+      "solicitanti_2022": 35,
+      "solicitanti_2023": 55,
+      "solicitanti_2024": 10,
+      "solicitanti_2025": 5
+    }
+  ],
+  "meta": {
+    "title": "Solicitanți de azil în România, după țara de cetățenie (2019–2025) - Free Download",
+    "description": "Numărul persoanelor care au depus cerere de protecție internațională (azil) în România, după țara de cetățenie — primele 25 de cetățenii în perioada 2019–2025. Total solicitanți: 2019 — 2590, 2022 — 12355, 2023 — 10095, 2025 — 1190. Date Eurostat (migr_asyappctza), rotunjite la 5. Contains 25 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Solicitanți de azil în România, după țara de cetățenie (2019–2025) | ListBase",
+    "seo_description": "Download Solicitanți de azil în România, după țara de cetățenie (2019–2025) — 25 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 25 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/migr_asyappctza/default/table"
+    ]
+  }
+}
