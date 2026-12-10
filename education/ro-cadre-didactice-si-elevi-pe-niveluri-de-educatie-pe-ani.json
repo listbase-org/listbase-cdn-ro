@@ -1,0 +1,288 @@
+{
+  "id": "ro-cadre-didactice-si-elevi-pe-niveluri-de-educatie-pe-ani",
+  "name": "Cadre didactice și elevi în România pe niveluri de educație (2013–2024)",
+  "title": "Cadre didactice și elevi în România pe niveluri de educație (2013–2024)",
+  "description": "Numărul cadrelor didactice (preșcolar, primar, gimnazial, liceal și terțiar), al copiilor și elevilor înscriși pe niveluri, totalul înscrișilor la toate nivelurile și numărul de elevi ce revin unui cadru didactic în România, pe ani, 2013–2024. Niveluri conform clasificării ISCED 2011 (0, 1, 2, 3, 5–8). Date Eurostat (UOE); celulele goale = date indisponibile.",
+  "category": "education",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_perp01/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_perp01/default/table",
+  "updated": "2026-12",
+  "record_count": 12,
+  "columns": [
+    {
+      "key": "an",
+      "label": "An",
+      "type": "number"
+    },
+    {
+      "key": "cadre_didactice_prescolar",
+      "label": "Cadre Didactice Prescolar",
+      "type": "number"
+    },
+    {
+      "key": "cadre_didactice_primar",
+      "label": "Cadre Didactice Primar",
+      "type": "number"
+    },
+    {
+      "key": "cadre_didactice_gimnazial",
+      "label": "Cadre Didactice Gimnazial",
+      "type": "number"
+    },
+    {
+      "key": "cadre_didactice_liceal",
+      "label": "Cadre Didactice Liceal",
+      "type": "number"
+    },
+    {
+      "key": "cadre_didactice_tertiar",
+      "label": "Cadre Didactice Tertiar",
+      "type": "number"
+    },
+    {
+      "key": "copii_prescolar",
+      "label": "Copii Prescolar",
+      "type": "number"
+    },
+    {
+      "key": "elevi_primar",
+      "label": "Elevi Primar",
+      "type": "number"
+    },
+    {
+      "key": "elevi_gimnazial",
+      "label": "Elevi Gimnazial",
+      "type": "number"
+    },
+    {
+      "key": "elevi_liceal",
+      "label": "Elevi Liceal",
+      "type": "number"
+    },
+    {
+      "key": "total_inscrisi_toate_nivelurile",
+      "label": "Total Inscrisi Toate Nivelurile",
+      "type": "number"
+    },
+    {
+      "key": "elevi_per_cadru_didactic_primar",
+      "label": "Elevi Per Cadru Didactic Primar",
+      "type": "number"
+    },
+    {
+      "key": "elevi_per_cadru_didactic_gimnazial",
+      "label": "Elevi Per Cadru Didactic Gimnazial",
+      "type": "number"
+    },
+    {
+      "key": "elevi_per_cadru_didactic_liceal",
+      "label": "Elevi Per Cadru Didactic Liceal",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "an": 2013,
+      "cadre_didactice_prescolar": "",
+      "cadre_didactice_primar": 50626,
+      "cadre_didactice_gimnazial": 73014,
+      "cadre_didactice_liceal": 57230,
+      "cadre_didactice_tertiar": 27555,
+      "copii_prescolar": "",
+      "elevi_primar": 931951,
+      "elevi_gimnazial": 812241,
+      "elevi_liceal": 851544,
+      "total_inscrisi_toate_nivelurile": "",
+      "elevi_per_cadru_didactic_primar": 18.6,
+      "elevi_per_cadru_didactic_gimnazial": 12.8,
+      "elevi_per_cadru_didactic_liceal": 15.7
+    },
+    {
+      "an": 2014,
+      "cadre_didactice_prescolar": "",
+      "cadre_didactice_primar": 50857,
+      "cadre_didactice_gimnazial": 74186,
+      "cadre_didactice_liceal": 56985,
+      "cadre_didactice_tertiar": 28211,
+      "copii_prescolar": "",
+      "elevi_primar": 945742,
+      "elevi_gimnazial": 806150,
+      "elevi_liceal": 803109,
+      "total_inscrisi_toate_nivelurile": "",
+      "elevi_per_cadru_didactic_primar": 18.8,
+      "elevi_per_cadru_didactic_gimnazial": 12.6,
+      "elevi_per_cadru_didactic_liceal": 15.1
+    },
+    {
+      "an": 2015,
+      "cadre_didactice_prescolar": 35605,
+      "cadre_didactice_primar": 50098,
+      "cadre_didactice_gimnazial": 73046,
+      "cadre_didactice_liceal": 56164,
+      "cadre_didactice_tertiar": 27772,
+      "copii_prescolar": 578177,
+      "elevi_primar": 947205,
+      "elevi_gimnazial": 785100,
+      "elevi_liceal": 777860,
+      "total_inscrisi_toate_nivelurile": 3735552,
+      "elevi_per_cadru_didactic_primar": 19.1,
+      "elevi_per_cadru_didactic_gimnazial": 11.9,
+      "elevi_per_cadru_didactic_liceal": 14.3
+    },
+    {
+      "an": 2016,
+      "cadre_didactice_prescolar": 35084,
+      "cadre_didactice_primar": 48591,
+      "cadre_didactice_gimnazial": 69238,
+      "cadre_didactice_liceal": 55785,
+      "cadre_didactice_tertiar": 26949,
+      "copii_prescolar": 553553,
+      "elevi_primar": 939147,
+      "elevi_gimnazial": 772941,
+      "elevi_liceal": 742297,
+      "total_inscrisi_toate_nivelurile": 3642632,
+      "elevi_per_cadru_didactic_primar": 19.4,
+      "elevi_per_cadru_didactic_gimnazial": 12.2,
+      "elevi_per_cadru_didactic_liceal": 13.8
+    },
+    {
+      "an": 2017,
+      "cadre_didactice_prescolar": 34944,
+      "cadre_didactice_primar": 48009,
+      "cadre_didactice_gimnazial": 68704,
+      "cadre_didactice_liceal": 55672,
+      "cadre_didactice_tertiar": 26618,
+      "copii_prescolar": 541295,
+      "elevi_primar": 928245,
+      "elevi_gimnazial": 767216,
+      "elevi_liceal": 735222,
+      "total_inscrisi_toate_nivelurile": 3597280,
+      "elevi_per_cadru_didactic_primar": 19.4,
+      "elevi_per_cadru_didactic_gimnazial": 12.1,
+      "elevi_per_cadru_didactic_liceal": 13.7
+    },
+    {
+      "an": 2018,
+      "cadre_didactice_prescolar": 35468,
+      "cadre_didactice_primar": 48935,
+      "cadre_didactice_gimnazial": 68248,
+      "cadre_didactice_liceal": 55412,
+      "cadre_didactice_tertiar": 26266,
+      "copii_prescolar": 541922,
+      "elevi_primar": 947931,
+      "elevi_gimnazial": 730037,
+      "elevi_liceal": 727911,
+      "total_inscrisi_toate_nivelurile": 3578561,
+      "elevi_per_cadru_didactic_primar": 19.5,
+      "elevi_per_cadru_didactic_gimnazial": 11.5,
+      "elevi_per_cadru_didactic_liceal": 13.6
+    },
+    {
+      "an": 2019,
+      "cadre_didactice_prescolar": 35460,
+      "cadre_didactice_primar": 48156,
+      "cadre_didactice_gimnazial": 67284,
+      "cadre_didactice_liceal": 55377,
+      "cadre_didactice_tertiar": 26384,
+      "copii_prescolar": 547283,
+      "elevi_primar": 931419,
+      "elevi_gimnazial": 722269,
+      "elevi_liceal": 720206,
+      "total_inscrisi_toate_nivelurile": 3547301,
+      "elevi_per_cadru_didactic_primar": 19.4,
+      "elevi_per_cadru_didactic_gimnazial": 11.5,
+      "elevi_per_cadru_didactic_liceal": 13.4
+    },
+    {
+      "an": 2020,
+      "cadre_didactice_prescolar": 35832,
+      "cadre_didactice_primar": 47414,
+      "cadre_didactice_gimnazial": 68347,
+      "cadre_didactice_liceal": 54963,
+      "cadre_didactice_tertiar": 26429,
+      "copii_prescolar": 548722,
+      "elevi_primar": 904077,
+      "elevi_gimnazial": 718564,
+      "elevi_liceal": 719050,
+      "total_inscrisi_toate_nivelurile": 3526189,
+      "elevi_per_cadru_didactic_primar": 19.2,
+      "elevi_per_cadru_didactic_gimnazial": 11.4,
+      "elevi_per_cadru_didactic_liceal": 13.5
+    },
+    {
+      "an": 2021,
+      "cadre_didactice_prescolar": 36073,
+      "cadre_didactice_primar": 47048,
+      "cadre_didactice_gimnazial": 69555,
+      "cadre_didactice_liceal": 55135,
+      "cadre_didactice_tertiar": 25991,
+      "copii_prescolar": 522579,
+      "elevi_primar": 876906,
+      "elevi_gimnazial": 712526,
+      "elevi_liceal": 730346,
+      "total_inscrisi_toate_nivelurile": 3494604,
+      "elevi_per_cadru_didactic_primar": 18.7,
+      "elevi_per_cadru_didactic_gimnazial": 11.1,
+      "elevi_per_cadru_didactic_liceal": 13.6
+    },
+    {
+      "an": 2022,
+      "cadre_didactice_prescolar": 37248,
+      "cadre_didactice_primar": 47126,
+      "cadre_didactice_gimnazial": 70941,
+      "cadre_didactice_liceal": 54144,
+      "cadre_didactice_tertiar": 26555,
+      "copii_prescolar": 539588,
+      "elevi_primar": 866699,
+      "elevi_gimnazial": 743242,
+      "elevi_liceal": 702775,
+      "total_inscrisi_toate_nivelurile": 3495791,
+      "elevi_per_cadru_didactic_primar": 18.5,
+      "elevi_per_cadru_didactic_gimnazial": 11.3,
+      "elevi_per_cadru_didactic_liceal": 13.3
+    },
+    {
+      "an": 2023,
+      "cadre_didactice_prescolar": 38874,
+      "cadre_didactice_primar": 47769,
+      "cadre_didactice_gimnazial": 71216,
+      "cadre_didactice_liceal": 54189,
+      "cadre_didactice_tertiar": 26649,
+      "copii_prescolar": 548826,
+      "elevi_primar": 873154,
+      "elevi_gimnazial": 733821,
+      "elevi_liceal": 691515,
+      "total_inscrisi_toate_nivelurile": 3472784,
+      "elevi_per_cadru_didactic_primar": 18.4,
+      "elevi_per_cadru_didactic_gimnazial": 11.1,
+      "elevi_per_cadru_didactic_liceal": 13.1
+    },
+    {
+      "an": 2024,
+      "cadre_didactice_prescolar": 40398,
+      "cadre_didactice_primar": 48755,
+      "cadre_didactice_gimnazial": 71909,
+      "cadre_didactice_liceal": 55143,
+      "cadre_didactice_tertiar": 26923,
+      "copii_prescolar": 547748,
+      "elevi_primar": 881697,
+      "elevi_gimnazial": 715802,
+      "elevi_liceal": 694072,
+      "total_inscrisi_toate_nivelurile": 3466548,
+      "elevi_per_cadru_didactic_primar": 18.2,
+      "elevi_per_cadru_didactic_gimnazial": 11.4,
+      "elevi_per_cadru_didactic_liceal": 12.9
+    }
+  ],
+  "meta": {
+    "title": "Cadre didactice și elevi în România pe niveluri de educație (2013–2024) - Free Download",
+    "description": "Numărul cadrelor didactice (preșcolar, primar, gimnazial, liceal și terțiar), al copiilor și elevilor înscriși pe niveluri, totalul înscrișilor la toate nivelurile și numărul de elevi ce revin unui cadru didactic în România, pe ani, 2013–2024. Niveluri conform clasificării ISCED 2011 (0, 1, 2, 3, 5–8). Date Eurostat (UOE); celulele goale = date indisponibile. Contains 12 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Cadre didactice și elevi în România pe niveluri de educație (2013–2024) | ListBase",
+    "seo_description": "Download Cadre didactice și elevi în România pe niveluri de educație (2013–2024) — 12 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 12 records / 14 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_perp01/default/table"
+    ]
+  }
+}

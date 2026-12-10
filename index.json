@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-09T02:33:06.760Z",
-  "total_datasets": 578,
-  "total_records": 173470,
+  "generated": "2026-12-10T02:18:11.595Z",
+  "total_datasets": 579,
+  "total_records": 173482,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 50
+      "dataset_count": 51
     },
     {
       "id": "entertainment",
@@ -1132,6 +1132,41 @@
         "xlsx": {
           "name": "ro-buzau-licee_RO.xlsx",
           "size": 8380
+        }
+      }
+    },
+    {
+      "id": "ro-cadre-didactice-si-elevi-pe-niveluri-de-educatie-pe-ani",
+      "name": "Cadre didactice și elevi în România pe niveluri de educație (2013–2024)",
+      "category": "education",
+      "record_count": 12,
+      "columns": [
+        "an",
+        "cadre_didactice_prescolar",
+        "cadre_didactice_primar",
+        "cadre_didactice_gimnazial",
+        "cadre_didactice_liceal",
+        "cadre_didactice_tertiar",
+        "copii_prescolar",
+        "elevi_primar",
+        "elevi_gimnazial",
+        "elevi_liceal",
+        "total_inscrisi_toate_nivelurile",
+        "elevi_per_cadru_didactic_primar",
+        "elevi_per_cadru_didactic_gimnazial",
+        "elevi_per_cadru_didactic_liceal"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/educ_uoe_perp01/default/table",
+      "updated": "2026-12",
+      "size": 10264,
+      "files": {
+        "csv": {
+          "name": "ro-cadre-didactice-si-elevi-pe-niveluri-de-educatie-pe-ani_RO.csv",
+          "size": 1676
+        },
+        "xlsx": {
+          "name": "ro-cadre-didactice-si-elevi-pe-niveluri-de-educatie-pe-ani_RO.xlsx",
+          "size": 8045
         }
       }
     },
