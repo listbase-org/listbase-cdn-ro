@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-10T02:18:23.373Z",
-  "total_datasets": 580,
-  "total_records": 173504,
+  "generated": "2026-12-10T02:39:56.288Z",
+  "total_datasets": 581,
+  "total_records": 173519,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "economy",
@@ -464,6 +464,34 @@
         "xlsx": {
           "name": "ro-muzee_RO.xlsx",
           "size": 68866
+        }
+      }
+    },
+    {
+      "id": "ro-ocuparea-in-domeniul-culturii-pe-sexe-pe-ani",
+      "name": "Ocuparea în domeniul culturii în România, pe sexe, pe ani (2011–2025)",
+      "category": "culture",
+      "record_count": 15,
+      "columns": [
+        "an",
+        "persoane_ocupate_in_cultura_mii",
+        "barbati_mii",
+        "femei_mii",
+        "pondere_in_total_ocupare_pct",
+        "pondere_barbati_pct",
+        "pondere_femei_pct"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/cult_emp_sex/default/table",
+      "updated": "2026-12",
+      "size": 6233,
+      "files": {
+        "csv": {
+          "name": "ro-ocuparea-in-domeniul-culturii-pe-sexe-pe-ani_RO.csv",
+          "size": 823
+        },
+        "xlsx": {
+          "name": "ro-ocuparea-in-domeniul-culturii-pe-sexe-pe-ani_RO.xlsx",
+          "size": 7368
         }
       }
     },
