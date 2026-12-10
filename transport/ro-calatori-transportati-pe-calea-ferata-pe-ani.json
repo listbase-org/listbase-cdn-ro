@@ -1,0 +1,178 @@
+{
+  "id": "ro-calatori-transportati-pe-calea-ferata-pe-ani",
+  "name": "Călători transportați pe calea ferată în România, pe ani (2004–2025)",
+  "title": "Călători transportați pe calea ferată în România, pe ani (2004–2025)",
+  "description": "Numărul de călători transportați pe calea ferată (mii), parcursul în călători-km (milioane) și distanța medie parcursă de un călător (km, calculată) în România, pe ani. Date Eurostat (rail_pa_total).",
+  "category": "transport",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/rail_pa_total/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/rail_pa_total/default/table",
+  "updated": "2026-12",
+  "record_count": 22,
+  "columns": [
+    {
+      "key": "an",
+      "label": "An",
+      "type": "number"
+    },
+    {
+      "key": "calatori_mii",
+      "label": "Calatori Mii",
+      "type": "number"
+    },
+    {
+      "key": "calatori_km_milioane",
+      "label": "Calatori Km Milioane",
+      "type": "number"
+    },
+    {
+      "key": "distanta_medie_km",
+      "label": "Distanta Medie Km",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "an": 2004,
+      "calatori_mii": 99433,
+      "calatori_km_milioane": 8638,
+      "distanta_medie_km": 86.9
+    },
+    {
+      "an": 2005,
+      "calatori_mii": 92424,
+      "calatori_km_milioane": 7985,
+      "distanta_medie_km": 86.4
+    },
+    {
+      "an": 2006,
+      "calatori_mii": 94441,
+      "calatori_km_milioane": 8092,
+      "distanta_medie_km": 85.7
+    },
+    {
+      "an": 2007,
+      "calatori_mii": 88263,
+      "calatori_km_milioane": 7476,
+      "distanta_medie_km": 84.7
+    },
+    {
+      "an": 2008,
+      "calatori_mii": 78252,
+      "calatori_km_milioane": 6958,
+      "distanta_medie_km": 88.9
+    },
+    {
+      "an": 2009,
+      "calatori_mii": 70332,
+      "calatori_km_milioane": 6128,
+      "distanta_medie_km": 87.1
+    },
+    {
+      "an": 2010,
+      "calatori_mii": 64272,
+      "calatori_km_milioane": 5437,
+      "distanta_medie_km": 84.6
+    },
+    {
+      "an": 2011,
+      "calatori_mii": 60971,
+      "calatori_km_milioane": 5063,
+      "distanta_medie_km": 83
+    },
+    {
+      "an": 2012,
+      "calatori_mii": 57530,
+      "calatori_km_milioane": 4550,
+      "distanta_medie_km": 79.1
+    },
+    {
+      "an": 2013,
+      "calatori_mii": 57393,
+      "calatori_km_milioane": 4382,
+      "distanta_medie_km": 76.4
+    },
+    {
+      "an": 2014,
+      "calatori_mii": 64751,
+      "calatori_km_milioane": 4971,
+      "distanta_medie_km": 76.8
+    },
+    {
+      "an": 2015,
+      "calatori_mii": 66479,
+      "calatori_km_milioane": 5148,
+      "distanta_medie_km": 77.4
+    },
+    {
+      "an": 2016,
+      "calatori_mii": 64455,
+      "calatori_km_milioane": 4988,
+      "distanta_medie_km": 77.4
+    },
+    {
+      "an": 2017,
+      "calatori_mii": 69056,
+      "calatori_km_milioane": 5663,
+      "distanta_medie_km": 82
+    },
+    {
+      "an": 2018,
+      "calatori_mii": 66500,
+      "calatori_km_milioane": 5577,
+      "distanta_medie_km": 83.9
+    },
+    {
+      "an": 2019,
+      "calatori_mii": 69707,
+      "calatori_km_milioane": 5906,
+      "distanta_medie_km": 84.7
+    },
+    {
+      "an": 2020,
+      "calatori_mii": 50559,
+      "calatori_km_milioane": 3720,
+      "distanta_medie_km": 73.6
+    },
+    {
+      "an": 2021,
+      "calatori_mii": 54937,
+      "calatori_km_milioane": 4271,
+      "distanta_medie_km": 77.7
+    },
+    {
+      "an": 2022,
+      "calatori_mii": 70464,
+      "calatori_km_milioane": 5795,
+      "distanta_medie_km": 82.2
+    },
+    {
+      "an": 2023,
+      "calatori_mii": 74278,
+      "calatori_km_milioane": 6151,
+      "distanta_medie_km": 82.8
+    },
+    {
+      "an": 2024,
+      "calatori_mii": 70802,
+      "calatori_km_milioane": 5942,
+      "distanta_medie_km": 83.9
+    },
+    {
+      "an": 2025,
+      "calatori_mii": 64371,
+      "calatori_km_milioane": 5329,
+      "distanta_medie_km": 82.8
+    }
+  ],
+  "meta": {
+    "title": "Călători transportați pe calea ferată în România, pe ani (2004–2025) - Free Download",
+    "description": "Numărul de călători transportați pe calea ferată (mii), parcursul în călători-km (milioane) și distanța medie parcursă de un călător (km, calculată) în România, pe ani. Date Eurostat (rail_pa_total). Contains 22 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Călători transportați pe calea ferată în România, pe ani (2004–2025) | ListBase",
+    "seo_description": "Download Călători transportați pe calea ferată în România, pe ani (2004–2025) — 22 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 22 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/rail_pa_total/default/table"
+    ]
+  }
+}
