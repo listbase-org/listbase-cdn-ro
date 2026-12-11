@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-11T02:24:30.718Z",
-  "total_datasets": 583,
-  "total_records": 173660,
+  "generated": "2026-12-11T02:24:42.482Z",
+  "total_datasets": 584,
+  "total_records": 173678,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 7
+      "dataset_count": 8
     },
     {
       "id": "tourism",
@@ -15932,6 +15932,48 @@
         "xlsx": {
           "name": "ro-sarbatori-multilingva_RO.xlsx",
           "size": 22116
+        }
+      }
+    },
+    {
+      "id": "ro-timpul-zilnic-alocat-activitatilor-pe-sexe-si-varsta-2010",
+      "name": "Timpul zilnic alocat principalelor activități în România, pe sexe și grupe de vârstă (2010)",
+      "category": "time",
+      "record_count": 18,
+      "columns": [
+        "sex",
+        "age_group",
+        "sleep",
+        "eating",
+        "other_personal_care",
+        "employment_incl_travel",
+        "study",
+        "household_family_care",
+        "food_management",
+        "shopping_services",
+        "childcare",
+        "visiting_feasts",
+        "entertainment_culture",
+        "resting",
+        "sports_outdoor",
+        "walking_hiking",
+        "computing",
+        "reading_books",
+        "television_video",
+        "radio_music",
+        "travel_non_work"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/tus_00age/default/table",
+      "updated": "2026-12",
+      "size": 16097,
+      "files": {
+        "csv": {
+          "name": "ro-timpul-zilnic-alocat-activitatilor-pe-sexe-si-varsta-2010_RO.csv",
+          "size": 3118
+        },
+        "xlsx": {
+          "name": "ro-timpul-zilnic-alocat-activitatilor-pe-sexe-si-varsta-2010_RO.xlsx",
+          "size": 9173
         }
       }
     },
