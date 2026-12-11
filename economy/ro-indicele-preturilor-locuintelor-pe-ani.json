@@ -1,0 +1,214 @@
+{
+  "id": "ro-indicele-preturilor-locuintelor-pe-ani",
+  "name": "Indicele prețurilor locuințelor în România (2009–2025)",
+  "title": "Indicele prețurilor locuințelor în România (2009–2025)",
+  "description": "Indicele anual al prețurilor locuințelor (2015 = 100) în România – total, locuințe noi și locuințe existente – și variația anuală în procente. Date Eurostat (prc_hpi_a), pe baza datelor Institutului Național de Statistică.",
+  "category": "economy",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/prc_hpi_a/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/prc_hpi_a/default/table",
+  "updated": "2026-12",
+  "record_count": 17,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "hpi_total_2015_100",
+      "label": "Hpi Total 2015 100",
+      "type": "number"
+    },
+    {
+      "key": "hpi_new_dwellings_2015_100",
+      "label": "Hpi New Dwellings 2015 100",
+      "type": "number"
+    },
+    {
+      "key": "hpi_existing_dwellings_2015_100",
+      "label": "Hpi Existing Dwellings 2015 100",
+      "type": "number"
+    },
+    {
+      "key": "annual_change_total_pct",
+      "label": "Annual Change Total Pct",
+      "type": "number"
+    },
+    {
+      "key": "annual_change_new_pct",
+      "label": "Annual Change New Pct",
+      "type": "number"
+    },
+    {
+      "key": "annual_change_existing_pct",
+      "label": "Annual Change Existing Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2009,
+      "hpi_total_2015_100": 129.28,
+      "hpi_new_dwellings_2015_100": 117.82,
+      "hpi_existing_dwellings_2015_100": 132.56,
+      "annual_change_total_pct": "",
+      "annual_change_new_pct": "",
+      "annual_change_existing_pct": ""
+    },
+    {
+      "year": 2010,
+      "hpi_total_2015_100": 119.54,
+      "hpi_new_dwellings_2015_100": 109.85,
+      "hpi_existing_dwellings_2015_100": 122.36,
+      "annual_change_total_pct": -7.5,
+      "annual_change_new_pct": -6.8,
+      "annual_change_existing_pct": -7.7
+    },
+    {
+      "year": 2011,
+      "hpi_total_2015_100": 104.83,
+      "hpi_new_dwellings_2015_100": 106.11,
+      "hpi_existing_dwellings_2015_100": 105.49,
+      "annual_change_total_pct": -12.3,
+      "annual_change_new_pct": -3.4,
+      "annual_change_existing_pct": -13.8
+    },
+    {
+      "year": 2012,
+      "hpi_total_2015_100": 99.51,
+      "hpi_new_dwellings_2015_100": 107.94,
+      "hpi_existing_dwellings_2015_100": 98.65,
+      "annual_change_total_pct": -5.1,
+      "annual_change_new_pct": 1.7,
+      "annual_change_existing_pct": -6.5
+    },
+    {
+      "year": 2013,
+      "hpi_total_2015_100": 99.26,
+      "hpi_new_dwellings_2015_100": 102.71,
+      "hpi_existing_dwellings_2015_100": 98.85,
+      "annual_change_total_pct": -0.2,
+      "annual_change_new_pct": -4.8,
+      "annual_change_existing_pct": 0.2
+    },
+    {
+      "year": 2014,
+      "hpi_total_2015_100": 97.22,
+      "hpi_new_dwellings_2015_100": 101.64,
+      "hpi_existing_dwellings_2015_100": 96.72,
+      "annual_change_total_pct": -2.1,
+      "annual_change_new_pct": -1,
+      "annual_change_existing_pct": -2.2
+    },
+    {
+      "year": 2015,
+      "hpi_total_2015_100": 100,
+      "hpi_new_dwellings_2015_100": 100,
+      "hpi_existing_dwellings_2015_100": 100,
+      "annual_change_total_pct": 2.9,
+      "annual_change_new_pct": -1.6,
+      "annual_change_existing_pct": 3.4
+    },
+    {
+      "year": 2016,
+      "hpi_total_2015_100": 105.95,
+      "hpi_new_dwellings_2015_100": 105.39,
+      "hpi_existing_dwellings_2015_100": 106,
+      "annual_change_total_pct": 5.9,
+      "annual_change_new_pct": 5.4,
+      "annual_change_existing_pct": 6
+    },
+    {
+      "year": 2017,
+      "hpi_total_2015_100": 112.36,
+      "hpi_new_dwellings_2015_100": 105.68,
+      "hpi_existing_dwellings_2015_100": 113.73,
+      "annual_change_total_pct": 6,
+      "annual_change_new_pct": 0.3,
+      "annual_change_existing_pct": 7.3
+    },
+    {
+      "year": 2018,
+      "hpi_total_2015_100": 118.62,
+      "hpi_new_dwellings_2015_100": 109.91,
+      "hpi_existing_dwellings_2015_100": 120.48,
+      "annual_change_total_pct": 5.6,
+      "annual_change_new_pct": 4,
+      "annual_change_existing_pct": 5.9
+    },
+    {
+      "year": 2019,
+      "hpi_total_2015_100": 122.69,
+      "hpi_new_dwellings_2015_100": 111.92,
+      "hpi_existing_dwellings_2015_100": 125.03,
+      "annual_change_total_pct": 3.4,
+      "annual_change_new_pct": 1.8,
+      "annual_change_existing_pct": 3.8
+    },
+    {
+      "year": 2020,
+      "hpi_total_2015_100": 128.44,
+      "hpi_new_dwellings_2015_100": 116.36,
+      "hpi_existing_dwellings_2015_100": 131.2,
+      "annual_change_total_pct": 4.7,
+      "annual_change_new_pct": 4,
+      "annual_change_existing_pct": 4.9
+    },
+    {
+      "year": 2021,
+      "hpi_total_2015_100": 134.09,
+      "hpi_new_dwellings_2015_100": 118.25,
+      "hpi_existing_dwellings_2015_100": 137.78,
+      "annual_change_total_pct": 4.4,
+      "annual_change_new_pct": 1.6,
+      "annual_change_existing_pct": 5
+    },
+    {
+      "year": 2022,
+      "hpi_total_2015_100": 143.7,
+      "hpi_new_dwellings_2015_100": 131.65,
+      "hpi_existing_dwellings_2015_100": 144.85,
+      "annual_change_total_pct": 7.2,
+      "annual_change_new_pct": 11.3,
+      "annual_change_existing_pct": 5.1
+    },
+    {
+      "year": 2023,
+      "hpi_total_2015_100": 148.43,
+      "hpi_new_dwellings_2015_100": 143.12,
+      "hpi_existing_dwellings_2015_100": 145.68,
+      "annual_change_total_pct": 3.3,
+      "annual_change_new_pct": 8.7,
+      "annual_change_existing_pct": 0.6
+    },
+    {
+      "year": 2024,
+      "hpi_total_2015_100": 155.89,
+      "hpi_new_dwellings_2015_100": 154.72,
+      "hpi_existing_dwellings_2015_100": 150.61,
+      "annual_change_total_pct": 5,
+      "annual_change_new_pct": 8.1,
+      "annual_change_existing_pct": 3.4
+    },
+    {
+      "year": 2025,
+      "hpi_total_2015_100": 164.82,
+      "hpi_new_dwellings_2015_100": 160.06,
+      "hpi_existing_dwellings_2015_100": 161.04,
+      "annual_change_total_pct": 5.7,
+      "annual_change_new_pct": 3.5,
+      "annual_change_existing_pct": 6.9
+    }
+  ],
+  "meta": {
+    "title": "Indicele prețurilor locuințelor în România (2009–2025) - Free Download",
+    "description": "Indicele anual al prețurilor locuințelor (2015 = 100) în România – total, locuințe noi și locuințe existente – și variația anuală în procente. Date Eurostat (prc_hpi_a), pe baza datelor Institutului Național de Statistică. Contains 17 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Indicele prețurilor locuințelor în România (2009–2025) | ListBase",
+    "seo_description": "Download Indicele prețurilor locuințelor în România (2009–2025) — 17 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 17 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/prc_hpi_a/default/table"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-10T02:39:56.288Z",
-  "total_datasets": 581,
-  "total_records": 173519,
+  "generated": "2026-12-11T02:24:19.535Z",
+  "total_datasets": 582,
+  "total_records": 173536,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "education",
@@ -737,6 +737,34 @@
         "xlsx": {
           "name": "ro-indicatori-macroeconomici-1980-2025_RO.xlsx",
           "size": 9174
+        }
+      }
+    },
+    {
+      "id": "ro-indicele-preturilor-locuintelor-pe-ani",
+      "name": "Indicele prețurilor locuințelor în România (2009–2025)",
+      "category": "economy",
+      "record_count": 17,
+      "columns": [
+        "year",
+        "hpi_total_2015_100",
+        "hpi_new_dwellings_2015_100",
+        "hpi_existing_dwellings_2015_100",
+        "annual_change_total_pct",
+        "annual_change_new_pct",
+        "annual_change_existing_pct"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/prc_hpi_a/default/table",
+      "updated": "2026-12",
+      "size": 7127,
+      "files": {
+        "csv": {
+          "name": "ro-indicele-preturilor-locuintelor-pe-ani_RO.csv",
+          "size": 1030
+        },
+        "xlsx": {
+          "name": "ro-indicele-preturilor-locuintelor-pe-ani_RO.xlsx",
+          "size": 7544
         }
       }
     },
