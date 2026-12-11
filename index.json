@@ -1,12 +1,12 @@
 {
   "lang": "ro",
-  "generated": "2026-12-11T02:24:19.535Z",
-  "total_datasets": 582,
-  "total_records": 173536,
+  "generated": "2026-12-11T02:24:30.718Z",
+  "total_datasets": 583,
+  "total_records": 173660,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "culture",
@@ -212,6 +212,33 @@
         "xlsx": {
           "name": "ro-podgorii-centre-viticole_RO.xlsx",
           "size": 11841
+        }
+      }
+    },
+    {
+      "id": "ro-pretul-terenurilor-agricole-pe-regiuni-pe-ani",
+      "name": "Prețul mediu al terenurilor agricole în România, pe regiuni de dezvoltare (2011–2024)",
+      "category": "agriculture",
+      "record_count": 124,
+      "columns": [
+        "year",
+        "region",
+        "arable_land_eur_per_ha",
+        "permanent_grassland_eur_per_ha",
+        "arable_land_lei_per_ha",
+        "permanent_grassland_lei_per_ha"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/apri_lprc/default/table",
+      "updated": "2026-12",
+      "size": 31077,
+      "files": {
+        "csv": {
+          "name": "ro-pretul-terenurilor-agricole-pe-regiuni-pe-ani_RO.csv",
+          "size": 5961
+        },
+        "xlsx": {
+          "name": "ro-pretul-terenurilor-agricole-pe-regiuni-pe-ani_RO.xlsx",
+          "size": 11049
         }
       }
     },

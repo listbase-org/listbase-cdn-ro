@@ -1,0 +1,1048 @@
+{
+  "id": "ro-pretul-terenurilor-agricole-pe-regiuni-pe-ani",
+  "name": "Prețul mediu al terenurilor agricole în România, pe regiuni de dezvoltare (2011–2024)",
+  "title": "Prețul mediu al terenurilor agricole în România, pe regiuni de dezvoltare (2011–2024)",
+  "description": "Prețul mediu de vânzare al unui hectar de teren arabil și de pajiști permanente în România – total național și pe cele 8 regiuni de dezvoltare – în euro și în lei, pe ani. Date Eurostat (apri_lprc), furnizate de Institutul Național de Statistică.",
+  "category": "agriculture",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/apri_lprc/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/apri_lprc/default/table",
+  "updated": "2026-12",
+  "record_count": 124,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string"
+    },
+    {
+      "key": "arable_land_eur_per_ha",
+      "label": "Arable Land Eur Per Ha",
+      "type": "number"
+    },
+    {
+      "key": "permanent_grassland_eur_per_ha",
+      "label": "Permanent Grassland Eur Per Ha",
+      "type": "number"
+    },
+    {
+      "key": "arable_land_lei_per_ha",
+      "label": "Arable Land Lei Per Ha",
+      "type": "number"
+    },
+    {
+      "key": "permanent_grassland_lei_per_ha",
+      "label": "Permanent Grassland Lei Per Ha",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2011,
+      "region": "România (total)",
+      "arable_land_eur_per_ha": 1366,
+      "permanent_grassland_eur_per_ha": 1075,
+      "arable_land_lei_per_ha": 5789,
+      "permanent_grassland_lei_per_ha": 4559
+    },
+    {
+      "year": 2012,
+      "region": "România (total)",
+      "arable_land_eur_per_ha": 1666,
+      "permanent_grassland_eur_per_ha": 1145,
+      "arable_land_lei_per_ha": 7429,
+      "permanent_grassland_lei_per_ha": 5106
+    },
+    {
+      "year": 2013,
+      "region": "România (total)",
+      "arable_land_eur_per_ha": 1653,
+      "permanent_grassland_eur_per_ha": 1263,
+      "arable_land_lei_per_ha": 7303,
+      "permanent_grassland_lei_per_ha": 5579
+    },
+    {
+      "year": 2014,
+      "region": "România (total)",
+      "arable_land_eur_per_ha": 2423,
+      "permanent_grassland_eur_per_ha": 1744,
+      "arable_land_lei_per_ha": 10766,
+      "permanent_grassland_lei_per_ha": 7750
+    },
+    {
+      "year": 2015,
+      "region": "România (total)",
+      "arable_land_eur_per_ha": 2039,
+      "permanent_grassland_eur_per_ha": 1897,
+      "arable_land_lei_per_ha": 9063,
+      "permanent_grassland_lei_per_ha": 8432
+    },
+    {
+      "year": 2016,
+      "region": "România (total)",
+      "arable_land_eur_per_ha": 1958,
+      "permanent_grassland_eur_per_ha": 1836,
+      "arable_land_lei_per_ha": 8791,
+      "permanent_grassland_lei_per_ha": 8244
+    },
+    {
+      "year": 2017,
+      "region": "România (total)",
+      "arable_land_eur_per_ha": 2085,
+      "permanent_grassland_eur_per_ha": 1983,
+      "arable_land_lei_per_ha": 9526,
+      "permanent_grassland_lei_per_ha": 9058
+    },
+    {
+      "year": 2018,
+      "region": "România (total)",
+      "arable_land_eur_per_ha": 4914,
+      "permanent_grassland_eur_per_ha": 3424,
+      "arable_land_lei_per_ha": 22871,
+      "permanent_grassland_lei_per_ha": 15933
+    },
+    {
+      "year": 2019,
+      "region": "România (total)",
+      "arable_land_eur_per_ha": 5339,
+      "permanent_grassland_eur_per_ha": 3301,
+      "arable_land_lei_per_ha": 25337,
+      "permanent_grassland_lei_per_ha": 15663
+    },
+    {
+      "year": 2020,
+      "region": "România (total)",
+      "arable_land_eur_per_ha": 7163,
+      "permanent_grassland_eur_per_ha": 5154,
+      "arable_land_lei_per_ha": 34659,
+      "permanent_grassland_lei_per_ha": 24938
+    },
+    {
+      "year": 2021,
+      "region": "România (total)",
+      "arable_land_eur_per_ha": 7601,
+      "permanent_grassland_eur_per_ha": 5354,
+      "arable_land_lei_per_ha": 37406,
+      "permanent_grassland_lei_per_ha": 26350
+    },
+    {
+      "year": 2022,
+      "region": "România (total)",
+      "arable_land_eur_per_ha": 8051,
+      "permanent_grassland_eur_per_ha": 5671,
+      "arable_land_lei_per_ha": 39704,
+      "permanent_grassland_lei_per_ha": 27963
+    },
+    {
+      "year": 2023,
+      "region": "România (total)",
+      "arable_land_eur_per_ha": 8414,
+      "permanent_grassland_eur_per_ha": 6074,
+      "arable_land_lei_per_ha": 41624,
+      "permanent_grassland_lei_per_ha": 30048
+    },
+    {
+      "year": 2024,
+      "region": "România (total)",
+      "arable_land_eur_per_ha": 8700,
+      "permanent_grassland_eur_per_ha": 6257,
+      "arable_land_lei_per_ha": 43280,
+      "permanent_grassland_lei_per_ha": 31124
+    },
+    {
+      "year": 2011,
+      "region": "Nord-Vest",
+      "arable_land_eur_per_ha": 1085,
+      "permanent_grassland_eur_per_ha": "",
+      "arable_land_lei_per_ha": 4601,
+      "permanent_grassland_lei_per_ha": ""
+    },
+    {
+      "year": 2012,
+      "region": "Nord-Vest",
+      "arable_land_eur_per_ha": 1572,
+      "permanent_grassland_eur_per_ha": 964,
+      "arable_land_lei_per_ha": 7011,
+      "permanent_grassland_lei_per_ha": 4300
+    },
+    {
+      "year": 2013,
+      "region": "Nord-Vest",
+      "arable_land_eur_per_ha": 1234,
+      "permanent_grassland_eur_per_ha": 1641,
+      "arable_land_lei_per_ha": 5451,
+      "permanent_grassland_lei_per_ha": 7253
+    },
+    {
+      "year": 2014,
+      "region": "Nord-Vest",
+      "arable_land_eur_per_ha": 2292,
+      "permanent_grassland_eur_per_ha": "",
+      "arable_land_lei_per_ha": 10187,
+      "permanent_grassland_lei_per_ha": ""
+    },
+    {
+      "year": 2015,
+      "region": "Nord-Vest",
+      "arable_land_eur_per_ha": 2046,
+      "permanent_grassland_eur_per_ha": 1646,
+      "arable_land_lei_per_ha": 9096,
+      "permanent_grassland_lei_per_ha": 7319
+    },
+    {
+      "year": 2016,
+      "region": "Nord-Vest",
+      "arable_land_eur_per_ha": 1906,
+      "permanent_grassland_eur_per_ha": "",
+      "arable_land_lei_per_ha": 8557,
+      "permanent_grassland_lei_per_ha": ""
+    },
+    {
+      "year": 2017,
+      "region": "Nord-Vest",
+      "arable_land_eur_per_ha": 2022,
+      "permanent_grassland_eur_per_ha": 1642,
+      "arable_land_lei_per_ha": 9238,
+      "permanent_grassland_lei_per_ha": 7500
+    },
+    {
+      "year": 2018,
+      "region": "Nord-Vest",
+      "arable_land_eur_per_ha": 4181,
+      "permanent_grassland_eur_per_ha": 3225,
+      "arable_land_lei_per_ha": 19459,
+      "permanent_grassland_lei_per_ha": 15010
+    },
+    {
+      "year": 2019,
+      "region": "Nord-Vest",
+      "arable_land_eur_per_ha": 4921,
+      "permanent_grassland_eur_per_ha": 2652,
+      "arable_land_lei_per_ha": 23351,
+      "permanent_grassland_lei_per_ha": 12586
+    },
+    {
+      "year": 2020,
+      "region": "Nord-Vest",
+      "arable_land_eur_per_ha": 6261,
+      "permanent_grassland_eur_per_ha": 4761,
+      "arable_land_lei_per_ha": 30291,
+      "permanent_grassland_lei_per_ha": 23034
+    },
+    {
+      "year": 2021,
+      "region": "Nord-Vest",
+      "arable_land_eur_per_ha": 6206,
+      "permanent_grassland_eur_per_ha": 5185,
+      "arable_land_lei_per_ha": 30541,
+      "permanent_grassland_lei_per_ha": 25517
+    },
+    {
+      "year": 2022,
+      "region": "Nord-Vest",
+      "arable_land_eur_per_ha": 7649,
+      "permanent_grassland_eur_per_ha": 5483,
+      "arable_land_lei_per_ha": 37721,
+      "permanent_grassland_lei_per_ha": 27039
+    },
+    {
+      "year": 2023,
+      "region": "Nord-Vest",
+      "arable_land_eur_per_ha": 8689,
+      "permanent_grassland_eur_per_ha": 5888,
+      "arable_land_lei_per_ha": 42980,
+      "permanent_grassland_lei_per_ha": 29127
+    },
+    {
+      "year": 2024,
+      "region": "Nord-Vest",
+      "arable_land_eur_per_ha": 9093,
+      "permanent_grassland_eur_per_ha": 6076,
+      "arable_land_lei_per_ha": 45232,
+      "permanent_grassland_lei_per_ha": 30225
+    },
+    {
+      "year": 2011,
+      "region": "Centru",
+      "arable_land_eur_per_ha": 997,
+      "permanent_grassland_eur_per_ha": 820,
+      "arable_land_lei_per_ha": 4227,
+      "permanent_grassland_lei_per_ha": 3475
+    },
+    {
+      "year": 2012,
+      "region": "Centru",
+      "arable_land_eur_per_ha": 1131,
+      "permanent_grassland_eur_per_ha": 1045,
+      "arable_land_lei_per_ha": 5045,
+      "permanent_grassland_lei_per_ha": 4660
+    },
+    {
+      "year": 2013,
+      "region": "Centru",
+      "arable_land_eur_per_ha": 1731,
+      "permanent_grassland_eur_per_ha": 1112,
+      "arable_land_lei_per_ha": 7651,
+      "permanent_grassland_lei_per_ha": 4912
+    },
+    {
+      "year": 2014,
+      "region": "Centru",
+      "arable_land_eur_per_ha": "",
+      "permanent_grassland_eur_per_ha": 1526,
+      "arable_land_lei_per_ha": "",
+      "permanent_grassland_lei_per_ha": 6780
+    },
+    {
+      "year": 2015,
+      "region": "Centru",
+      "arable_land_eur_per_ha": 2026,
+      "permanent_grassland_eur_per_ha": 1693,
+      "arable_land_lei_per_ha": 9005,
+      "permanent_grassland_lei_per_ha": 7526
+    },
+    {
+      "year": 2016,
+      "region": "Centru",
+      "arable_land_eur_per_ha": 1870,
+      "permanent_grassland_eur_per_ha": 1761,
+      "arable_land_lei_per_ha": 8396,
+      "permanent_grassland_lei_per_ha": 7906
+    },
+    {
+      "year": 2017,
+      "region": "Centru",
+      "arable_land_eur_per_ha": 2256,
+      "permanent_grassland_eur_per_ha": 1891,
+      "arable_land_lei_per_ha": 10306,
+      "permanent_grassland_lei_per_ha": 8639
+    },
+    {
+      "year": 2018,
+      "region": "Centru",
+      "arable_land_eur_per_ha": 5051,
+      "permanent_grassland_eur_per_ha": 3612,
+      "arable_land_lei_per_ha": 23507,
+      "permanent_grassland_lei_per_ha": 16809
+    },
+    {
+      "year": 2019,
+      "region": "Centru",
+      "arable_land_eur_per_ha": 6895,
+      "permanent_grassland_eur_per_ha": 3445,
+      "arable_land_lei_per_ha": 32721,
+      "permanent_grassland_lei_per_ha": 16346
+    },
+    {
+      "year": 2020,
+      "region": "Centru",
+      "arable_land_eur_per_ha": 7267,
+      "permanent_grassland_eur_per_ha": 5570,
+      "arable_land_lei_per_ha": 35159,
+      "permanent_grassland_lei_per_ha": 26947
+    },
+    {
+      "year": 2021,
+      "region": "Centru",
+      "arable_land_eur_per_ha": 6893,
+      "permanent_grassland_eur_per_ha": 5323,
+      "arable_land_lei_per_ha": 33926,
+      "permanent_grassland_lei_per_ha": 26198
+    },
+    {
+      "year": 2022,
+      "region": "Centru",
+      "arable_land_eur_per_ha": 7716,
+      "permanent_grassland_eur_per_ha": 5603,
+      "arable_land_lei_per_ha": 38048,
+      "permanent_grassland_lei_per_ha": 27630
+    },
+    {
+      "year": 2023,
+      "region": "Centru",
+      "arable_land_eur_per_ha": 8124,
+      "permanent_grassland_eur_per_ha": 6279,
+      "arable_land_lei_per_ha": 40187,
+      "permanent_grassland_lei_per_ha": 31061
+    },
+    {
+      "year": 2024,
+      "region": "Centru",
+      "arable_land_eur_per_ha": 8240,
+      "permanent_grassland_eur_per_ha": 6264,
+      "arable_land_lei_per_ha": 40992,
+      "permanent_grassland_lei_per_ha": 31162
+    },
+    {
+      "year": 2011,
+      "region": "Nord-Est",
+      "arable_land_eur_per_ha": 1190,
+      "permanent_grassland_eur_per_ha": 627,
+      "arable_land_lei_per_ha": 5046,
+      "permanent_grassland_lei_per_ha": 2657
+    },
+    {
+      "year": 2012,
+      "region": "Nord-Est",
+      "arable_land_eur_per_ha": 1331,
+      "permanent_grassland_eur_per_ha": "",
+      "arable_land_lei_per_ha": 5934,
+      "permanent_grassland_lei_per_ha": ""
+    },
+    {
+      "year": 2014,
+      "region": "Nord-Est",
+      "arable_land_eur_per_ha": 1888,
+      "permanent_grassland_eur_per_ha": "",
+      "arable_land_lei_per_ha": 8389,
+      "permanent_grassland_lei_per_ha": ""
+    },
+    {
+      "year": 2015,
+      "region": "Nord-Est",
+      "arable_land_eur_per_ha": 2083,
+      "permanent_grassland_eur_per_ha": 2175,
+      "arable_land_lei_per_ha": 9260,
+      "permanent_grassland_lei_per_ha": 9667
+    },
+    {
+      "year": 2016,
+      "region": "Nord-Est",
+      "arable_land_eur_per_ha": 2033,
+      "permanent_grassland_eur_per_ha": 1873,
+      "arable_land_lei_per_ha": 9127,
+      "permanent_grassland_lei_per_ha": 8410
+    },
+    {
+      "year": 2017,
+      "region": "Nord-Est",
+      "arable_land_eur_per_ha": 1961,
+      "permanent_grassland_eur_per_ha": "",
+      "arable_land_lei_per_ha": 8960,
+      "permanent_grassland_lei_per_ha": ""
+    },
+    {
+      "year": 2018,
+      "region": "Nord-Est",
+      "arable_land_eur_per_ha": 3849,
+      "permanent_grassland_eur_per_ha": 3436,
+      "arable_land_lei_per_ha": 17913,
+      "permanent_grassland_lei_per_ha": 15993
+    },
+    {
+      "year": 2019,
+      "region": "Nord-Est",
+      "arable_land_eur_per_ha": 4036,
+      "permanent_grassland_eur_per_ha": 3409,
+      "arable_land_lei_per_ha": 19151,
+      "permanent_grassland_lei_per_ha": 16178
+    },
+    {
+      "year": 2020,
+      "region": "Nord-Est",
+      "arable_land_eur_per_ha": 6621,
+      "permanent_grassland_eur_per_ha": 4637,
+      "arable_land_lei_per_ha": 32034,
+      "permanent_grassland_lei_per_ha": 22435
+    },
+    {
+      "year": 2021,
+      "region": "Nord-Est",
+      "arable_land_eur_per_ha": 6773,
+      "permanent_grassland_eur_per_ha": 4995,
+      "arable_land_lei_per_ha": 33335,
+      "permanent_grassland_lei_per_ha": 24584
+    },
+    {
+      "year": 2022,
+      "region": "Nord-Est",
+      "arable_land_eur_per_ha": 7045,
+      "permanent_grassland_eur_per_ha": 5730,
+      "arable_land_lei_per_ha": 34743,
+      "permanent_grassland_lei_per_ha": 28258
+    },
+    {
+      "year": 2023,
+      "region": "Nord-Est",
+      "arable_land_eur_per_ha": 7137,
+      "permanent_grassland_eur_per_ha": 5893,
+      "arable_land_lei_per_ha": 35303,
+      "permanent_grassland_lei_per_ha": 29152
+    },
+    {
+      "year": 2024,
+      "region": "Nord-Est",
+      "arable_land_eur_per_ha": 7577,
+      "permanent_grassland_eur_per_ha": 5974,
+      "arable_land_lei_per_ha": 37693,
+      "permanent_grassland_lei_per_ha": 29720
+    },
+    {
+      "year": 2011,
+      "region": "Sud-Est",
+      "arable_land_eur_per_ha": 1387,
+      "permanent_grassland_eur_per_ha": 456,
+      "arable_land_lei_per_ha": 5878,
+      "permanent_grassland_lei_per_ha": 1935
+    },
+    {
+      "year": 2012,
+      "region": "Sud-Est",
+      "arable_land_eur_per_ha": 1776,
+      "permanent_grassland_eur_per_ha": 639,
+      "arable_land_lei_per_ha": 7918,
+      "permanent_grassland_lei_per_ha": 2850
+    },
+    {
+      "year": 2013,
+      "region": "Sud-Est",
+      "arable_land_eur_per_ha": 1518,
+      "permanent_grassland_eur_per_ha": "",
+      "arable_land_lei_per_ha": 6706,
+      "permanent_grassland_lei_per_ha": ""
+    },
+    {
+      "year": 2014,
+      "region": "Sud-Est",
+      "arable_land_eur_per_ha": 2929,
+      "permanent_grassland_eur_per_ha": 2048,
+      "arable_land_lei_per_ha": 13015,
+      "permanent_grassland_lei_per_ha": 9100
+    },
+    {
+      "year": 2015,
+      "region": "Sud-Est",
+      "arable_land_eur_per_ha": 1999,
+      "permanent_grassland_eur_per_ha": "",
+      "arable_land_lei_per_ha": 8886,
+      "permanent_grassland_lei_per_ha": ""
+    },
+    {
+      "year": 2016,
+      "region": "Sud-Est",
+      "arable_land_eur_per_ha": 1863,
+      "permanent_grassland_eur_per_ha": "",
+      "arable_land_lei_per_ha": 8365,
+      "permanent_grassland_lei_per_ha": ""
+    },
+    {
+      "year": 2017,
+      "region": "Sud-Est",
+      "arable_land_eur_per_ha": 2028,
+      "permanent_grassland_eur_per_ha": "",
+      "arable_land_lei_per_ha": 9264,
+      "permanent_grassland_lei_per_ha": ""
+    },
+    {
+      "year": 2018,
+      "region": "Sud-Est",
+      "arable_land_eur_per_ha": 5484,
+      "permanent_grassland_eur_per_ha": "",
+      "arable_land_lei_per_ha": 25522,
+      "permanent_grassland_lei_per_ha": ""
+    },
+    {
+      "year": 2019,
+      "region": "Sud-Est",
+      "arable_land_eur_per_ha": 5448,
+      "permanent_grassland_eur_per_ha": "",
+      "arable_land_lei_per_ha": 25853,
+      "permanent_grassland_lei_per_ha": ""
+    },
+    {
+      "year": 2020,
+      "region": "Sud-Est",
+      "arable_land_eur_per_ha": 7849,
+      "permanent_grassland_eur_per_ha": 4858,
+      "arable_land_lei_per_ha": 37974,
+      "permanent_grassland_lei_per_ha": 23506
+    },
+    {
+      "year": 2021,
+      "region": "Sud-Est",
+      "arable_land_eur_per_ha": 8086,
+      "permanent_grassland_eur_per_ha": 5320,
+      "arable_land_lei_per_ha": 39795,
+      "permanent_grassland_lei_per_ha": 26184
+    },
+    {
+      "year": 2022,
+      "region": "Sud-Est",
+      "arable_land_eur_per_ha": 8153,
+      "permanent_grassland_eur_per_ha": 5451,
+      "arable_land_lei_per_ha": 40204,
+      "permanent_grassland_lei_per_ha": 26879
+    },
+    {
+      "year": 2023,
+      "region": "Sud-Est",
+      "arable_land_eur_per_ha": 9033,
+      "permanent_grassland_eur_per_ha": 5942,
+      "arable_land_lei_per_ha": 44684,
+      "permanent_grassland_lei_per_ha": 29395
+    },
+    {
+      "year": 2024,
+      "region": "Sud-Est",
+      "arable_land_eur_per_ha": 9136,
+      "permanent_grassland_eur_per_ha": 6340,
+      "arable_land_lei_per_ha": 45446,
+      "permanent_grassland_lei_per_ha": 31537
+    },
+    {
+      "year": 2011,
+      "region": "Sud-Muntenia",
+      "arable_land_eur_per_ha": 1347,
+      "permanent_grassland_eur_per_ha": "",
+      "arable_land_lei_per_ha": 5708,
+      "permanent_grassland_lei_per_ha": ""
+    },
+    {
+      "year": 2012,
+      "region": "Sud-Muntenia",
+      "arable_land_eur_per_ha": 1345,
+      "permanent_grassland_eur_per_ha": "",
+      "arable_land_lei_per_ha": 5998,
+      "permanent_grassland_lei_per_ha": ""
+    },
+    {
+      "year": 2013,
+      "region": "Sud-Muntenia",
+      "arable_land_eur_per_ha": 1791,
+      "permanent_grassland_eur_per_ha": "",
+      "arable_land_lei_per_ha": 7913,
+      "permanent_grassland_lei_per_ha": ""
+    },
+    {
+      "year": 2014,
+      "region": "Sud-Muntenia",
+      "arable_land_eur_per_ha": 2111,
+      "permanent_grassland_eur_per_ha": 1799,
+      "arable_land_lei_per_ha": 9381,
+      "permanent_grassland_lei_per_ha": 7996
+    },
+    {
+      "year": 2015,
+      "region": "Sud-Muntenia",
+      "arable_land_eur_per_ha": 2048,
+      "permanent_grassland_eur_per_ha": 2045,
+      "arable_land_lei_per_ha": 9103,
+      "permanent_grassland_lei_per_ha": 9091
+    },
+    {
+      "year": 2016,
+      "region": "Sud-Muntenia",
+      "arable_land_eur_per_ha": 2059,
+      "permanent_grassland_eur_per_ha": "",
+      "arable_land_lei_per_ha": 9245,
+      "permanent_grassland_lei_per_ha": ""
+    },
+    {
+      "year": 2017,
+      "region": "Sud-Muntenia",
+      "arable_land_eur_per_ha": 2227,
+      "permanent_grassland_eur_per_ha": "",
+      "arable_land_lei_per_ha": 10175,
+      "permanent_grassland_lei_per_ha": ""
+    },
+    {
+      "year": 2018,
+      "region": "Sud-Muntenia",
+      "arable_land_eur_per_ha": 4688,
+      "permanent_grassland_eur_per_ha": 3627,
+      "arable_land_lei_per_ha": 21817,
+      "permanent_grassland_lei_per_ha": 16882
+    },
+    {
+      "year": 2019,
+      "region": "Sud-Muntenia",
+      "arable_land_eur_per_ha": 5833,
+      "permanent_grassland_eur_per_ha": 3973,
+      "arable_land_lei_per_ha": 27677,
+      "permanent_grassland_lei_per_ha": 18855
+    },
+    {
+      "year": 2020,
+      "region": "Sud-Muntenia",
+      "arable_land_eur_per_ha": 8245,
+      "permanent_grassland_eur_per_ha": 4971,
+      "arable_land_lei_per_ha": 39892,
+      "permanent_grassland_lei_per_ha": 24049
+    },
+    {
+      "year": 2021,
+      "region": "Sud-Muntenia",
+      "arable_land_eur_per_ha": 7730,
+      "permanent_grassland_eur_per_ha": 5847,
+      "arable_land_lei_per_ha": 38045,
+      "permanent_grassland_lei_per_ha": 28777
+    },
+    {
+      "year": 2022,
+      "region": "Sud-Muntenia",
+      "arable_land_eur_per_ha": 7774,
+      "permanent_grassland_eur_per_ha": 5791,
+      "arable_land_lei_per_ha": 38336,
+      "permanent_grassland_lei_per_ha": 28559
+    },
+    {
+      "year": 2023,
+      "region": "Sud-Muntenia",
+      "arable_land_eur_per_ha": 8056,
+      "permanent_grassland_eur_per_ha": 6010,
+      "arable_land_lei_per_ha": 39853,
+      "permanent_grassland_lei_per_ha": 29729
+    },
+    {
+      "year": 2024,
+      "region": "Sud-Muntenia",
+      "arable_land_eur_per_ha": 8229,
+      "permanent_grassland_eur_per_ha": 6411,
+      "arable_land_lei_per_ha": 40937,
+      "permanent_grassland_lei_per_ha": 31894
+    },
+    {
+      "year": 2011,
+      "region": "București-Ilfov",
+      "arable_land_eur_per_ha": 1415,
+      "permanent_grassland_eur_per_ha": "",
+      "arable_land_lei_per_ha": 6000,
+      "permanent_grassland_lei_per_ha": ""
+    },
+    {
+      "year": 2012,
+      "region": "București-Ilfov",
+      "arable_land_eur_per_ha": 466,
+      "permanent_grassland_eur_per_ha": "",
+      "arable_land_lei_per_ha": 2080,
+      "permanent_grassland_lei_per_ha": ""
+    },
+    {
+      "year": 2013,
+      "region": "București-Ilfov",
+      "arable_land_eur_per_ha": 1577,
+      "permanent_grassland_eur_per_ha": "",
+      "arable_land_lei_per_ha": 6967,
+      "permanent_grassland_lei_per_ha": ""
+    },
+    {
+      "year": 2014,
+      "region": "București-Ilfov",
+      "arable_land_eur_per_ha": 1781,
+      "permanent_grassland_eur_per_ha": "",
+      "arable_land_lei_per_ha": 7915,
+      "permanent_grassland_lei_per_ha": ""
+    },
+    {
+      "year": 2015,
+      "region": "București-Ilfov",
+      "arable_land_eur_per_ha": 1783,
+      "permanent_grassland_eur_per_ha": "",
+      "arable_land_lei_per_ha": 7927,
+      "permanent_grassland_lei_per_ha": ""
+    },
+    {
+      "year": 2016,
+      "region": "București-Ilfov",
+      "arable_land_eur_per_ha": 1999,
+      "permanent_grassland_eur_per_ha": "",
+      "arable_land_lei_per_ha": 8976,
+      "permanent_grassland_lei_per_ha": ""
+    },
+    {
+      "year": 2017,
+      "region": "București-Ilfov",
+      "arable_land_eur_per_ha": 1958,
+      "permanent_grassland_eur_per_ha": "",
+      "arable_land_lei_per_ha": 8947,
+      "permanent_grassland_lei_per_ha": ""
+    },
+    {
+      "year": 2018,
+      "region": "București-Ilfov",
+      "arable_land_eur_per_ha": 7378,
+      "permanent_grassland_eur_per_ha": "",
+      "arable_land_lei_per_ha": 34339,
+      "permanent_grassland_lei_per_ha": ""
+    },
+    {
+      "year": 2019,
+      "region": "București-Ilfov",
+      "arable_land_eur_per_ha": 7394,
+      "permanent_grassland_eur_per_ha": "",
+      "arable_land_lei_per_ha": 35089,
+      "permanent_grassland_lei_per_ha": ""
+    },
+    {
+      "year": 2020,
+      "region": "București-Ilfov",
+      "arable_land_eur_per_ha": 11615,
+      "permanent_grassland_eur_per_ha": "",
+      "arable_land_lei_per_ha": 56195,
+      "permanent_grassland_lei_per_ha": ""
+    },
+    {
+      "year": 2021,
+      "region": "București-Ilfov",
+      "arable_land_eur_per_ha": 10707,
+      "permanent_grassland_eur_per_ha": "",
+      "arable_land_lei_per_ha": 52696,
+      "permanent_grassland_lei_per_ha": ""
+    },
+    {
+      "year": 2022,
+      "region": "București-Ilfov",
+      "arable_land_eur_per_ha": 12018,
+      "permanent_grassland_eur_per_ha": "",
+      "arable_land_lei_per_ha": 59263,
+      "permanent_grassland_lei_per_ha": ""
+    },
+    {
+      "year": 2023,
+      "region": "București-Ilfov",
+      "arable_land_eur_per_ha": 12404,
+      "permanent_grassland_eur_per_ha": "",
+      "arable_land_lei_per_ha": 61360,
+      "permanent_grassland_lei_per_ha": ""
+    },
+    {
+      "year": 2024,
+      "region": "București-Ilfov",
+      "arable_land_eur_per_ha": 12559,
+      "permanent_grassland_eur_per_ha": "",
+      "arable_land_lei_per_ha": 62477,
+      "permanent_grassland_lei_per_ha": ""
+    },
+    {
+      "year": 2011,
+      "region": "Sud-Vest Oltenia",
+      "arable_land_eur_per_ha": 1240,
+      "permanent_grassland_eur_per_ha": 1870,
+      "arable_land_lei_per_ha": 5258,
+      "permanent_grassland_lei_per_ha": 7928
+    },
+    {
+      "year": 2012,
+      "region": "Sud-Vest Oltenia",
+      "arable_land_eur_per_ha": 1270,
+      "permanent_grassland_eur_per_ha": 1778,
+      "arable_land_lei_per_ha": 5665,
+      "permanent_grassland_lei_per_ha": 7928
+    },
+    {
+      "year": 2013,
+      "region": "Sud-Vest Oltenia",
+      "arable_land_eur_per_ha": 1936,
+      "permanent_grassland_eur_per_ha": "",
+      "arable_land_lei_per_ha": 8555,
+      "permanent_grassland_lei_per_ha": ""
+    },
+    {
+      "year": 2014,
+      "region": "Sud-Vest Oltenia",
+      "arable_land_eur_per_ha": 2205,
+      "permanent_grassland_eur_per_ha": "",
+      "arable_land_lei_per_ha": 9800,
+      "permanent_grassland_lei_per_ha": ""
+    },
+    {
+      "year": 2015,
+      "region": "Sud-Vest Oltenia",
+      "arable_land_eur_per_ha": 2007,
+      "permanent_grassland_eur_per_ha": "",
+      "arable_land_lei_per_ha": 8921,
+      "permanent_grassland_lei_per_ha": ""
+    },
+    {
+      "year": 2016,
+      "region": "Sud-Vest Oltenia",
+      "arable_land_eur_per_ha": 1966,
+      "permanent_grassland_eur_per_ha": 1941,
+      "arable_land_lei_per_ha": 8828,
+      "permanent_grassland_lei_per_ha": 8715
+    },
+    {
+      "year": 2017,
+      "region": "Sud-Vest Oltenia",
+      "arable_land_eur_per_ha": 2227,
+      "permanent_grassland_eur_per_ha": 2133,
+      "arable_land_lei_per_ha": 10174,
+      "permanent_grassland_lei_per_ha": 9743
+    },
+    {
+      "year": 2018,
+      "region": "Sud-Vest Oltenia",
+      "arable_land_eur_per_ha": 5730,
+      "permanent_grassland_eur_per_ha": 3360,
+      "arable_land_lei_per_ha": 26667,
+      "permanent_grassland_lei_per_ha": 15639
+    },
+    {
+      "year": 2019,
+      "region": "Sud-Vest Oltenia",
+      "arable_land_eur_per_ha": 5591,
+      "permanent_grassland_eur_per_ha": 3954,
+      "arable_land_lei_per_ha": 26531,
+      "permanent_grassland_lei_per_ha": 18764
+    },
+    {
+      "year": 2020,
+      "region": "Sud-Vest Oltenia",
+      "arable_land_eur_per_ha": 7856,
+      "permanent_grassland_eur_per_ha": 5865,
+      "arable_land_lei_per_ha": 38011,
+      "permanent_grassland_lei_per_ha": 28378
+    },
+    {
+      "year": 2021,
+      "region": "Sud-Vest Oltenia",
+      "arable_land_eur_per_ha": 7957,
+      "permanent_grassland_eur_per_ha": 5445,
+      "arable_land_lei_per_ha": 39161,
+      "permanent_grassland_lei_per_ha": 26800
+    },
+    {
+      "year": 2022,
+      "region": "Sud-Vest Oltenia",
+      "arable_land_eur_per_ha": 8179,
+      "permanent_grassland_eur_per_ha": 5572,
+      "arable_land_lei_per_ha": 40332,
+      "permanent_grassland_lei_per_ha": 27479
+    },
+    {
+      "year": 2023,
+      "region": "Sud-Vest Oltenia",
+      "arable_land_eur_per_ha": 8293,
+      "permanent_grassland_eur_per_ha": 6435,
+      "arable_land_lei_per_ha": 41022,
+      "permanent_grassland_lei_per_ha": 31830
+    },
+    {
+      "year": 2024,
+      "region": "Sud-Vest Oltenia",
+      "arable_land_eur_per_ha": 8930,
+      "permanent_grassland_eur_per_ha": 6780,
+      "arable_land_lei_per_ha": 44425,
+      "permanent_grassland_lei_per_ha": 33727
+    },
+    {
+      "year": 2011,
+      "region": "Vest",
+      "arable_land_eur_per_ha": 1770,
+      "permanent_grassland_eur_per_ha": "",
+      "arable_land_lei_per_ha": 7504,
+      "permanent_grassland_lei_per_ha": ""
+    },
+    {
+      "year": 2012,
+      "region": "Vest",
+      "arable_land_eur_per_ha": 3089,
+      "permanent_grassland_eur_per_ha": "",
+      "arable_land_lei_per_ha": 13776,
+      "permanent_grassland_lei_per_ha": ""
+    },
+    {
+      "year": 2013,
+      "region": "Vest",
+      "arable_land_eur_per_ha": 2089,
+      "permanent_grassland_eur_per_ha": "",
+      "arable_land_lei_per_ha": 9231,
+      "permanent_grassland_lei_per_ha": ""
+    },
+    {
+      "year": 2015,
+      "region": "Vest",
+      "arable_land_eur_per_ha": 2101,
+      "permanent_grassland_eur_per_ha": "",
+      "arable_land_lei_per_ha": 9340,
+      "permanent_grassland_lei_per_ha": ""
+    },
+    {
+      "year": 2016,
+      "region": "Vest",
+      "arable_land_eur_per_ha": 2036,
+      "permanent_grassland_eur_per_ha": 1962,
+      "arable_land_lei_per_ha": 9141,
+      "permanent_grassland_lei_per_ha": 8812
+    },
+    {
+      "year": 2017,
+      "region": "Vest",
+      "arable_land_eur_per_ha": 2216,
+      "permanent_grassland_eur_per_ha": 2147,
+      "arable_land_lei_per_ha": 10126,
+      "permanent_grassland_lei_per_ha": 9808
+    },
+    {
+      "year": 2018,
+      "region": "Vest",
+      "arable_land_eur_per_ha": 5102,
+      "permanent_grassland_eur_per_ha": 3316,
+      "arable_land_lei_per_ha": 23744,
+      "permanent_grassland_lei_per_ha": 15434
+    },
+    {
+      "year": 2019,
+      "region": "Vest",
+      "arable_land_eur_per_ha": 4986,
+      "permanent_grassland_eur_per_ha": 3133,
+      "arable_land_lei_per_ha": 23661,
+      "permanent_grassland_lei_per_ha": 14865
+    },
+    {
+      "year": 2020,
+      "region": "Vest",
+      "arable_land_eur_per_ha": 8053,
+      "permanent_grassland_eur_per_ha": 5526,
+      "arable_land_lei_per_ha": 38961,
+      "permanent_grassland_lei_per_ha": 26736
+    },
+    {
+      "year": 2021,
+      "region": "Vest",
+      "arable_land_eur_per_ha": 8513,
+      "permanent_grassland_eur_per_ha": 5521,
+      "arable_land_lei_per_ha": 41895,
+      "permanent_grassland_lei_per_ha": 27174
+    },
+    {
+      "year": 2022,
+      "region": "Vest",
+      "arable_land_eur_per_ha": 8723,
+      "permanent_grassland_eur_per_ha": 6095,
+      "arable_land_lei_per_ha": 43018,
+      "permanent_grassland_lei_per_ha": 30056
+    },
+    {
+      "year": 2023,
+      "region": "Vest",
+      "arable_land_eur_per_ha": 9402,
+      "permanent_grassland_eur_per_ha": 6140,
+      "arable_land_lei_per_ha": 46510,
+      "permanent_grassland_lei_per_ha": 30374
+    },
+    {
+      "year": 2024,
+      "region": "Vest",
+      "arable_land_eur_per_ha": 9605,
+      "permanent_grassland_eur_per_ha": 6405,
+      "arable_land_lei_per_ha": 47779,
+      "permanent_grassland_lei_per_ha": 31861
+    }
+  ],
+  "meta": {
+    "title": "Prețul mediu al terenurilor agricole în România, pe regiuni de dezvoltare (2011–2024) - Free Download",
+    "description": "Prețul mediu de vânzare al unui hectar de teren arabil și de pajiști permanente în România – total național și pe cele 8 regiuni de dezvoltare – în euro și în lei, pe ani. Date Eurostat (apri_lprc), furnizate de Institutul Național de Statistică. Contains 124 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Prețul mediu al terenurilor agricole în România, pe regiuni de dezvoltare (2011–2024) | ListBase",
+    "seo_description": "Download Prețul mediu al terenurilor agricole în România, pe regiuni de dezvoltare (2011–2024) — 124 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 124 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/apri_lprc/default/table"
+    ]
+  }
+}
