@@ -1,0 +1,171 @@
+{
+  "id": "ro-taxe-istorice-romanesti",
+  "name": "Taxe istorice românești (dăjdii și dări vechi)",
+  "title": "Taxe istorice românești (dăjdii și dări vechi)",
+  "description": "Lista taxelor și dărilor istorice din Țările Române (de ex. albinărit, cotărit, oierit), cu etimologia denumirii și descrierea obiectului impunerii. Date din Wikipedia în limba română.",
+  "category": "finance",
+  "source": "https://ro.wikipedia.org/wiki/Lista_taxelor_istorice_românești",
+  "source_url": "https://ro.wikipedia.org/wiki/Lista_taxelor_istorice_românești",
+  "updated": "2026-12",
+  "record_count": 26,
+  "columns": [
+    {
+      "key": "tax_name",
+      "label": "Tax Name",
+      "type": "string"
+    },
+    {
+      "key": "etymology",
+      "label": "Etymology",
+      "type": "string"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "tax_name": "albinărit, stupărit, prisăcărit",
+      "etymology": "albină, stup, prisacă",
+      "description": "taxă pe stupi"
+    },
+    {
+      "tax_name": "cotărit",
+      "etymology": "cot",
+      "description": "taxă pe vânzări angro"
+    },
+    {
+      "tax_name": "căldărit",
+      "etymology": "căldare",
+      "description": "taxă pe distilarea alcoolului"
+    },
+    {
+      "tax_name": "cepărit",
+      "etymology": "cep (robinet de baric)",
+      "description": "taxă pe cârciumi"
+    },
+    {
+      "tax_name": "cerărit",
+      "etymology": "ceară",
+      "description": "taxă pe producția de ceară"
+    },
+    {
+      "tax_name": "cocărit",
+      "etymology": "cocă",
+      "description": "taxă pe producția de porumb"
+    },
+    {
+      "tax_name": "dijmărit",
+      "etymology": "dijmă (a zecea parte)",
+      "description": "taxă pe stupi și porci"
+    },
+    {
+      "tax_name": "folărit",
+      "etymology": "foale (burduf pentru producția de brânză)",
+      "description": "taxă pe producția de brânză"
+    },
+    {
+      "tax_name": "fumărit, coșărit",
+      "etymology": "fumar, coș",
+      "description": "taxă pe coșuri de fum"
+    },
+    {
+      "tax_name": "ierbărit (Țara Românească)",
+      "etymology": "iarbă",
+      "description": "taxă pe folosirea unei pășuni"
+    },
+    {
+      "tax_name": "jugărit, lemnărit",
+      "etymology": "jug, lemn",
+      "description": "taxă pe încărcăturile de lemn scoase din pădure"
+    },
+    {
+      "tax_name": "măjărit",
+      "etymology": "măjar",
+      "description": "taxă pe negustorii de pește"
+    },
+    {
+      "tax_name": "morărit",
+      "etymology": "moară",
+      "description": "taxă pe mori de apă și de vânt"
+    },
+    {
+      "tax_name": "oierit",
+      "etymology": "oaie",
+      "description": "taxă pe oi"
+    },
+    {
+      "tax_name": "perperit",
+      "etymology": "perper",
+      "description": "taxă pe mărfurile vândute (plătită în monede perper)"
+    },
+    {
+      "tax_name": "pădurărit",
+      "etymology": "pădure",
+      "description": "taxă pe exploatarea pădurilor"
+    },
+    {
+      "tax_name": "podărit",
+      "etymology": "pod",
+      "description": "taxă pentru trecerea peste poduri"
+    },
+    {
+      "tax_name": "pogonărit",
+      "etymology": "pogon",
+      "description": "taxă pe fiecare pogon de pământ deținut"
+    },
+    {
+      "tax_name": "popărit",
+      "etymology": "popă",
+      "description": "taxă plătită de preoți"
+    },
+    {
+      "tax_name": "săpunărit",
+      "etymology": "săpun",
+      "description": "taxă pe producția de săpun"
+    },
+    {
+      "tax_name": "solărit (Moldova)",
+      "etymology": "din slavonă: sol",
+      "description": "taxă pe exploatarea sau comercializarea sării"
+    },
+    {
+      "tax_name": "tescovinărit",
+      "etymology": "tescovină",
+      "description": "taxă pe producția de rachiu de tescovină"
+    },
+    {
+      "tax_name": "țigănărit",
+      "etymology": "țigan",
+      "description": "taxă pe fiecare rob rom deținut"
+    },
+    {
+      "tax_name": "tutunărit",
+      "etymology": "tutun",
+      "description": "taxă pe cultivarea tutunului"
+    },
+    {
+      "tax_name": "văcărit, cornărit (Moldova), sulgiu",
+      "etymology": "vacă",
+      "description": "taxă pe vaci"
+    },
+    {
+      "tax_name": "vădrărit, vinărit, vinărici, pivnicerit, otaștină",
+      "etymology": "vadră, vin, pivniță",
+      "description": "taxă pe vinul produs"
+    }
+  ],
+  "meta": {
+    "title": "Taxe istorice românești (dăjdii și dări vechi) - Free Download",
+    "description": "Lista taxelor și dărilor istorice din Țările Române (de ex. albinărit, cotărit, oierit), cu etimologia denumirii și descrierea obiectului impunerii. Date din Wikipedia în limba română. Contains 26 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Taxe istorice românești (dăjdii și dări vechi) | ListBase",
+    "seo_description": "Download Taxe istorice românești (dăjdii și dări vechi) — 26 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 26 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ro.wikipedia.org/wiki/Lista_taxelor_istorice_românești"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-14T02:32:43.998Z",
-  "total_datasets": 586,
-  "total_records": 173719,
+  "generated": "2026-12-14T02:32:54.420Z",
+  "total_datasets": 587,
+  "total_records": 173745,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 16
+      "dataset_count": 17
     },
     {
       "id": "food",
@@ -3405,6 +3405,30 @@
         "xlsx": {
           "name": "ro-targu-mures-banci_RO.xlsx",
           "size": 6964
+        }
+      }
+    },
+    {
+      "id": "ro-taxe-istorice-romanesti",
+      "name": "Taxe istorice românești (dăjdii și dări vechi)",
+      "category": "finance",
+      "record_count": 26,
+      "columns": [
+        "tax_name",
+        "etymology",
+        "description"
+      ],
+      "source": "https://ro.wikipedia.org/wiki/Lista_taxelor_istorice_românești",
+      "updated": "2026-12",
+      "size": 5337,
+      "files": {
+        "csv": {
+          "name": "ro-taxe-istorice-romanesti_RO.csv",
+          "size": 1719
+        },
+        "xlsx": {
+          "name": "ro-taxe-istorice-romanesti_RO.xlsx",
+          "size": 7824
         }
       }
     },
