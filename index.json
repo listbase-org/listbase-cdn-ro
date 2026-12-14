@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-14T02:32:33.222Z",
-  "total_datasets": 585,
-  "total_records": 173699,
+  "generated": "2026-12-14T02:32:43.998Z",
+  "total_datasets": 586,
+  "total_records": 173719,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "language",
@@ -6822,6 +6822,30 @@
         "xlsx": {
           "name": "ro-statiuni-balneoclimaterice_RO.xlsx",
           "size": 9514
+        }
+      }
+    },
+    {
+      "id": "ro-batalii-armata-romana-primul-razboi-mondial",
+      "name": "Bătăliile Armatei Române în Primul Război Mondial (1916–1918)",
+      "category": "history",
+      "record_count": 20,
+      "columns": [
+        "year",
+        "battle",
+        "period"
+      ],
+      "source": "https://ro.wikipedia.org/wiki/Listă_de_bătălii_ale_Armatei_Române_în_Primul_Război_Mondial",
+      "updated": "2026-12",
+      "size": 4542,
+      "files": {
+        "csv": {
+          "name": "ro-batalii-armata-romana-primul-razboi-mondial_RO.csv",
+          "size": 1493
+        },
+        "xlsx": {
+          "name": "ro-batalii-armata-romana-primul-razboi-mondial_RO.xlsx",
+          "size": 7435
         }
       }
     },
