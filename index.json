@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-11T02:24:42.482Z",
-  "total_datasets": 584,
-  "total_records": 173678,
+  "generated": "2026-12-14T02:32:33.222Z",
+  "total_datasets": 585,
+  "total_records": 173699,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "time",
@@ -15509,6 +15509,31 @@
         "xlsx": {
           "name": "ro-superliga-campioane-pe-cluburi_RO.xlsx",
           "size": 7478
+        }
+      }
+    },
+    {
+      "id": "ro-avioane-construite-in-romania",
+      "name": "Avioane construite în România – anul primului zbor și producătorul",
+      "category": "tech",
+      "record_count": 21,
+      "columns": [
+        "aircraft",
+        "first_flight_year",
+        "manufacturer",
+        "wikidata"
+      ],
+      "source": "https://query.wikidata.org/#SELECT%20%3Fa%20%3Fl%20%28YEAR%28MIN%28%3Fff%29%29%20AS%20%3Ffirst%29%20%28SAMPLE%28%3Fml%29%20AS%20%3Fmaker%29%20WHERE%20%7B%0A%7B%3Fa%20wdt%3AP495%20wd%3AQ218%7D%20UNION%20%7B%3Fa%20wdt%3AP176%20%3Fmm.%20%3Fmm%20wdt%3AP17%20wd%3AQ218%7D%0A%3Fa%20wdt%3AP606%20%3Fff%3B%20rdfs%3Alabel%20%3Fl%20FILTER%28lang%28%3Fl%29%3D%27ro%27%29%0AOPTIONAL%7B%3Fa%20wdt%3AP176%20%3Fm.%20%3Fm%20rdfs%3Alabel%20%3Fml%20FILTER%28lang%28%3Fml%29%3D%27ro%27%29%7D%0A%7D%20GROUP%20BY%20%3Fa%20%3Fl%20ORDER%20BY%20%3Ffirst",
+      "updated": "2026-12",
+      "size": 6691,
+      "files": {
+        "csv": {
+          "name": "ro-avioane-construite-in-romania_RO.csv",
+          "size": 1375
+        },
+        "xlsx": {
+          "name": "ro-avioane-construite-in-romania_RO.xlsx",
+          "size": 7592
         }
       }
     },

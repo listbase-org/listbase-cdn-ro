@@ -1,0 +1,172 @@
+{
+  "id": "ro-avioane-construite-in-romania",
+  "name": "Avioane construite în România – anul primului zbor și producătorul",
+  "title": "Avioane construite în România – anul primului zbor și producătorul",
+  "description": "Tipuri de avioane și elicoptere proiectate sau fabricate în România (IAR, SET, ICAR etc.), cu anul primului zbor și producătorul. Date din Wikidata (CC0).",
+  "category": "tech",
+  "source": "https://query.wikidata.org/#SELECT%20%3Fa%20%3Fl%20%28YEAR%28MIN%28%3Fff%29%29%20AS%20%3Ffirst%29%20%28SAMPLE%28%3Fml%29%20AS%20%3Fmaker%29%20WHERE%20%7B%0A%7B%3Fa%20wdt%3AP495%20wd%3AQ218%7D%20UNION%20%7B%3Fa%20wdt%3AP176%20%3Fmm.%20%3Fmm%20wdt%3AP17%20wd%3AQ218%7D%0A%3Fa%20wdt%3AP606%20%3Fff%3B%20rdfs%3Alabel%20%3Fl%20FILTER%28lang%28%3Fl%29%3D%27ro%27%29%0AOPTIONAL%7B%3Fa%20wdt%3AP176%20%3Fm.%20%3Fm%20rdfs%3Alabel%20%3Fml%20FILTER%28lang%28%3Fml%29%3D%27ro%27%29%7D%0A%7D%20GROUP%20BY%20%3Fa%20%3Fl%20ORDER%20BY%20%3Ffirst",
+  "source_url": "https://query.wikidata.org/#SELECT%20%3Fa%20%3Fl%20%28YEAR%28MIN%28%3Fff%29%29%20AS%20%3Ffirst%29%20%28SAMPLE%28%3Fml%29%20AS%20%3Fmaker%29%20WHERE%20%7B%0A%7B%3Fa%20wdt%3AP495%20wd%3AQ218%7D%20UNION%20%7B%3Fa%20wdt%3AP176%20%3Fmm.%20%3Fmm%20wdt%3AP17%20wd%3AQ218%7D%0A%3Fa%20wdt%3AP606%20%3Fff%3B%20rdfs%3Alabel%20%3Fl%20FILTER%28lang%28%3Fl%29%3D%27ro%27%29%0AOPTIONAL%7B%3Fa%20wdt%3AP176%20%3Fm.%20%3Fm%20rdfs%3Alabel%20%3Fml%20FILTER%28lang%28%3Fml%29%3D%27ro%27%29%7D%0A%7D%20GROUP%20BY%20%3Fa%20%3Fl%20ORDER%20BY%20%3Ffirst",
+  "updated": "2026-12",
+  "record_count": 21,
+  "columns": [
+    {
+      "key": "aircraft",
+      "label": "Aircraft",
+      "type": "string"
+    },
+    {
+      "key": "first_flight_year",
+      "label": "First Flight Year",
+      "type": "number"
+    },
+    {
+      "key": "manufacturer",
+      "label": "Manufacturer",
+      "type": "string"
+    },
+    {
+      "key": "wikidata",
+      "label": "Wikidata",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "aircraft": "RAS-1 Getta",
+      "first_flight_year": 1925,
+      "manufacturer": "Societatea de transport Constanța",
+      "wikidata": "Q55630967"
+    },
+    {
+      "aircraft": "Proto S.E.T. 2",
+      "first_flight_year": 1927,
+      "manufacturer": "Societatea pentru exploatări tehnice",
+      "wikidata": "Q25055487"
+    },
+    {
+      "aircraft": "S.E.T. 3",
+      "first_flight_year": 1928,
+      "manufacturer": "Societatea pentru exploatări tehnice",
+      "wikidata": "Q3811833"
+    },
+    {
+      "aircraft": "IAR CV 11",
+      "first_flight_year": 1930,
+      "manufacturer": "Industria Aeronautică Română",
+      "wikidata": "Q1773482"
+    },
+    {
+      "aircraft": "PZL P.11",
+      "first_flight_year": 1931,
+      "manufacturer": "Industria Aeronautică Română",
+      "wikidata": "Q826709"
+    },
+    {
+      "aircraft": "SET 4",
+      "first_flight_year": 1931,
+      "manufacturer": "Societatea pentru exploatări tehnice",
+      "wikidata": "Q56676779"
+    },
+    {
+      "aircraft": "SET-7K",
+      "first_flight_year": 1931,
+      "manufacturer": "Societatea pentru exploatări tehnice",
+      "wikidata": "Q7389893"
+    },
+    {
+      "aircraft": "RM-4",
+      "first_flight_year": 1932,
+      "manufacturer": "",
+      "wikidata": "Q101104135"
+    },
+    {
+      "aircraft": "PZL P.24",
+      "first_flight_year": 1933,
+      "manufacturer": "Industria Aeronautică Română",
+      "wikidata": "Q1050716"
+    },
+    {
+      "aircraft": "IAR-14",
+      "first_flight_year": 1933,
+      "manufacturer": "Industria Aeronautică Română",
+      "wikidata": "Q1653036"
+    },
+    {
+      "aircraft": "ICAR Comercial",
+      "first_flight_year": 1934,
+      "manufacturer": "Întreprinderea de Construcții Aeronautice Românești",
+      "wikidata": "Q5969339"
+    },
+    {
+      "aircraft": "IAR 22",
+      "first_flight_year": 1934,
+      "manufacturer": "",
+      "wikidata": "Q12730156"
+    },
+    {
+      "aircraft": "ICAR Acrobatic",
+      "first_flight_year": 1936,
+      "manufacturer": "Întreprinderea de Construcții Aeronautice Românești",
+      "wikidata": "Q18549555"
+    },
+    {
+      "aircraft": "IAR-37",
+      "first_flight_year": 1937,
+      "manufacturer": "Industria Aeronautică Română",
+      "wikidata": "Q785044"
+    },
+    {
+      "aircraft": "IAR 27",
+      "first_flight_year": 1937,
+      "manufacturer": "Industria Aeronautică Română",
+      "wikidata": "Q12060653"
+    },
+    {
+      "aircraft": "IAR 80",
+      "first_flight_year": 1939,
+      "manufacturer": "Industria Aeronautică Română",
+      "wikidata": "Q917633"
+    },
+    {
+      "aircraft": "IAR-93",
+      "first_flight_year": 1974,
+      "manufacturer": "Industria Aeronautică Română",
+      "wikidata": "Q82627"
+    },
+    {
+      "aircraft": "IAR 330",
+      "first_flight_year": 1975,
+      "manufacturer": "Industria Aeronautică Română",
+      "wikidata": "Q3275810"
+    },
+    {
+      "aircraft": "Iak-52",
+      "first_flight_year": 1976,
+      "manufacturer": "Iakovlev",
+      "wikidata": "Q932091"
+    },
+    {
+      "aircraft": "IAR-827",
+      "first_flight_year": 1976,
+      "manufacturer": "Industria Aeronautică Română",
+      "wikidata": "Q5968395"
+    },
+    {
+      "aircraft": "IAR-99 Șoim",
+      "first_flight_year": 1985,
+      "manufacturer": "Industria Aeronautică Română",
+      "wikidata": "Q1629425"
+    }
+  ],
+  "meta": {
+    "title": "Avioane construite în România – anul primului zbor și producătorul - Free Download",
+    "description": "Tipuri de avioane și elicoptere proiectate sau fabricate în România (IAR, SET, ICAR etc.), cu anul primului zbor și producătorul. Date din Wikidata (CC0). Contains 21 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Avioane construite în România – anul primului zbor și producătorul | ListBase",
+    "seo_description": "Download Avioane construite în România – anul primului zbor și producătorul — 21 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 21 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://query.wikidata.org/#SELECT%20%3Fa%20%3Fl%20%28YEAR%28MIN%28%3Fff%29%29%20AS%20%3Ffirst%29%20%28SAMPLE%28%3Fml%29%20AS%20%3Fmaker%29%20WHERE%20%7B%0A%7B%3Fa%20wdt%3AP495%20wd%3AQ218%7D%20UNION%20%7B%3Fa%20wdt%3AP176%20%3Fmm.%20%3Fmm%20wdt%3AP17%20wd%3AQ218%7D%0A%3Fa%20wdt%3AP606%20%3Fff%3B%20rdfs%3Alabel%20%3Fl%20FILTER%28lang%28%3Fl%29%3D%27ro%27%29%0AOPTIONAL%7B%3Fa%20wdt%3AP176%20%3Fm.%20%3Fm%20rdfs%3Alabel%20%3Fml%20FILTER%28lang%28%3Fml%29%3D%27ro%27%29%7D%0A%7D%20GROUP%20BY%20%3Fa%20%3Fl%20ORDER%20BY%20%3Ffirst"
+    ]
+  }
+}
