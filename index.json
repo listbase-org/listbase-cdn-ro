@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-15T02:16:38.616Z",
-  "total_datasets": 588,
-  "total_records": 173771,
+  "generated": "2026-12-15T02:16:52.877Z",
+  "total_datasets": 589,
+  "total_records": 173797,
   "categories": [
     {
       "id": "agriculture",
@@ -18,7 +18,7 @@
     },
     {
       "id": "education",
-      "dataset_count": 51
+      "dataset_count": 52
     },
     {
       "id": "entertainment",
@@ -1805,6 +1805,33 @@
         "xlsx": {
           "name": "ro-neamt-licee_RO.xlsx",
           "size": 8984
+        }
+      }
+    },
+    {
+      "id": "ro-nivel-de-educatie-si-parasirea-timpurie-a-scolii",
+      "name": "Nivelul de educație al populației și părăsirea timpurie a școlii în România (2000–2025)",
+      "category": "education",
+      "record_count": 26,
+      "columns": [
+        "year",
+        "pop_25_64_lower_secondary_or_less_pct",
+        "pop_25_64_upper_secondary_pct",
+        "pop_25_64_tertiary_pct",
+        "pop_25_34_tertiary_pct",
+        "early_leavers_18_24_pct"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/edat_lfse_03/default/table",
+      "updated": "2026-12",
+      "size": 9029,
+      "files": {
+        "csv": {
+          "name": "ro-nivel-de-educatie-si-parasirea-timpurie-a-scolii_RO.csv",
+          "size": 1221
+        },
+        "xlsx": {
+          "name": "ro-nivel-de-educatie-si-parasirea-timpurie-a-scolii_RO.xlsx",
+          "size": 7661
         }
       }
     },

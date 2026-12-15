@@ -1,0 +1,264 @@
+{
+  "id": "ro-nivel-de-educatie-si-parasirea-timpurie-a-scolii",
+  "name": "Nivelul de educație al populației și părăsirea timpurie a școlii în România (2000–2025)",
+  "title": "Nivelul de educație al populației și părăsirea timpurie a școlii în România (2000–2025)",
+  "description": "Ponderea populației de 25–64 de ani după nivelul de educație (cel mult gimnazial, liceal/postliceal, terțiar), ponderea absolvenților de studii terțiare la 25–34 de ani și rata părăsirii timpurii a școlii (18–24 de ani) în România pe ani. Date Eurostat (edat_lfse_03, edat_lfse_14).",
+  "category": "education",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/edat_lfse_03/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/edat_lfse_03/default/table",
+  "updated": "2026-12",
+  "record_count": 26,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "pop_25_64_lower_secondary_or_less_pct",
+      "label": "Pop 25 64 Lower Secondary Or Less Pct",
+      "type": "number"
+    },
+    {
+      "key": "pop_25_64_upper_secondary_pct",
+      "label": "Pop 25 64 Upper Secondary Pct",
+      "type": "number"
+    },
+    {
+      "key": "pop_25_64_tertiary_pct",
+      "label": "Pop 25 64 Tertiary Pct",
+      "type": "number"
+    },
+    {
+      "key": "pop_25_34_tertiary_pct",
+      "label": "Pop 25 34 Tertiary Pct",
+      "type": "number"
+    },
+    {
+      "key": "early_leavers_18_24_pct",
+      "label": "Early Leavers 18 24 Pct",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2000,
+      "pop_25_64_lower_secondary_or_less_pct": 30.7,
+      "pop_25_64_upper_secondary_pct": 60,
+      "pop_25_64_tertiary_pct": 9.3,
+      "pop_25_34_tertiary_pct": 9.2,
+      "early_leavers_18_24_pct": 22.9
+    },
+    {
+      "year": 2001,
+      "pop_25_64_lower_secondary_or_less_pct": 29.4,
+      "pop_25_64_upper_secondary_pct": 60.8,
+      "pop_25_64_tertiary_pct": 9.8,
+      "pop_25_34_tertiary_pct": 9.5,
+      "early_leavers_18_24_pct": 21.7
+    },
+    {
+      "year": 2002,
+      "pop_25_64_lower_secondary_or_less_pct": 28.9,
+      "pop_25_64_upper_secondary_pct": 61.2,
+      "pop_25_64_tertiary_pct": 9.8,
+      "pop_25_34_tertiary_pct": 10.4,
+      "early_leavers_18_24_pct": 23
+    },
+    {
+      "year": 2003,
+      "pop_25_64_lower_secondary_or_less_pct": 29.5,
+      "pop_25_64_upper_secondary_pct": 60.9,
+      "pop_25_64_tertiary_pct": 9.6,
+      "pop_25_34_tertiary_pct": 10.7,
+      "early_leavers_18_24_pct": 22.5
+    },
+    {
+      "year": 2004,
+      "pop_25_64_lower_secondary_or_less_pct": 28.5,
+      "pop_25_64_upper_secondary_pct": 60.9,
+      "pop_25_64_tertiary_pct": 10.6,
+      "pop_25_34_tertiary_pct": 12.6,
+      "early_leavers_18_24_pct": 22.4
+    },
+    {
+      "year": 2005,
+      "pop_25_64_lower_secondary_or_less_pct": 26.9,
+      "pop_25_64_upper_secondary_pct": 62,
+      "pop_25_64_tertiary_pct": 11.1,
+      "pop_25_34_tertiary_pct": 13.5,
+      "early_leavers_18_24_pct": 19.6
+    },
+    {
+      "year": 2006,
+      "pop_25_64_lower_secondary_or_less_pct": 25.8,
+      "pop_25_64_upper_secondary_pct": 62.5,
+      "pop_25_64_tertiary_pct": 11.7,
+      "pop_25_34_tertiary_pct": 14.8,
+      "early_leavers_18_24_pct": 17.9
+    },
+    {
+      "year": 2007,
+      "pop_25_64_lower_secondary_or_less_pct": 25,
+      "pop_25_64_upper_secondary_pct": 63,
+      "pop_25_64_tertiary_pct": 12,
+      "pop_25_34_tertiary_pct": 16.6,
+      "early_leavers_18_24_pct": 17.3
+    },
+    {
+      "year": 2008,
+      "pop_25_64_lower_secondary_or_less_pct": 24.7,
+      "pop_25_64_upper_secondary_pct": 62.5,
+      "pop_25_64_tertiary_pct": 12.8,
+      "pop_25_34_tertiary_pct": 18.8,
+      "early_leavers_18_24_pct": 15.9
+    },
+    {
+      "year": 2009,
+      "pop_25_64_lower_secondary_or_less_pct": 25.3,
+      "pop_25_64_upper_secondary_pct": 61.4,
+      "pop_25_64_tertiary_pct": 13.2,
+      "pop_25_34_tertiary_pct": 19.5,
+      "early_leavers_18_24_pct": 16.6
+    },
+    {
+      "year": 2010,
+      "pop_25_64_lower_secondary_or_less_pct": 26.1,
+      "pop_25_64_upper_secondary_pct": 60.2,
+      "pop_25_64_tertiary_pct": 13.6,
+      "pop_25_34_tertiary_pct": 20.7,
+      "early_leavers_18_24_pct": 19.3
+    },
+    {
+      "year": 2011,
+      "pop_25_64_lower_secondary_or_less_pct": 25.5,
+      "pop_25_64_upper_secondary_pct": 59.9,
+      "pop_25_64_tertiary_pct": 14.6,
+      "pop_25_34_tertiary_pct": 22.5,
+      "early_leavers_18_24_pct": 18.1
+    },
+    {
+      "year": 2012,
+      "pop_25_64_lower_secondary_or_less_pct": 24.6,
+      "pop_25_64_upper_secondary_pct": 60.1,
+      "pop_25_64_tertiary_pct": 15.3,
+      "pop_25_34_tertiary_pct": 23.6,
+      "early_leavers_18_24_pct": 17.8
+    },
+    {
+      "year": 2013,
+      "pop_25_64_lower_secondary_or_less_pct": 24.3,
+      "pop_25_64_upper_secondary_pct": 60.2,
+      "pop_25_64_tertiary_pct": 15.6,
+      "pop_25_34_tertiary_pct": 24.4,
+      "early_leavers_18_24_pct": 17.3
+    },
+    {
+      "year": 2014,
+      "pop_25_64_lower_secondary_or_less_pct": 27.2,
+      "pop_25_64_upper_secondary_pct": 56.9,
+      "pop_25_64_tertiary_pct": 15.9,
+      "pop_25_34_tertiary_pct": 25.4,
+      "early_leavers_18_24_pct": 18.1
+    },
+    {
+      "year": 2015,
+      "pop_25_64_lower_secondary_or_less_pct": 25,
+      "pop_25_64_upper_secondary_pct": 57.8,
+      "pop_25_64_tertiary_pct": 17.2,
+      "pop_25_34_tertiary_pct": 25.5,
+      "early_leavers_18_24_pct": 19.1
+    },
+    {
+      "year": 2016,
+      "pop_25_64_lower_secondary_or_less_pct": 23.3,
+      "pop_25_64_upper_secondary_pct": 59.4,
+      "pop_25_64_tertiary_pct": 17.4,
+      "pop_25_34_tertiary_pct": 24.8,
+      "early_leavers_18_24_pct": 18.5
+    },
+    {
+      "year": 2017,
+      "pop_25_64_lower_secondary_or_less_pct": 22.1,
+      "pop_25_64_upper_secondary_pct": 60.4,
+      "pop_25_64_tertiary_pct": 17.6,
+      "pop_25_34_tertiary_pct": 25.6,
+      "early_leavers_18_24_pct": 18.1
+    },
+    {
+      "year": 2018,
+      "pop_25_64_lower_secondary_or_less_pct": 21.5,
+      "pop_25_64_upper_secondary_pct": 60.7,
+      "pop_25_64_tertiary_pct": 17.8,
+      "pop_25_34_tertiary_pct": 24.9,
+      "early_leavers_18_24_pct": 16.4
+    },
+    {
+      "year": 2019,
+      "pop_25_64_lower_secondary_or_less_pct": 21,
+      "pop_25_64_upper_secondary_pct": 60.6,
+      "pop_25_64_tertiary_pct": 18.4,
+      "pop_25_34_tertiary_pct": 25.5,
+      "early_leavers_18_24_pct": 15.3
+    },
+    {
+      "year": 2020,
+      "pop_25_64_lower_secondary_or_less_pct": 19.6,
+      "pop_25_64_upper_secondary_pct": 61.7,
+      "pop_25_64_tertiary_pct": 18.7,
+      "pop_25_34_tertiary_pct": 24.9,
+      "early_leavers_18_24_pct": 15.6
+    },
+    {
+      "year": 2021,
+      "pop_25_64_lower_secondary_or_less_pct": 19,
+      "pop_25_64_upper_secondary_pct": 62.2,
+      "pop_25_64_tertiary_pct": 18.8,
+      "pop_25_34_tertiary_pct": 23.3,
+      "early_leavers_18_24_pct": 15.3
+    },
+    {
+      "year": 2022,
+      "pop_25_64_lower_secondary_or_less_pct": 18.1,
+      "pop_25_64_upper_secondary_pct": 62.2,
+      "pop_25_64_tertiary_pct": 19.7,
+      "pop_25_34_tertiary_pct": 24.7,
+      "early_leavers_18_24_pct": 15.6
+    },
+    {
+      "year": 2023,
+      "pop_25_64_lower_secondary_or_less_pct": 19.6,
+      "pop_25_64_upper_secondary_pct": 61.8,
+      "pop_25_64_tertiary_pct": 18.6,
+      "pop_25_34_tertiary_pct": 22.5,
+      "early_leavers_18_24_pct": 16.6
+    },
+    {
+      "year": 2024,
+      "pop_25_64_lower_secondary_or_less_pct": 19.8,
+      "pop_25_64_upper_secondary_pct": 61,
+      "pop_25_64_tertiary_pct": 19.2,
+      "pop_25_34_tertiary_pct": 23.2,
+      "early_leavers_18_24_pct": 16.8
+    },
+    {
+      "year": 2025,
+      "pop_25_64_lower_secondary_or_less_pct": 19.8,
+      "pop_25_64_upper_secondary_pct": 60.8,
+      "pop_25_64_tertiary_pct": 19.5,
+      "pop_25_34_tertiary_pct": 23,
+      "early_leavers_18_24_pct": 15.5
+    }
+  ],
+  "meta": {
+    "title": "Nivelul de educație al populației și părăsirea timpurie a școlii în România (2000–2025) - Free Download",
+    "description": "Ponderea populației de 25–64 de ani după nivelul de educație (cel mult gimnazial, liceal/postliceal, terțiar), ponderea absolvenților de studii terțiare la 25–34 de ani și rata părăsirii timpurii a școlii (18–24 de ani) în România pe ani. Date Eurostat (edat_lfse_03, edat_lfse_14). Contains 26 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Nivelul de educație al populației și părăsirea timpurie a școlii în România (2000–2025) | ListBase",
+    "seo_description": "Download Nivelul de educație al populației și părăsirea timpurie a școlii în România (2000–2025) — 26 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 26 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/edat_lfse_03/default/table"
+    ]
+  }
+}
