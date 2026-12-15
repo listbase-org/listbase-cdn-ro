@@ -1,0 +1,357 @@
+{
+  "id": "ro-structura-pe-varste-si-rate-de-dependenta",
+  "name": "Structura pe vârste a populației României și ratele de dependență (2000–2025)",
+  "title": "Structura pe vârste a populației României și ratele de dependență (2000–2025)",
+  "description": "Populația României la 1 ianuarie, vârsta mediană, ponderea grupelor de vârstă 0–14 ani, 65+ și 80+ ani și ratele de dependență (tineri, vârstnici, totală) pe ani. Date Eurostat (demo_pjan, demo_pjanind).",
+  "category": "society",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjanind/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjanind/default/table",
+  "updated": "2026-12",
+  "record_count": 26,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "population_1_january",
+      "label": "Population 1 January",
+      "type": "number"
+    },
+    {
+      "key": "median_age",
+      "label": "Median Age",
+      "type": "number"
+    },
+    {
+      "key": "share_0_14_pct",
+      "label": "Share 0 14 Pct",
+      "type": "number"
+    },
+    {
+      "key": "share_65_plus_pct",
+      "label": "Share 65 Plus Pct",
+      "type": "number"
+    },
+    {
+      "key": "share_80_plus_pct",
+      "label": "Share 80 Plus Pct",
+      "type": "number"
+    },
+    {
+      "key": "young_age_dependency_ratio",
+      "label": "Young Age Dependency Ratio",
+      "type": "number"
+    },
+    {
+      "key": "old_age_dependency_ratio",
+      "label": "Old Age Dependency Ratio",
+      "type": "number"
+    },
+    {
+      "key": "total_dependency_ratio",
+      "label": "Total Dependency Ratio",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2000,
+      "population_1_january": 22455485,
+      "median_age": 34.4,
+      "share_0_14_pct": 18.5,
+      "share_65_plus_pct": 13.2,
+      "share_80_plus_pct": 1.7,
+      "young_age_dependency_ratio": 27.1,
+      "old_age_dependency_ratio": 19.3,
+      "total_dependency_ratio": 46.4
+    },
+    {
+      "year": 2001,
+      "population_1_january": 22430457,
+      "median_age": 34.4,
+      "share_0_14_pct": 18,
+      "share_65_plus_pct": 13.5,
+      "share_80_plus_pct": 1.8,
+      "young_age_dependency_ratio": 26.3,
+      "old_age_dependency_ratio": 19.6,
+      "total_dependency_ratio": 46
+    },
+    {
+      "year": 2002,
+      "population_1_january": 21833483,
+      "median_age": 35,
+      "share_0_14_pct": 17.7,
+      "share_65_plus_pct": 13.9,
+      "share_80_plus_pct": 2,
+      "young_age_dependency_ratio": 25.8,
+      "old_age_dependency_ratio": 20.4,
+      "total_dependency_ratio": 46.2
+    },
+    {
+      "year": 2003,
+      "population_1_january": 21627509,
+      "median_age": 35.3,
+      "share_0_14_pct": 17.6,
+      "share_65_plus_pct": 14.1,
+      "share_80_plus_pct": 2,
+      "young_age_dependency_ratio": 25.8,
+      "old_age_dependency_ratio": 20.7,
+      "total_dependency_ratio": 46.4
+    },
+    {
+      "year": 2004,
+      "population_1_january": 21521142,
+      "median_age": 35.4,
+      "share_0_14_pct": 17.5,
+      "share_65_plus_pct": 14.1,
+      "share_80_plus_pct": 2,
+      "young_age_dependency_ratio": 25.6,
+      "old_age_dependency_ratio": 20.7,
+      "total_dependency_ratio": 46.3
+    },
+    {
+      "year": 2005,
+      "population_1_january": 21382354,
+      "median_age": 35.5,
+      "share_0_14_pct": 17.5,
+      "share_65_plus_pct": 14.2,
+      "share_80_plus_pct": 2.1,
+      "young_age_dependency_ratio": 25.6,
+      "old_age_dependency_ratio": 20.7,
+      "total_dependency_ratio": 46.3
+    },
+    {
+      "year": 2006,
+      "population_1_january": 21257016,
+      "median_age": 37.2,
+      "share_0_14_pct": 16.9,
+      "share_65_plus_pct": 14.7,
+      "share_80_plus_pct": 2.5,
+      "young_age_dependency_ratio": 24.7,
+      "old_age_dependency_ratio": 21.6,
+      "total_dependency_ratio": 46.2
+    },
+    {
+      "year": 2007,
+      "population_1_january": 21130503,
+      "median_age": 37.3,
+      "share_0_14_pct": 16.9,
+      "share_65_plus_pct": 14.7,
+      "share_80_plus_pct": 2.5,
+      "young_age_dependency_ratio": 24.7,
+      "old_age_dependency_ratio": 21.5,
+      "total_dependency_ratio": 46.2
+    },
+    {
+      "year": 2008,
+      "population_1_january": 20635460,
+      "median_age": 38.7,
+      "share_0_14_pct": 16.3,
+      "share_65_plus_pct": 15.4,
+      "share_80_plus_pct": 3,
+      "young_age_dependency_ratio": 24,
+      "old_age_dependency_ratio": 22.6,
+      "total_dependency_ratio": 46.6
+    },
+    {
+      "year": 2009,
+      "population_1_january": 20440290,
+      "median_age": 40.1,
+      "share_0_14_pct": 15.8,
+      "share_65_plus_pct": 16.1,
+      "share_80_plus_pct": 3.6,
+      "young_age_dependency_ratio": 23.1,
+      "old_age_dependency_ratio": 23.7,
+      "total_dependency_ratio": 46.9
+    },
+    {
+      "year": 2010,
+      "population_1_january": 20294683,
+      "median_age": 40.1,
+      "share_0_14_pct": 15.8,
+      "share_65_plus_pct": 16.1,
+      "share_80_plus_pct": 3.6,
+      "young_age_dependency_ratio": 23.2,
+      "old_age_dependency_ratio": 23.7,
+      "total_dependency_ratio": 46.9
+    },
+    {
+      "year": 2011,
+      "population_1_january": 20199059,
+      "median_age": 40.1,
+      "share_0_14_pct": 15.8,
+      "share_65_plus_pct": 16.1,
+      "share_80_plus_pct": 3.6,
+      "young_age_dependency_ratio": 23.3,
+      "old_age_dependency_ratio": 23.7,
+      "total_dependency_ratio": 47
+    },
+    {
+      "year": 2012,
+      "population_1_january": 20095996,
+      "median_age": 40.2,
+      "share_0_14_pct": 15.8,
+      "share_65_plus_pct": 16.1,
+      "share_80_plus_pct": 3.6,
+      "young_age_dependency_ratio": 23.3,
+      "old_age_dependency_ratio": 23.7,
+      "total_dependency_ratio": 47
+    },
+    {
+      "year": 2013,
+      "population_1_january": 20020074,
+      "median_age": 40.5,
+      "share_0_14_pct": 15.7,
+      "share_65_plus_pct": 16.3,
+      "share_80_plus_pct": 3.8,
+      "young_age_dependency_ratio": 23,
+      "old_age_dependency_ratio": 23.9,
+      "total_dependency_ratio": 47
+    },
+    {
+      "year": 2014,
+      "population_1_january": 19947311,
+      "median_age": 40.8,
+      "share_0_14_pct": 15.5,
+      "share_65_plus_pct": 16.5,
+      "share_80_plus_pct": 4,
+      "young_age_dependency_ratio": 22.8,
+      "old_age_dependency_ratio": 24.3,
+      "total_dependency_ratio": 47.1
+    },
+    {
+      "year": 2015,
+      "population_1_january": 19870647,
+      "median_age": 41,
+      "share_0_14_pct": 15.5,
+      "share_65_plus_pct": 17,
+      "share_80_plus_pct": 4.1,
+      "young_age_dependency_ratio": 23,
+      "old_age_dependency_ratio": 25.2,
+      "total_dependency_ratio": 48.1
+    },
+    {
+      "year": 2016,
+      "population_1_january": 19760585,
+      "median_age": 41.4,
+      "share_0_14_pct": 15.5,
+      "share_65_plus_pct": 17.4,
+      "share_80_plus_pct": 4.2,
+      "young_age_dependency_ratio": 23.1,
+      "old_age_dependency_ratio": 25.9,
+      "total_dependency_ratio": 49
+    },
+    {
+      "year": 2017,
+      "population_1_january": 19643949,
+      "median_age": 41.8,
+      "share_0_14_pct": 15.6,
+      "share_65_plus_pct": 17.8,
+      "share_80_plus_pct": 4.4,
+      "young_age_dependency_ratio": 23.4,
+      "old_age_dependency_ratio": 26.7,
+      "total_dependency_ratio": 50.1
+    },
+    {
+      "year": 2018,
+      "population_1_january": 19533481,
+      "median_age": 42.1,
+      "share_0_14_pct": 15.7,
+      "share_65_plus_pct": 18.2,
+      "share_80_plus_pct": 4.5,
+      "young_age_dependency_ratio": 23.7,
+      "old_age_dependency_ratio": 27.5,
+      "total_dependency_ratio": 51.1
+    },
+    {
+      "year": 2019,
+      "population_1_january": 19414458,
+      "median_age": 42.5,
+      "share_0_14_pct": 15.7,
+      "share_65_plus_pct": 18.5,
+      "share_80_plus_pct": 4.7,
+      "young_age_dependency_ratio": 23.8,
+      "old_age_dependency_ratio": 28.1,
+      "total_dependency_ratio": 52
+    },
+    {
+      "year": 2020,
+      "population_1_january": 19328838,
+      "median_age": 42.8,
+      "share_0_14_pct": 15.7,
+      "share_65_plus_pct": 18.9,
+      "share_80_plus_pct": 4.8,
+      "young_age_dependency_ratio": 24,
+      "old_age_dependency_ratio": 29,
+      "total_dependency_ratio": 53
+    },
+    {
+      "year": 2021,
+      "population_1_january": 19201662,
+      "median_age": 43,
+      "share_0_14_pct": 15.8,
+      "share_65_plus_pct": 19.3,
+      "share_80_plus_pct": 4.8,
+      "young_age_dependency_ratio": 24.3,
+      "old_age_dependency_ratio": 29.7,
+      "total_dependency_ratio": 54
+    },
+    {
+      "year": 2022,
+      "population_1_january": 19043098,
+      "median_age": 43.5,
+      "share_0_14_pct": 16.2,
+      "share_65_plus_pct": 19.5,
+      "share_80_plus_pct": 4.4,
+      "young_age_dependency_ratio": 25.2,
+      "old_age_dependency_ratio": 30.3,
+      "total_dependency_ratio": 55.5
+    },
+    {
+      "year": 2023,
+      "population_1_january": 19055228,
+      "median_age": 43.6,
+      "share_0_14_pct": 16.2,
+      "share_65_plus_pct": 19.7,
+      "share_80_plus_pct": 4.4,
+      "young_age_dependency_ratio": 25.3,
+      "old_age_dependency_ratio": 30.8,
+      "total_dependency_ratio": 56
+    },
+    {
+      "year": 2024,
+      "population_1_january": 19067576,
+      "median_age": 43.8,
+      "share_0_14_pct": 15.9,
+      "share_65_plus_pct": 20,
+      "share_80_plus_pct": 4.4,
+      "young_age_dependency_ratio": 24.8,
+      "old_age_dependency_ratio": 31.2,
+      "total_dependency_ratio": 56.1
+    },
+    {
+      "year": 2025,
+      "population_1_january": 19043151,
+      "median_age": 44.1,
+      "share_0_14_pct": 15.4,
+      "share_65_plus_pct": 20.3,
+      "share_80_plus_pct": 4.5,
+      "young_age_dependency_ratio": 24,
+      "old_age_dependency_ratio": 31.6,
+      "total_dependency_ratio": 55.6
+    }
+  ],
+  "meta": {
+    "title": "Structura pe vârste a populației României și ratele de dependență (2000–2025) - Free Download",
+    "description": "Populația României la 1 ianuarie, vârsta mediană, ponderea grupelor de vârstă 0–14 ani, 65+ și 80+ ani și ratele de dependență (tineri, vârstnici, totală) pe ani. Date Eurostat (demo_pjan, demo_pjanind). Contains 26 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Structura pe vârste a populației României și ratele de dependență (2000–2025) | ListBase",
+    "seo_description": "Download Structura pe vârste a populației României și ratele de dependență (2000–2025) — 26 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 26 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/demo_pjanind/default/table"
+    ]
+  }
+}

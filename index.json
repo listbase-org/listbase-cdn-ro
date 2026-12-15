@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-14T02:32:54.420Z",
-  "total_datasets": 587,
-  "total_records": 173745,
+  "generated": "2026-12-15T02:16:38.616Z",
+  "total_datasets": 588,
+  "total_records": 173771,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "sports",
@@ -15252,6 +15252,36 @@
         "xlsx": {
           "name": "ro-statistici-vitale-1946-2025_RO.xlsx",
           "size": 11717
+        }
+      }
+    },
+    {
+      "id": "ro-structura-pe-varste-si-rate-de-dependenta",
+      "name": "Structura pe vârste a populației României și ratele de dependență (2000–2025)",
+      "category": "society",
+      "record_count": 26,
+      "columns": [
+        "year",
+        "population_1_january",
+        "median_age",
+        "share_0_14_pct",
+        "share_65_plus_pct",
+        "share_80_plus_pct",
+        "young_age_dependency_ratio",
+        "old_age_dependency_ratio",
+        "total_dependency_ratio"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/demo_pjanind/default/table",
+      "updated": "2026-12",
+      "size": 10788,
+      "files": {
+        "csv": {
+          "name": "ro-structura-pe-varste-si-rate-de-dependenta_RO.csv",
+          "size": 1847
+        },
+        "xlsx": {
+          "name": "ro-structura-pe-varste-si-rate-de-dependenta_RO.xlsx",
+          "size": 8131
         }
       }
     },
