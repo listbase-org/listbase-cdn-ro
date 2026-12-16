@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-16T02:16:11.095Z",
-  "total_datasets": 590,
-  "total_records": 173823,
+  "generated": "2026-12-16T02:27:33.787Z",
+  "total_datasets": 591,
+  "total_records": 173859,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "music",
@@ -7433,6 +7433,33 @@
         "xlsx": {
           "name": "ro-curti-de-apel_RO.xlsx",
           "size": 7649
+        }
+      }
+    },
+    {
+      "id": "ro-indicii-statului-de-drept-si-democratiei-v-dem-pe-ani",
+      "name": "Indicii statului de drept, corupției și democrației V-Dem pentru România pe ani (1990–2025)",
+      "category": "law",
+      "record_count": 36,
+      "columns": [
+        "year",
+        "rule_of_law",
+        "political_corruption",
+        "freedom_of_expression",
+        "electoral_democracy",
+        "liberal_democracy"
+      ],
+      "source": "https://ourworldindata.org/grapher/rule-of-law-index",
+      "updated": "2026-12",
+      "size": 9699,
+      "files": {
+        "csv": {
+          "name": "ro-indicii-statului-de-drept-si-democratiei-v-dem-pe-ani_RO.csv",
+          "size": 1784
+        },
+        "xlsx": {
+          "name": "ro-indicii-statului-de-drept-si-democratiei-v-dem-pe-ani_RO.xlsx",
+          "size": 7977
         }
       }
     },
