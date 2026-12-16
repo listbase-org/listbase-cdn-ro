@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-15T02:16:52.877Z",
-  "total_datasets": 589,
-  "total_records": 173797,
+  "generated": "2026-12-16T02:16:11.095Z",
+  "total_datasets": 590,
+  "total_records": 173823,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 8
+      "dataset_count": 9
     },
     {
       "id": "tourism",
@@ -15909,6 +15909,35 @@
         "xlsx": {
           "name": "ro-data-pastelui-ortodox-catolic_RO.xlsx",
           "size": 7507
+        }
+      }
+    },
+    {
+      "id": "ro-durata-saptamanii-de-lucru-pe-ani",
+      "name": "Durata medie a săptămânii de lucru în România pe ani (2000–2025)",
+      "category": "time",
+      "record_count": 26,
+      "columns": [
+        "year",
+        "all_employed",
+        "men",
+        "women",
+        "full_time",
+        "part_time",
+        "employees",
+        "self_employed"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/lfsa_ewhuis/default/table",
+      "updated": "2026-12",
+      "size": 7682,
+      "files": {
+        "csv": {
+          "name": "ro-durata-saptamanii-de-lucru-pe-ani_RO.csv",
+          "size": 1516
+        },
+        "xlsx": {
+          "name": "ro-durata-saptamanii-de-lucru-pe-ani_RO.xlsx",
+          "size": 7773
         }
       }
     },

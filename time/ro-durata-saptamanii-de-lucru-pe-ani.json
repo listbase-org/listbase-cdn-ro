@@ -1,0 +1,326 @@
+{
+  "id": "ro-durata-saptamanii-de-lucru-pe-ani",
+  "name": "Durata medie a săptămânii de lucru în România pe ani (2000–2025)",
+  "title": "Durata medie a săptămânii de lucru în România pe ani (2000–2025)",
+  "description": "Numărul mediu de ore lucrate de obicei pe săptămână de persoanele ocupate de 15–64 ani din România: total, bărbați, femei, normă întreagă, timp parțial, salariați și lucrători pe cont propriu. Date Eurostat (lfsa_ewhuis).",
+  "category": "time",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/lfsa_ewhuis/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/lfsa_ewhuis/default/table",
+  "updated": "2026-12",
+  "record_count": 26,
+  "columns": [
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "all_employed",
+      "label": "All Employed",
+      "type": "number"
+    },
+    {
+      "key": "men",
+      "label": "Men",
+      "type": "number"
+    },
+    {
+      "key": "women",
+      "label": "Women",
+      "type": "number"
+    },
+    {
+      "key": "full_time",
+      "label": "Full Time",
+      "type": "number"
+    },
+    {
+      "key": "part_time",
+      "label": "Part Time",
+      "type": "number"
+    },
+    {
+      "key": "employees",
+      "label": "Employees",
+      "type": "number"
+    },
+    {
+      "key": "self_employed",
+      "label": "Self Employed",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "year": 2000,
+      "all_employed": 41.1,
+      "men": 41.9,
+      "women": 40.1,
+      "full_time": 41.5,
+      "part_time": 28.9,
+      "employees": 41.3,
+      "self_employed": 42
+    },
+    {
+      "year": 2001,
+      "all_employed": 40.8,
+      "men": 41.6,
+      "women": 39.9,
+      "full_time": 41.2,
+      "part_time": 28.2,
+      "employees": 41.2,
+      "self_employed": 41.8
+    },
+    {
+      "year": 2002,
+      "all_employed": 41.6,
+      "men": 42.4,
+      "women": 40.7,
+      "full_time": 42,
+      "part_time": 28.6,
+      "employees": 41.8,
+      "self_employed": 43.1
+    },
+    {
+      "year": 2003,
+      "all_employed": 41.6,
+      "men": 42.4,
+      "women": 40.6,
+      "full_time": 41.9,
+      "part_time": 27.1,
+      "employees": 41.7,
+      "self_employed": 43
+    },
+    {
+      "year": 2004,
+      "all_employed": 41.1,
+      "men": 41.7,
+      "women": 40.3,
+      "full_time": 41.6,
+      "part_time": 26.7,
+      "employees": 41.4,
+      "self_employed": 41.7
+    },
+    {
+      "year": 2005,
+      "all_employed": 41,
+      "men": 41.7,
+      "women": 40.2,
+      "full_time": 41.6,
+      "part_time": 26.8,
+      "employees": 41.6,
+      "self_employed": 40.9
+    },
+    {
+      "year": 2006,
+      "all_employed": 40.8,
+      "men": 41.4,
+      "women": 40.1,
+      "full_time": 41.3,
+      "part_time": 26.9,
+      "employees": 41.3,
+      "self_employed": 40.5
+    },
+    {
+      "year": 2007,
+      "all_employed": 40.7,
+      "men": 41.3,
+      "women": 39.9,
+      "full_time": 41.2,
+      "part_time": 25.8,
+      "employees": 41.3,
+      "self_employed": 40
+    },
+    {
+      "year": 2008,
+      "all_employed": 40.8,
+      "men": 41.4,
+      "women": 40,
+      "full_time": 41.2,
+      "part_time": 24.7,
+      "employees": 41.3,
+      "self_employed": 39.9
+    },
+    {
+      "year": 2009,
+      "all_employed": 40.6,
+      "men": 41.1,
+      "women": 39.9,
+      "full_time": 41,
+      "part_time": 24.1,
+      "employees": 41.1,
+      "self_employed": 39.7
+    },
+    {
+      "year": 2010,
+      "all_employed": 40.4,
+      "men": 40.9,
+      "women": 39.8,
+      "full_time": 40.9,
+      "part_time": 23.9,
+      "employees": 41,
+      "self_employed": 39.4
+    },
+    {
+      "year": 2011,
+      "all_employed": 40.4,
+      "men": 40.9,
+      "women": 39.8,
+      "full_time": 40.9,
+      "part_time": 23.7,
+      "employees": 40.9,
+      "self_employed": 39.7
+    },
+    {
+      "year": 2012,
+      "all_employed": 40.4,
+      "men": 40.9,
+      "women": 39.7,
+      "full_time": 40.8,
+      "part_time": 23.7,
+      "employees": 40.8,
+      "self_employed": 39.7
+    },
+    {
+      "year": 2013,
+      "all_employed": 40.2,
+      "men": 40.7,
+      "women": 39.6,
+      "full_time": 40.6,
+      "part_time": 23.5,
+      "employees": 40.8,
+      "self_employed": 39.1
+    },
+    {
+      "year": 2014,
+      "all_employed": 40.2,
+      "men": 40.6,
+      "women": 39.6,
+      "full_time": 40.6,
+      "part_time": 24.1,
+      "employees": 40.8,
+      "self_employed": 39
+    },
+    {
+      "year": 2015,
+      "all_employed": 40,
+      "men": 40.4,
+      "women": 39.4,
+      "full_time": 40.5,
+      "part_time": 23.3,
+      "employees": 40.6,
+      "self_employed": 38.3
+    },
+    {
+      "year": 2016,
+      "all_employed": 40,
+      "men": 40.4,
+      "women": 39.5,
+      "full_time": 40.5,
+      "part_time": 23.9,
+      "employees": 40.6,
+      "self_employed": 38.6
+    },
+    {
+      "year": 2017,
+      "all_employed": 39.9,
+      "men": 40.3,
+      "women": 39.4,
+      "full_time": 40.4,
+      "part_time": 23.3,
+      "employees": 40.5,
+      "self_employed": 38.5
+    },
+    {
+      "year": 2018,
+      "all_employed": 39.8,
+      "men": 40.2,
+      "women": 39.3,
+      "full_time": 40.3,
+      "part_time": 23.5,
+      "employees": 40.4,
+      "self_employed": 38.2
+    },
+    {
+      "year": 2019,
+      "all_employed": 40,
+      "men": 40.3,
+      "women": 39.5,
+      "full_time": 40.4,
+      "part_time": 23.6,
+      "employees": 40.5,
+      "self_employed": 38.2
+    },
+    {
+      "year": 2020,
+      "all_employed": 39.9,
+      "men": 40.2,
+      "women": 39.5,
+      "full_time": 40.3,
+      "part_time": 24.4,
+      "employees": 40.4,
+      "self_employed": 38
+    },
+    {
+      "year": 2021,
+      "all_employed": 40.2,
+      "men": 40.4,
+      "women": 39.8,
+      "full_time": 40.5,
+      "part_time": 25.9,
+      "employees": 40.4,
+      "self_employed": 39.1
+    },
+    {
+      "year": 2022,
+      "all_employed": 40.2,
+      "men": 40.4,
+      "women": 39.8,
+      "full_time": 40.5,
+      "part_time": 26.2,
+      "employees": 40.3,
+      "self_employed": 39.5
+    },
+    {
+      "year": 2023,
+      "all_employed": 40.1,
+      "men": 40.3,
+      "women": 39.8,
+      "full_time": 40.4,
+      "part_time": 25.9,
+      "employees": 40.3,
+      "self_employed": 38.9
+    },
+    {
+      "year": 2024,
+      "all_employed": 40,
+      "men": 40.2,
+      "women": 39.8,
+      "full_time": 40.3,
+      "part_time": 25.8,
+      "employees": 40.2,
+      "self_employed": 38.9
+    },
+    {
+      "year": 2025,
+      "all_employed": 40,
+      "men": 40.1,
+      "women": 39.8,
+      "full_time": 40.2,
+      "part_time": 26.1,
+      "employees": 40.1,
+      "self_employed": 38.7
+    }
+  ],
+  "meta": {
+    "title": "Durata medie a săptămânii de lucru în România pe ani (2000–2025) - Free Download",
+    "description": "Numărul mediu de ore lucrate de obicei pe săptămână de persoanele ocupate de 15–64 ani din România: total, bărbați, femei, normă întreagă, timp parțial, salariați și lucrători pe cont propriu. Date Eurostat (lfsa_ewhuis). Contains 26 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Durata medie a săptămânii de lucru în România pe ani (2000–2025) | ListBase",
+    "seo_description": "Download Durata medie a săptămânii de lucru în România pe ani (2000–2025) — 26 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 26 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/lfsa_ewhuis/default/table"
+    ]
+  }
+}
