@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-16T02:27:33.787Z",
-  "total_datasets": 591,
-  "total_records": 173859,
+  "generated": "2026-12-17T02:15:20.165Z",
+  "total_datasets": 592,
+  "total_records": 173872,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "history",
@@ -6764,6 +6764,41 @@
         "xlsx": {
           "name": "ro-paturi-spital-si-medici-pe-regiuni_RO.xlsx",
           "size": 8007
+        }
+      }
+    },
+    {
+      "id": "ro-rata-standardizata-a-mortalitatii-pe-cauze-de-deces",
+      "name": "Rata standardizată a mortalității pe principalele cauze de deces în România (2011–2023)",
+      "category": "health",
+      "record_count": 13,
+      "columns": [
+        "year",
+        "all_causes",
+        "circulatory_diseases",
+        "malignant_neoplasms",
+        "respiratory_diseases",
+        "digestive_diseases",
+        "diabetes",
+        "mental_behavioural",
+        "external_causes",
+        "ischaemic_heart_diseases",
+        "cerebrovascular_diseases",
+        "pneumonia",
+        "intentional_self_harm",
+        "transport_accidents"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/hlth_cd_asdr2/default/table",
+      "updated": "2026-12",
+      "size": 9837,
+      "files": {
+        "csv": {
+          "name": "ro-rata-standardizata-a-mortalitatii-pe-cauze-de-deces_RO.csv",
+          "size": 1757
+        },
+        "xlsx": {
+          "name": "ro-rata-standardizata-a-mortalitatii-pe-cauze-de-deces_RO.xlsx",
+          "size": 8153
         }
       }
     },
