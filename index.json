@@ -1,12 +1,12 @@
 {
   "lang": "ro",
-  "generated": "2026-12-17T02:15:20.165Z",
-  "total_datasets": 592,
-  "total_records": 173872,
+  "generated": "2026-12-17T02:19:39.355Z",
+  "total_datasets": 593,
+  "total_records": 173892,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "culture",
@@ -271,6 +271,39 @@
         "xlsx": {
           "name": "ro-productia-de-fructe-pe-specii_RO.xlsx",
           "size": 8714
+        }
+      }
+    },
+    {
+      "id": "ro-productia-de-legume-si-cartofi-pe-specii-pe-ani",
+      "name": "Producția de legume și cartofi în România pe specii (2005–2024)",
+      "category": "agriculture",
+      "record_count": 20,
+      "columns": [
+        "an",
+        "legume_proaspete_total_mii_t",
+        "cartofi_mii_t",
+        "tomate_mii_t",
+        "varza_mii_t",
+        "ceapa_mii_t",
+        "ardei_mii_t",
+        "castraveti_mii_t",
+        "pepeni_verzi_mii_t",
+        "morcovi_mii_t",
+        "usturoi_mii_t",
+        "vinete_mii_t"
+      ],
+      "source": "https://ec.europa.eu/eurostat/databrowser/view/apro_cpsh1/default/table",
+      "updated": "2026-12",
+      "size": 10587,
+      "files": {
+        "csv": {
+          "name": "ro-productia-de-legume-si-cartofi-pe-specii-pe-ani_RO.csv",
+          "size": 2282
+        },
+        "xlsx": {
+          "name": "ro-productia-de-legume-si-cartofi-pe-specii-pe-ani_RO.xlsx",
+          "size": 8545
         }
       }
     },

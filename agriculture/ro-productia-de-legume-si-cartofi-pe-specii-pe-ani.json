@@ -1,0 +1,366 @@
+{
+  "id": "ro-productia-de-legume-si-cartofi-pe-specii-pe-ani",
+  "name": "Producția de legume și cartofi în România pe specii (2005–2024)",
+  "title": "Producția de legume și cartofi în România pe specii (2005–2024)",
+  "description": "Producția anuală recoltată de legume proaspete (total) și cartofi în România, plus principalele specii: tomate, varză, ceapă, ardei, castraveți, pepeni verzi, morcovi, usturoi și vinete, în mii de tone. Date Eurostat (apro_cpsh1).",
+  "category": "agriculture",
+  "source": "https://ec.europa.eu/eurostat/databrowser/view/apro_cpsh1/default/table",
+  "source_url": "https://ec.europa.eu/eurostat/databrowser/view/apro_cpsh1/default/table",
+  "updated": "2026-12",
+  "record_count": 20,
+  "columns": [
+    {
+      "key": "an",
+      "label": "An",
+      "type": "number"
+    },
+    {
+      "key": "legume_proaspete_total_mii_t",
+      "label": "Legume Proaspete Total Mii T",
+      "type": "number"
+    },
+    {
+      "key": "cartofi_mii_t",
+      "label": "Cartofi Mii T",
+      "type": "number"
+    },
+    {
+      "key": "tomate_mii_t",
+      "label": "Tomate Mii T",
+      "type": "number"
+    },
+    {
+      "key": "varza_mii_t",
+      "label": "Varza Mii T",
+      "type": "number"
+    },
+    {
+      "key": "ceapa_mii_t",
+      "label": "Ceapa Mii T",
+      "type": "number"
+    },
+    {
+      "key": "ardei_mii_t",
+      "label": "Ardei Mii T",
+      "type": "number"
+    },
+    {
+      "key": "castraveti_mii_t",
+      "label": "Castraveti Mii T",
+      "type": "number"
+    },
+    {
+      "key": "pepeni_verzi_mii_t",
+      "label": "Pepeni Verzi Mii T",
+      "type": "number"
+    },
+    {
+      "key": "morcovi_mii_t",
+      "label": "Morcovi Mii T",
+      "type": "number"
+    },
+    {
+      "key": "usturoi_mii_t",
+      "label": "Usturoi Mii T",
+      "type": "number"
+    },
+    {
+      "key": "vinete_mii_t",
+      "label": "Vinete Mii T",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "an": 2005,
+      "legume_proaspete_total_mii_t": 2678.09,
+      "cartofi_mii_t": 3738.59,
+      "tomate_mii_t": 379.82,
+      "varza_mii_t": 747.02,
+      "ceapa_mii_t": 226.04,
+      "ardei_mii_t": 117.62,
+      "castraveti_mii_t": 83.6,
+      "pepeni_verzi_mii_t": 628.33,
+      "morcovi_mii_t": 152.89,
+      "usturoi_mii_t": 47.01,
+      "vinete_mii_t": 97.9
+    },
+    {
+      "an": 2006,
+      "legume_proaspete_total_mii_t": 3012.78,
+      "cartofi_mii_t": 4015.9,
+      "tomate_mii_t": 571.54,
+      "varza_mii_t": 741.58,
+      "ceapa_mii_t": 251.26,
+      "ardei_mii_t": 169.34,
+      "castraveti_mii_t": 93.06,
+      "pepeni_verzi_mii_t": 587.76,
+      "morcovi_mii_t": 193.87,
+      "usturoi_mii_t": 40.36,
+      "vinete_mii_t": 104.92
+    },
+    {
+      "an": 2007,
+      "legume_proaspete_total_mii_t": 2151.58,
+      "cartofi_mii_t": 3712.41,
+      "tomate_mii_t": 407.09,
+      "varza_mii_t": 563.99,
+      "ceapa_mii_t": 218.86,
+      "ardei_mii_t": 117.4,
+      "castraveti_mii_t": 71.08,
+      "pepeni_verzi_mii_t": 374.54,
+      "morcovi_mii_t": 113.86,
+      "usturoi_mii_t": 24.94,
+      "vinete_mii_t": 67.96
+    },
+    {
+      "an": 2008,
+      "legume_proaspete_total_mii_t": 2664.48,
+      "cartofi_mii_t": 3649.02,
+      "tomate_mii_t": 536.28,
+      "varza_mii_t": 603.14,
+      "ceapa_mii_t": 252.89,
+      "ardei_mii_t": 150.98,
+      "castraveti_mii_t": 98.81,
+      "pepeni_verzi_mii_t": 508.47,
+      "morcovi_mii_t": 150.84,
+      "usturoi_mii_t": 45.04,
+      "vinete_mii_t": 96.29
+    },
+    {
+      "an": 2009,
+      "legume_proaspete_total_mii_t": 2732.38,
+      "cartofi_mii_t": 4003.98,
+      "tomate_mii_t": 470.93,
+      "varza_mii_t": 638.62,
+      "ceapa_mii_t": 235.35,
+      "ardei_mii_t": 157.5,
+      "castraveti_mii_t": 102.03,
+      "pepeni_verzi_mii_t": 602.81,
+      "morcovi_mii_t": 131.14,
+      "usturoi_mii_t": 36.04,
+      "vinete_mii_t": 111.69
+    },
+    {
+      "an": 2010,
+      "legume_proaspete_total_mii_t": 2486.01,
+      "cartofi_mii_t": 3283.87,
+      "tomate_mii_t": 414.5,
+      "varza_mii_t": 539.49,
+      "ceapa_mii_t": 232.74,
+      "ardei_mii_t": 125.75,
+      "castraveti_mii_t": 88.07,
+      "pepeni_verzi_mii_t": 610.61,
+      "morcovi_mii_t": 120.97,
+      "usturoi_mii_t": 34.8,
+      "vinete_mii_t": 73.62
+    },
+    {
+      "an": 2011,
+      "legume_proaspete_total_mii_t": 2888.11,
+      "cartofi_mii_t": 4076.57,
+      "tomate_mii_t": 590.08,
+      "varza_mii_t": 632.34,
+      "ceapa_mii_t": 243.87,
+      "ardei_mii_t": 158.54,
+      "castraveti_mii_t": 121.58,
+      "pepeni_verzi_mii_t": 592.21,
+      "morcovi_mii_t": 138.27,
+      "usturoi_mii_t": 36.3,
+      "vinete_mii_t": 86.39
+    },
+    {
+      "an": 2012,
+      "legume_proaspete_total_mii_t": 2478.56,
+      "cartofi_mii_t": 2465.15,
+      "tomate_mii_t": 453.13,
+      "varza_mii_t": 629.54,
+      "ceapa_mii_t": 222.33,
+      "ardei_mii_t": 137.16,
+      "castraveti_mii_t": 102.54,
+      "pepeni_verzi_mii_t": 491.94,
+      "morcovi_mii_t": 111.07,
+      "usturoi_mii_t": 29.59,
+      "vinete_mii_t": 70.31
+    },
+    {
+      "an": 2013,
+      "legume_proaspete_total_mii_t": 2712.83,
+      "cartofi_mii_t": 3289.72,
+      "tomate_mii_t": 509.22,
+      "varza_mii_t": 649.54,
+      "ceapa_mii_t": 251.37,
+      "ardei_mii_t": 144.68,
+      "castraveti_mii_t": 103.76,
+      "pepeni_verzi_mii_t": 574.19,
+      "morcovi_mii_t": 130.79,
+      "usturoi_mii_t": 32.39,
+      "vinete_mii_t": 74.81
+    },
+    {
+      "an": 2014,
+      "legume_proaspete_total_mii_t": 2644.59,
+      "cartofi_mii_t": 3519.33,
+      "tomate_mii_t": 473.86,
+      "varza_mii_t": 683.05,
+      "ceapa_mii_t": 249.47,
+      "ardei_mii_t": 149.46,
+      "castraveti_mii_t": 115.31,
+      "pepeni_verzi_mii_t": 474.64,
+      "morcovi_mii_t": 139.23,
+      "usturoi_mii_t": 33.59,
+      "vinete_mii_t": 80.87
+    },
+    {
+      "an": 2015,
+      "legume_proaspete_total_mii_t": 2491.31,
+      "cartofi_mii_t": 2699.68,
+      "tomate_mii_t": 468.75,
+      "varza_mii_t": 648.35,
+      "ceapa_mii_t": 223.03,
+      "ardei_mii_t": 146.81,
+      "castraveti_mii_t": 102.47,
+      "pepeni_verzi_mii_t": 449.18,
+      "morcovi_mii_t": 124.51,
+      "usturoi_mii_t": 34.45,
+      "vinete_mii_t": 80.67
+    },
+    {
+      "an": 2016,
+      "legume_proaspete_total_mii_t": 2276.89,
+      "cartofi_mii_t": 2689.73,
+      "tomate_mii_t": 425.61,
+      "varza_mii_t": 616.57,
+      "ceapa_mii_t": 189.59,
+      "ardei_mii_t": 120.71,
+      "castraveti_mii_t": 88.75,
+      "pepeni_verzi_mii_t": 418.47,
+      "morcovi_mii_t": 111.71,
+      "usturoi_mii_t": 27.95,
+      "vinete_mii_t": 67.68
+    },
+    {
+      "an": 2017,
+      "legume_proaspete_total_mii_t": 2471.26,
+      "cartofi_mii_t": 3116.91,
+      "tomate_mii_t": 435.06,
+      "varza_mii_t": 645.29,
+      "ceapa_mii_t": 214.91,
+      "ardei_mii_t": 134.51,
+      "castraveti_mii_t": 92.91,
+      "pepeni_verzi_mii_t": 493.58,
+      "morcovi_mii_t": 117.97,
+      "usturoi_mii_t": 29.43,
+      "vinete_mii_t": 78.46
+    },
+    {
+      "an": 2018,
+      "legume_proaspete_total_mii_t": 2614.96,
+      "cartofi_mii_t": 3022.76,
+      "tomate_mii_t": 464.04,
+      "varza_mii_t": 691.87,
+      "ceapa_mii_t": 212.3,
+      "ardei_mii_t": 140.26,
+      "castraveti_mii_t": 103.1,
+      "pepeni_verzi_mii_t": 521.8,
+      "morcovi_mii_t": 127.59,
+      "usturoi_mii_t": 30.57,
+      "vinete_mii_t": 88.15
+    },
+    {
+      "an": 2019,
+      "legume_proaspete_total_mii_t": 2383.53,
+      "cartofi_mii_t": 2626.79,
+      "tomate_mii_t": 436.55,
+      "varza_mii_t": 616.24,
+      "ceapa_mii_t": 203.69,
+      "ardei_mii_t": 135.5,
+      "castraveti_mii_t": 90.75,
+      "pepeni_verzi_mii_t": 462.71,
+      "morcovi_mii_t": 117.11,
+      "usturoi_mii_t": 27.7,
+      "vinete_mii_t": 79.66
+    },
+    {
+      "an": 2020,
+      "legume_proaspete_total_mii_t": 2303.25,
+      "cartofi_mii_t": 1601.24,
+      "tomate_mii_t": 493.72,
+      "varza_mii_t": 541.15,
+      "ceapa_mii_t": 230.25,
+      "ardei_mii_t": 140.82,
+      "castraveti_mii_t": 136.89,
+      "pepeni_verzi_mii_t": 259.49,
+      "morcovi_mii_t": 113.74,
+      "usturoi_mii_t": 31.56,
+      "vinete_mii_t": 88.42
+    },
+    {
+      "an": 2021,
+      "legume_proaspete_total_mii_t": 2323.37,
+      "cartofi_mii_t": 1397.84,
+      "tomate_mii_t": 500.2,
+      "varza_mii_t": 548.32,
+      "ceapa_mii_t": 218.5,
+      "ardei_mii_t": 154.79,
+      "castraveti_mii_t": 125.32,
+      "pepeni_verzi_mii_t": 300,
+      "morcovi_mii_t": 121.2,
+      "usturoi_mii_t": 30.13,
+      "vinete_mii_t": 95.86
+    },
+    {
+      "an": 2022,
+      "legume_proaspete_total_mii_t": 1433.27,
+      "cartofi_mii_t": 1345.78,
+      "tomate_mii_t": 298.92,
+      "varza_mii_t": 387.1,
+      "ceapa_mii_t": 145.47,
+      "ardei_mii_t": 105.21,
+      "castraveti_mii_t": 57.91,
+      "pepeni_verzi_mii_t": 145.61,
+      "morcovi_mii_t": 86.49,
+      "usturoi_mii_t": 22.5,
+      "vinete_mii_t": 64.56
+    },
+    {
+      "an": 2023,
+      "legume_proaspete_total_mii_t": 1376.75,
+      "cartofi_mii_t": 1183.47,
+      "tomate_mii_t": 271.52,
+      "varza_mii_t": 357.22,
+      "ceapa_mii_t": 142.76,
+      "ardei_mii_t": 104.56,
+      "castraveti_mii_t": 67.25,
+      "pepeni_verzi_mii_t": 148.2,
+      "morcovi_mii_t": 81.98,
+      "usturoi_mii_t": 20.58,
+      "vinete_mii_t": 64.85
+    },
+    {
+      "an": 2024,
+      "legume_proaspete_total_mii_t": 1181.16,
+      "cartofi_mii_t": 1053.3,
+      "tomate_mii_t": 241.71,
+      "varza_mii_t": 289.06,
+      "ceapa_mii_t": 127.53,
+      "ardei_mii_t": 93.34,
+      "castraveti_mii_t": 54.24,
+      "pepeni_verzi_mii_t": 130.35,
+      "morcovi_mii_t": 72.99,
+      "usturoi_mii_t": 17.77,
+      "vinete_mii_t": 50.29
+    }
+  ],
+  "meta": {
+    "title": "Producția de legume și cartofi în România pe specii (2005–2024) - Free Download",
+    "description": "Producția anuală recoltată de legume proaspete (total) și cartofi în România, plus principalele specii: tomate, varză, ceapă, ardei, castraveți, pepeni verzi, morcovi, usturoi și vinete, în mii de tone. Date Eurostat (apro_cpsh1). Contains 20 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Producția de legume și cartofi în România pe specii (2005–2024) | ListBase",
+    "seo_description": "Download Producția de legume și cartofi în România pe specii (2005–2024) — 20 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 20 records / 12 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ec.europa.eu/eurostat/databrowser/view/apro_cpsh1/default/table"
+    ]
+  }
+}
