@@ -1,0 +1,148 @@
+{
+  "id": "ro-premiile-muzicale-radio-romania",
+  "name": "Premiile Muzicale Radio România (Ediții)",
+  "title": "Premiile Muzicale Radio România (Ediții)",
+  "description": "Lista edițiilor galei Premiile Muzicale Radio România, incluzând data, prezentatorii și sala de desfășurare.",
+  "category": "music",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 17,
+  "columns": [
+    {
+      "key": "edition",
+      "label": "Edition",
+      "type": "number"
+    },
+    {
+      "key": "date",
+      "label": "Date",
+      "type": "string"
+    },
+    {
+      "key": "presenters",
+      "label": "Presenters",
+      "type": "string"
+    },
+    {
+      "key": "venue",
+      "label": "Venue",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "edition": 1,
+      "date": "11 martie 2001",
+      "presenters": "Titus Andrei , Octavian Ursulescu",
+      "venue": "Sala Radio"
+    },
+    {
+      "edition": 2,
+      "date": "24 februarie 2002",
+      "presenters": "Angela Similea , Octavian Ursulescu",
+      "venue": "Sala Radio"
+    },
+    {
+      "edition": 3,
+      "date": "16 februarie 2003",
+      "presenters": "Bogdan Pavlică , Iulia Frățilă",
+      "venue": "Sala Radio"
+    },
+    {
+      "edition": 4,
+      "date": "12 martie 2006",
+      "presenters": "Dan Teodorescu",
+      "venue": "Sala Radio"
+    },
+    {
+      "edition": 5,
+      "date": "11 martie 2007",
+      "presenters": "Dan Teodorescu",
+      "venue": "Sala Radio"
+    },
+    {
+      "edition": 6,
+      "date": "16 martie 2008",
+      "presenters": "Luminița Anghel , Bogdan Pavlică",
+      "venue": "Sala Radio"
+    },
+    {
+      "edition": 7,
+      "date": "15 martie 2009",
+      "presenters": "Alina Sorescu , Bogdan Pavlică",
+      "venue": "Sala Radio"
+    },
+    {
+      "edition": 8,
+      "date": "14 martie 2010",
+      "presenters": "Gianina Corondan , Bogdan Pavlică",
+      "venue": "Sala Radio"
+    },
+    {
+      "edition": 9,
+      "date": "13 martie 2011",
+      "presenters": "Gianina Corondan , Bogdan Pavlică",
+      "venue": "Sala Radio"
+    },
+    {
+      "edition": 10,
+      "date": "26 martie 2012",
+      "presenters": "Anca Țurcașiu , Bogdan Pavlică",
+      "venue": "Teatrul Național de Operetă „Ion Dacian”"
+    },
+    {
+      "edition": 11,
+      "date": "17 martie 2013",
+      "presenters": "Ilinca Goia , Marius Manole",
+      "venue": "Sala Radio"
+    },
+    {
+      "edition": 12,
+      "date": "23 martie 2014",
+      "presenters": "Alexandra Ungureanu , Cornel Ilie",
+      "venue": "Sala Radio"
+    },
+    {
+      "edition": 13,
+      "date": "22 martie 2015",
+      "presenters": "Alexandra Ungureanu , Eugen Rusu",
+      "venue": "Sala Radio"
+    },
+    {
+      "edition": 14,
+      "date": "20 martie 2016",
+      "presenters": "Daniela Mihai , Eugen Rusu",
+      "venue": "Sala Radio"
+    },
+    {
+      "edition": 15,
+      "date": "24 aprilie 2017",
+      "presenters": "Daniela Mihai , Eugen Rusu",
+      "venue": "Sala Radio"
+    },
+    {
+      "edition": 16,
+      "date": "16 aprilie 2018",
+      "presenters": "Daniela Mihai , Cătălin Cîrnu , Ioana Voicu",
+      "venue": "Sala Radio"
+    },
+    {
+      "edition": 17,
+      "date": "2 noiembrie 2026",
+      "presenters": "Irina Baianț , Adrian Nour",
+      "venue": "Sala Radio"
+    }
+  ],
+  "meta": {
+    "title": "Premiile Muzicale Radio România (Ediții) - Free Download",
+    "description": "Lista edițiilor galei Premiile Muzicale Radio România, incluzând data, prezentatorii și sala de desfășurare. Contains 17 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Premiile Muzicale Radio România (Ediții) | ListBase",
+    "seo_description": "Download Premiile Muzicale Radio România (Ediții) — 17 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 17 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
