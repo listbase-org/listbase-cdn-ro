@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-17T02:19:39.355Z",
-  "total_datasets": 593,
-  "total_records": 173892,
+  "generated": "2026-12-18T02:16:14.355Z",
+  "total_datasets": 594,
+  "total_records": 174091,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "reference",
@@ -7973,6 +7973,31 @@
         "xlsx": {
           "name": "ro-alegeri-parlamentare-prezenta-si-castigatori_RO.xlsx",
           "size": 7364
+        }
+      }
+    },
+    {
+      "id": "ro-ministri-apararii-nationale",
+      "name": "Miniștrii apărării naționale ai României",
+      "category": "politics",
+      "record_count": 199,
+      "columns": [
+        "name",
+        "term_start",
+        "term_end",
+        "government"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 35445,
+      "files": {
+        "csv": {
+          "name": "ro-ministri-apararii-nationale_RO.csv",
+          "size": 16418
+        },
+        "xlsx": {
+          "name": "ro-ministri-apararii-nationale_RO.xlsx",
+          "size": 13545
         }
       }
     },
