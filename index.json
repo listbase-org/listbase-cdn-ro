@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-18T02:16:25.850Z",
-  "total_datasets": 595,
-  "total_records": 174108,
+  "generated": "2026-12-18T02:16:36.646Z",
+  "total_datasets": 596,
+  "total_records": 174162,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "transport",
@@ -16475,6 +16475,31 @@
         "xlsx": {
           "name": "ro-innoptari-turistice-pe-regiuni_RO.xlsx",
           "size": 7654
+        }
+      }
+    },
+    {
+      "id": "ro-muzeele-bucurestiului",
+      "name": "Muzeele din București",
+      "category": "tourism",
+      "record_count": 54,
+      "columns": [
+        "name",
+        "address",
+        "type",
+        "description"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 20865,
+      "files": {
+        "csv": {
+          "name": "ro-muzeele-bucurestiului_RO.csv",
+          "size": 15192
+        },
+        "xlsx": {
+          "name": "ro-muzeele-bucurestiului_RO.xlsx",
+          "size": 13681
         }
       }
     },
