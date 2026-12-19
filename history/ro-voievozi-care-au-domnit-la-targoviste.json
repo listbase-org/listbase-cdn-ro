@@ -1,0 +1,304 @@
+{
+  "id": "ro-voievozi-care-au-domnit-la-targoviste",
+  "name": "Cronologia voievozilor care au domnit la Târgoviște",
+  "title": "Cronologia voievozilor care au domnit la Târgoviște",
+  "description": "Lista cronologică a voievozilor Țării Românești care au domnit la Târgoviște, cu perioada domniei și însemnătatea domniei lor pentru oraș (acte emise, ctitorii).",
+  "category": "history",
+  "source": "https://ro.wikipedia.org/wiki/Cronologia_voievozilor_care_au_domnit_la_Târgoviște",
+  "source_url": "https://ro.wikipedia.org/wiki/Cronologia_voievozilor_care_au_domnit_la_Târgoviște",
+  "updated": "2026-12",
+  "record_count": 43,
+  "columns": [
+    {
+      "key": "number",
+      "label": "Number",
+      "type": "number"
+    },
+    {
+      "key": "ruler",
+      "label": "Ruler",
+      "type": "string"
+    },
+    {
+      "key": "reign",
+      "label": "Reign",
+      "type": "string"
+    },
+    {
+      "key": "impact_on_targoviste",
+      "label": "Impact On Targoviste",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "number": "1",
+      "ruler": "Mircea cel Bătrân",
+      "reign": "1386 - 1418",
+      "impact_on_targoviste": "Oferă Târgoviștei calitatea de reședință domnească, menționată în actul din 1396. Ctitorește primul nucleu al palatului."
+    },
+    {
+      "number": "2",
+      "ruler": "Mihail I",
+      "reign": "1418 - 1420",
+      "impact_on_targoviste": "Primul voievod care guvernează și emite în mod regulat documente administrative exclusiv din cancelaria din Târgoviște."
+    },
+    {
+      "number": "3",
+      "ruler": "Radu Praznaglava",
+      "reign": "1420 - 1422; 1426 - 1427",
+      "impact_on_targoviste": "Semnează hrisoave de întărire a privilegiilor boierești locale în perioadele de acalmie ale conflictelor cu dinastia Dăneștilor ."
+    },
+    {
+      "number": "4",
+      "ruler": "Dan al II-lea",
+      "reign": "1422 - 1426; 1427–1431",
+      "impact_on_targoviste": "Consolidează poziția militară a Târgoviștei în contextul conflictelor antiotomane și folosește cetatea ca bază strategică de comandă."
+    },
+    {
+      "number": "5",
+      "ruler": "Alexandru Aldea",
+      "reign": "1431 - 1436",
+      "impact_on_targoviste": "Menține funcțională Curtea Domnească din Târgoviște și cancelaria de stat în timpul presiunilor militare otomane."
+    },
+    {
+      "number": "6",
+      "ruler": "Vlad Dracul",
+      "reign": "1436 - 1442; 1443 - 1447",
+      "impact_on_targoviste": "Reconstruiește din piatră și extinde substanțial corpul principal al Palatului Domnesc, adăugând fortificații."
+    },
+    {
+      "number": "7",
+      "ruler": "Basarab al II-lea",
+      "reign": "1442 - 1443",
+      "impact_on_targoviste": "Pus pe scaunul domnesc de Ioan de Hunedoara ; emite hrisoave oficiale de împroprietărire în ciuda domniei extrem de scurte."
+    },
+    {
+      "number": "8",
+      "ruler": "Vladislav al II-lea",
+      "reign": "1447 - 1448; 1448 - 1456",
+      "impact_on_targoviste": "Pune accent pe dezvoltarea monetăriei, bătând ducați din argint în atelierele Curții de la Târgoviște."
+    },
+    {
+      "number": "9",
+      "ruler": "Vlad Țepeș",
+      "reign": "1448; 1456 - 1462; 1476",
+      "impact_on_targoviste": "Ridică faimosul Turnul Chindiei , lărgește zidurile de incintă și emite un număr semnificativ de hrisoave comerciale și tratate militare."
+    },
+    {
+      "number": "10",
+      "ruler": "Radu cel Frumos",
+      "reign": "1462 - 1473 (cu întreruperi)",
+      "impact_on_targoviste": "Deși folosește des și Bucureștiul, semnează la Târgoviște hrisoave majore de proprietate pentru mănăstirile din regiune."
+    },
+    {
+      "number": "11",
+      "ruler": "Basarab Laiotă cel Bătrân",
+      "reign": "1473 - 1477 (cu întreruperi)",
+      "impact_on_targoviste": "Emite acte oficiale pe parcursul deselor sale reveniri pe tron, în contextul luptelor dinastice."
+    },
+    {
+      "number": "12",
+      "ruler": "Basarab cel Tânăr Țepeluș",
+      "reign": "1477 - 1481",
+      "impact_on_targoviste": "Utilizează intensiv cancelaria domnească de la Târgoviște pentru întărirea privilegiilor marilor familii boierești."
+    },
+    {
+      "number": "13",
+      "ruler": "Vlad Călugărul",
+      "reign": "1481; 1482 - 1495",
+      "impact_on_targoviste": "Începe extinderea orașului dincolo de vechea incintă defensivă și ctitorește Biserica Sfânta Vineri din Târgoviște."
+    },
+    {
+      "number": "14",
+      "ruler": "Radu cel Mare",
+      "reign": "1495 - 1508",
+      "impact_on_targoviste": "Reconstruiește Mănăstirea Dealu. Introduce prima tiparniță din țară, coordonată de călugărul Macarie , generând un puternic centru cultural."
+    },
+    {
+      "number": "15",
+      "ruler": "Mihnea cel Rău",
+      "reign": "1508 - 1509",
+      "impact_on_targoviste": "Încearcă impunerea unui regim centralizat autoritar asupra boierilor din Târgoviște, fiind înlăturat rapid."
+    },
+    {
+      "number": "16",
+      "ruler": "Vlad cel Tânăr",
+      "reign": "1510 - 1512",
+      "impact_on_targoviste": "Semnează o serie de decrete administrative înainte de a intra în conflict militar deschis cu boierii Craiovești ."
+    },
+    {
+      "number": "17",
+      "ruler": "Neagoe Basarab",
+      "reign": "1512 - 1521",
+      "impact_on_targoviste": "Reorganizează complexul Curții Domnești și pe cel mitropolitan. O mare parte din opera „Învățăturile lui Neagoe Basarab către fiul său Teodosie” este redactată aici."
+    },
+    {
+      "number": "18",
+      "ruler": "Radu de la Afumați",
+      "reign": "1522 - 1529 (cu întreruperi)",
+      "impact_on_targoviste": "Poartă bătălii de apărare cu trupele otomane chiar în vecinătatea cetății, menținând funcțională cancelaria de stat."
+    },
+    {
+      "number": "19",
+      "ruler": "Moise Vodă",
+      "reign": "1529 - 1530",
+      "impact_on_targoviste": "Conduce exclusiv din Târgoviște, unde emite acte administrative și ordonă execuția boierilor complici la uciderea predecesorului său în timpul unei nunți la Curte."
+    },
+    {
+      "number": "20",
+      "ruler": "Vlad Înecatul",
+      "reign": "1530 - 1532",
+      "impact_on_targoviste": "Emite documente domnești pe parcursul unei perioade scurte, marcată de stabilitate temporară în capitală."
+    },
+    {
+      "number": "21",
+      "ruler": "Vlad Vintilă",
+      "reign": "1532 - 1535",
+      "impact_on_targoviste": "Dezvoltă o intensă activitate diplomatică, semnând acte legate de schimburile de mărfuri cu Transilvania."
+    },
+    {
+      "number": "22",
+      "ruler": "Radu Paisie",
+      "reign": "1535 - 1545 (cu întreruperi)",
+      "impact_on_targoviste": "Cunoscut și ca Petru de la Argeș; emite numeroase hrisoave de danie și rezoluții de judecată din palat."
+    },
+    {
+      "number": "23",
+      "ruler": "Mircea Ciobanul",
+      "reign": "1545 - 1552; 1553 - 1554; 1558 - 1559",
+      "impact_on_targoviste": "Conduce cu mână de fier împotriva facțiunilor boierești ostile, emițând decrete confiscatorii din reședința de scaun."
+    },
+    {
+      "number": "24",
+      "ruler": "Radu Ilie Haidăul",
+      "reign": "1552 - 1553",
+      "impact_on_targoviste": "Preia tronul cu ajutor militar extern și emite scurte acte de domnie de la Târgoviște."
+    },
+    {
+      "number": "25",
+      "ruler": "Pătrașcu cel Bun",
+      "reign": "1554 - 1557",
+      "impact_on_targoviste": "Perioadă de liniște internă reflectată în emiterea de documente ce vizau refacerea economică a orașului."
+    },
+    {
+      "number": "26",
+      "ruler": "Petru cel Tânăr",
+      "reign": "1559 - 1568",
+      "impact_on_targoviste": "Minor fiind, actele de cancelarie sunt emise sub regența mamei sale, Doamna Chiajna , direct din Târgoviște."
+    },
+    {
+      "number": "27",
+      "ruler": "Alexandru al II-lea Mircea",
+      "reign": "1568 - 1574; 1574 - 1577",
+      "impact_on_targoviste": "Sprijină înființarea unei noi tiparnițe în oraș sub coordonarea diaconului Coresi ."
+    },
+    {
+      "number": "28",
+      "ruler": "Vintilă Vodă",
+      "reign": "1574",
+      "impact_on_targoviste": "Fiul lui Pătrașcu cel Bun; deși domnește doar câteva zile, emite acte luate în considerare la succesiunea dinastică."
+    },
+    {
+      "number": "29",
+      "ruler": "Mihnea Turcitul",
+      "reign": "1577 - 1583; 1585 - 1591",
+      "impact_on_targoviste": "Împarte activitatea administrativă și emiterea hrisoavelor fiscale între Târgoviște și București."
+    },
+    {
+      "number": "30",
+      "ruler": "Petru Cercel",
+      "reign": "1583 - 1585",
+      "impact_on_targoviste": "Reconstruiește Palatul Domnesc în stil renascentist, amenajează grădini, ctitorește Biserica Mare Domnească și aduce un apeduct modern."
+    },
+    {
+      "number": "31",
+      "ruler": "Alexandru cel Rău",
+      "reign": "1592 - 1593",
+      "impact_on_targoviste": "Guvernează într-o perioadă agitată, semnând ultimele hrisoave chiar înaintea ascensiunii lui Mihai Viteazul."
+    },
+    {
+      "number": "32",
+      "ruler": "Mihai Viteazul",
+      "reign": "1593 - 1601",
+      "impact_on_targoviste": "Punct strategic major; eliberează fortificația Târgoviștei după ocuparea ei vremelnică de către trupele lui Sinan Pașa (toamna anului 1595)."
+    },
+    {
+      "number": "33",
+      "ruler": "Simion Movilă",
+      "reign": "1600 - 1602 (cu întreruperi)",
+      "impact_on_targoviste": "Ocupă scaunul domnesc cu sprijin polon în perioadele de destabilizare politică post-Mihai Viteazul."
+    },
+    {
+      "number": "34",
+      "ruler": "Radu Șerban",
+      "reign": "1602 - 1610; 1611",
+      "impact_on_targoviste": "Menține Târgoviștea drept nucleu politic și militar central, continuând linia defensivă antiotomană și organizând aici tabăra armatei domnești în timpul confruntărilor de pe valea Teleajenului."
+    },
+    {
+      "number": "35",
+      "ruler": "Radu Mihnea",
+      "reign": "1611; 1611 - 1616; 1620 - 1623",
+      "impact_on_targoviste": "Domnitor remarcat prin abilități diplomatice; semnează acorduri politice din incinta palatului."
+    },
+    {
+      "number": "36",
+      "ruler": "Gavril Movilă",
+      "reign": "1616; 1618 - 1620",
+      "impact_on_targoviste": "Susținut de marii boieri, coordonează cancelaria domnească înainte de intervenția Porții Otomane."
+    },
+    {
+      "number": "37",
+      "ruler": "Alexandru Coconul",
+      "reign": "1623 - 1627",
+      "impact_on_targoviste": "Numit la domnie în adolescență; hrisoavele sunt emise la Curtea din Târgoviște sub îndrumarea directă a sfatului boieresc."
+    },
+    {
+      "number": "38",
+      "ruler": "Alexandru Iliaș",
+      "reign": "1616 - 1618; 1627 - 1629",
+      "impact_on_targoviste": "Își împarte prezența oficială și emiterea deciziilor între ambele centre de putere ale țării."
+    },
+    {
+      "number": "39",
+      "ruler": "Leon Tomșa",
+      "reign": "1629 - 1632",
+      "impact_on_targoviste": "Semnează reglementări fiscale restrictive la Târgoviște pentru a potoli revoltele boierimii autohtone."
+    },
+    {
+      "number": "40",
+      "ruler": "Matei Basarab",
+      "reign": "1632 - 1654",
+      "impact_on_targoviste": "Reface integral incinta, adaugă noi corpuri palatului, dublează fortificațiile și transformă Curtea într-un puternic centru administrativ militar."
+    },
+    {
+      "number": "41",
+      "ruler": "Constantin Șerban",
+      "reign": "1654 - 1658",
+      "impact_on_targoviste": "Guvernează într-o perioadă de tranziție; sub domnia sa, Doamna Bălașa inițiază refaceri majore la clădirile și bisericile Curții Domnești."
+    },
+    {
+      "number": "42",
+      "ruler": "Mihnea al III-lea Radu",
+      "reign": "1658 - 1659",
+      "impact_on_targoviste": "Concentrează armata la Târgoviște și convoacă un sinod în 1659. Revolta sa antiotomană îi determină pe turci să treacă la represalii."
+    },
+    {
+      "number": "43",
+      "ruler": "Constantin Brâncoveanu",
+      "reign": "1688 - 1714",
+      "impact_on_targoviste": "Reședință de vară iubită; au loc ample lucrări de reconstrucție, modernizare și ctitorire, care au lăsat o amprentă profundă asupra arhitecturii și culturii fostei capitale a Țării Românești; extinde masiv Palatul Domnesc, adaugă o loggia în stil brâncovenesc și sprijină tipărirea a numeroase cărți de cult în tiparnițele din oraș."
+    }
+  ],
+  "meta": {
+    "title": "Cronologia voievozilor care au domnit la Târgoviște - Free Download",
+    "description": "Lista cronologică a voievozilor Țării Românești care au domnit la Târgoviște, cu perioada domniei și însemnătatea domniei lor pentru oraș (acte emise, ctitorii). Contains 43 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Cronologia voievozilor care au domnit la Târgoviște | ListBase",
+    "seo_description": "Download Cronologia voievozilor care au domnit la Târgoviște — 43 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 43 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ro.wikipedia.org/wiki/Cronologia_voievozilor_care_au_domnit_la_Târgoviște"
+    ]
+  }
+}

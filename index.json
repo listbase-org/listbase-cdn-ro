@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-19T02:23:29.958Z",
-  "total_datasets": 597,
-  "total_records": 174168,
+  "generated": "2026-12-19T02:23:41.511Z",
+  "total_datasets": 598,
+  "total_records": 174211,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "language",
@@ -7197,6 +7197,31 @@
         "xlsx": {
           "name": "ro-regii-romaniei_RO.xlsx",
           "size": 7681
+        }
+      }
+    },
+    {
+      "id": "ro-voievozi-care-au-domnit-la-targoviste",
+      "name": "Cronologia voievozilor care au domnit la Târgoviște",
+      "category": "history",
+      "record_count": 43,
+      "columns": [
+        "number",
+        "ruler",
+        "reign",
+        "impact_on_targoviste"
+      ],
+      "source": "https://ro.wikipedia.org/wiki/Cronologia_voievozilor_care_au_domnit_la_Târgoviște",
+      "updated": "2026-12",
+      "size": 13457,
+      "files": {
+        "csv": {
+          "name": "ro-voievozi-care-au-domnit-la-targoviste_RO.csv",
+          "size": 7669
+        },
+        "xlsx": {
+          "name": "ro-voievozi-care-au-domnit-la-targoviste_RO.xlsx",
+          "size": 11010
         }
       }
     },
