@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-18T02:16:36.646Z",
-  "total_datasets": 596,
-  "total_records": 174162,
+  "generated": "2026-12-19T02:23:29.958Z",
+  "total_datasets": 597,
+  "total_records": 174168,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "history",
@@ -6917,6 +6917,31 @@
         "xlsx": {
           "name": "ro-spitale-institutii-sanatate-bucuresti_RO.xlsx",
           "size": 11290
+        }
+      }
+    },
+    {
+      "id": "ro-spitale-institutii-sanatate-ilfov",
+      "name": "Spitale și instituții publice de sănătate din județul Ilfov",
+      "category": "health",
+      "record_count": 6,
+      "columns": [
+        "number",
+        "health_unit",
+        "year_founded",
+        "subordinate_to"
+      ],
+      "source": "https://ro.wikipedia.org/wiki/Listă_de_spitale_și_instituții_publice_de_sănătate_din_județul_Ilfov",
+      "updated": "2026-12",
+      "size": 3046,
+      "files": {
+        "csv": {
+          "name": "ro-spitale-institutii-sanatate-ilfov_RO.csv",
+          "size": 550
+        },
+        "xlsx": {
+          "name": "ro-spitale-institutii-sanatate-ilfov_RO.xlsx",
+          "size": 7122
         }
       }
     },

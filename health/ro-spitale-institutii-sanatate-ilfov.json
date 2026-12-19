@@ -1,0 +1,82 @@
+{
+  "id": "ro-spitale-institutii-sanatate-ilfov",
+  "name": "Spitale și instituții publice de sănătate din județul Ilfov",
+  "title": "Spitale și instituții publice de sănătate din județul Ilfov",
+  "description": "Lista spitalelor și instituțiilor publice de sănătate din județul Ilfov, cu anul înființării și instituția în subordinea căreia se află.",
+  "category": "health",
+  "source": "https://ro.wikipedia.org/wiki/Listă_de_spitale_și_instituții_publice_de_sănătate_din_județul_Ilfov",
+  "source_url": "https://ro.wikipedia.org/wiki/Listă_de_spitale_și_instituții_publice_de_sănătate_din_județul_Ilfov",
+  "updated": "2026-12",
+  "record_count": 6,
+  "columns": [
+    {
+      "key": "number",
+      "label": "Number",
+      "type": "number"
+    },
+    {
+      "key": "health_unit",
+      "label": "Health Unit",
+      "type": "string"
+    },
+    {
+      "key": "year_founded",
+      "label": "Year Founded",
+      "type": "number"
+    },
+    {
+      "key": "subordinate_to",
+      "label": "Subordinate To",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "number": "1",
+      "health_unit": "Spitalul Clinic Județean de Urgență Ilfov",
+      "year_founded": "2002",
+      "subordinate_to": "Ministerului Sănătății"
+    },
+    {
+      "number": "2",
+      "health_unit": "Spitalul de Obstetrică-Ginecologie Buftea",
+      "year_founded": "",
+      "subordinate_to": ""
+    },
+    {
+      "number": "3",
+      "health_unit": "Spitalul comunal Periș",
+      "year_founded": "",
+      "subordinate_to": ""
+    },
+    {
+      "number": "4",
+      "health_unit": "Spitalul de Psihiatrie „Eftimie Diamandescu” Bălăceanca",
+      "year_founded": "1880",
+      "subordinate_to": ""
+    },
+    {
+      "number": "5",
+      "health_unit": "Institutul Național de Geriatrie și Gerontologie „Ana Aslan” Otopeni",
+      "year_founded": "1952",
+      "subordinate_to": "Ministerului Sănătății"
+    },
+    {
+      "number": "6",
+      "health_unit": "Centrul Județean de Asistență Medico-Socială pentru Bolnavi Cronici Domnești",
+      "year_founded": "",
+      "subordinate_to": "Ministerului Sănătății"
+    }
+  ],
+  "meta": {
+    "title": "Spitale și instituții publice de sănătate din județul Ilfov - Free Download",
+    "description": "Lista spitalelor și instituțiilor publice de sănătate din județul Ilfov, cu anul înființării și instituția în subordinea căreia se află. Contains 6 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Spitale și instituții publice de sănătate din județul Ilfov | ListBase",
+    "seo_description": "Download Spitale și instituții publice de sănătate din județul Ilfov — 6 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 6 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ro.wikipedia.org/wiki/Listă_de_spitale_și_instituții_publice_de_sănătate_din_județul_Ilfov"
+    ]
+  }
+}
