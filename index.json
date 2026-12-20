@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-20T02:17:20.699Z",
-  "total_datasets": 599,
-  "total_records": 174577,
+  "generated": "2026-12-20T02:17:29.576Z",
+  "total_datasets": 600,
+  "total_records": 174589,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "geography",
@@ -3539,6 +3539,28 @@
         "xlsx": {
           "name": "ro-ape-minerale-naturale_RO.xlsx",
           "size": 8397
+        }
+      }
+    },
+    {
+      "id": "ro-bauturi-alcoolice-romanesti",
+      "name": "Băuturi alcoolice românești",
+      "category": "food",
+      "record_count": 12,
+      "columns": [
+        "drink"
+      ],
+      "source": "https://ro.wikipedia.org/wiki/Listă_de_băuturi_alcoolice_românești",
+      "updated": "2026-12",
+      "size": 1795,
+      "files": {
+        "csv": {
+          "name": "ro-bauturi-alcoolice-romanesti_RO.csv",
+          "size": 134
+        },
+        "xlsx": {
+          "name": "ro-bauturi-alcoolice-romanesti_RO.xlsx",
+          "size": 6812
         }
       }
     },

@@ -1,0 +1,67 @@
+{
+  "id": "ro-bauturi-alcoolice-romanesti",
+  "name": "Băuturi alcoolice românești",
+  "title": "Băuturi alcoolice românești",
+  "description": "Lista băuturilor alcoolice tradiționale românești, precum țuica, pălinca, vișinata, afinata, caisata și vinarsul.",
+  "category": "food",
+  "source": "https://ro.wikipedia.org/wiki/Listă_de_băuturi_alcoolice_românești",
+  "source_url": "https://ro.wikipedia.org/wiki/Listă_de_băuturi_alcoolice_românești",
+  "updated": "2026-12",
+  "record_count": 12,
+  "columns": [
+    {
+      "key": "drink",
+      "label": "Drink",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "drink": "Afinată"
+    },
+    {
+      "drink": "Caisată"
+    },
+    {
+      "drink": "Cireșată"
+    },
+    {
+      "drink": "Pălincă"
+    },
+    {
+      "drink": "Rachiu"
+    },
+    {
+      "drink": "Socată"
+    },
+    {
+      "drink": "Turț"
+    },
+    {
+      "drink": "Țuică"
+    },
+    {
+      "drink": "Vin"
+    },
+    {
+      "drink": "Vinars"
+    },
+    {
+      "drink": "Vișinată"
+    },
+    {
+      "drink": "Zmeurată"
+    }
+  ],
+  "meta": {
+    "title": "Băuturi alcoolice românești - Free Download",
+    "description": "Lista băuturilor alcoolice tradiționale românești, precum țuica, pălinca, vișinata, afinata, caisata și vinarsul. Contains 12 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Băuturi alcoolice românești | ListBase",
+    "seo_description": "Download Băuturi alcoolice românești — 12 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 12 records / 1 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ro.wikipedia.org/wiki/Listă_de_băuturi_alcoolice_românești"
+    ]
+  }
+}
