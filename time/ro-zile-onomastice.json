@@ -1,0 +1,1500 @@
+{
+  "id": "ro-zile-onomastice",
+  "name": "Zile onomastice: prenume și datele de sărbătorire",
+  "title": "Zile onomastice: prenume și datele de sărbătorire",
+  "description": "Lista prenumelor și a zilelor onomastice corespunzătoare, conform calendarului creștin.",
+  "category": "time",
+  "source": "https://ro.wikipedia.org/wiki/Listă_de_zile_onomastice",
+  "source_url": "https://ro.wikipedia.org/wiki/Listă_de_zile_onomastice",
+  "updated": "2026-12",
+  "record_count": 366,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "name_days",
+      "label": "Name Days",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Abel",
+      "name_days": "1 august , 5 august , 9 decembrie"
+    },
+    {
+      "name": "Abraham",
+      "name_days": "9 octombrie"
+    },
+    {
+      "name": "Ada",
+      "name_days": "4 mai , 28 iulie"
+    },
+    {
+      "name": "Adam",
+      "name_days": "15 august , 24 decembrie"
+    },
+    {
+      "name": "Adele",
+      "name_days": "24 decembrie"
+    },
+    {
+      "name": "Adelina",
+      "name_days": "2 septembrie"
+    },
+    {
+      "name": "Adolf",
+      "name_days": "11 ianuarie , 30 iunie"
+    },
+    {
+      "name": "Adrian",
+      "name_days": "9 ianuarie , 26 august , 8 septembrie"
+    },
+    {
+      "name": "Agata",
+      "name_days": "5 februarie"
+    },
+    {
+      "name": "Aglaia",
+      "name_days": "19 decembrie"
+    },
+    {
+      "name": "Agnes",
+      "name_days": "21 ianuarie , 2 martie"
+    },
+    {
+      "name": "Alban",
+      "name_days": "21 iunie , 22 iunie"
+    },
+    {
+      "name": "Albert / Albertus Magnus",
+      "name_days": "26 ianuarie , 19 septembrie , 24 octombrie , 15 noiembrie , 26 noiembrie"
+    },
+    {
+      "name": "Albin",
+      "name_days": "1 martie"
+    },
+    {
+      "name": "Alexandru",
+      "name_days": "26 februarie , 22 aprilie , 3 mai , 10 iulie , 30 august"
+    },
+    {
+      "name": "Alexandra",
+      "name_days": "21 aprilie , 30 august"
+    },
+    {
+      "name": "Alexis",
+      "name_days": "17 iulie"
+    },
+    {
+      "name": "Alfred",
+      "name_days": "2 februarie , 22 aprilie , 19 iulie , 28 octombrie"
+    },
+    {
+      "name": "Amadeus",
+      "name_days": "30 martie , 30 august"
+    },
+    {
+      "name": "Ambrozie",
+      "name_days": "7 decembrie"
+    },
+    {
+      "name": "Anastasia",
+      "name_days": "22 decembrie"
+    },
+    {
+      "name": "Andreea",
+      "name_days": "30 noiembrie"
+    },
+    {
+      "name": "André",
+      "name_days": "30 noiembrie"
+    },
+    {
+      "name": "Andreas / Andrei",
+      "name_days": "30 noiembrie"
+    },
+    {
+      "name": "Angela",
+      "name_days": "4 ianuarie , 27 ianuarie , 30 martie , 2 noiembrie"
+    },
+    {
+      "name": "Angelika",
+      "name_days": "4 ianuarie , 28 martie"
+    },
+    {
+      "name": "Angelina",
+      "name_days": "10 decembrie"
+    },
+    {
+      "name": "Anisia",
+      "name_days": "30 decembrie"
+    },
+    {
+      "name": "Anita",
+      "name_days": "26 iulie"
+    },
+    {
+      "name": "Anja",
+      "name_days": "26 iulie"
+    },
+    {
+      "name": "Anna / Anne / Ana / Anca",
+      "name_days": "9 februarie , 26 iulie , 28 august , 9 septembrie"
+    },
+    {
+      "name": "Aneta",
+      "name_days": "26 iulie"
+    },
+    {
+      "name": "Anton",
+      "name_days": "15 ianuarie , 17 ianuarie , 13 iunie"
+    },
+    {
+      "name": "Antonia",
+      "name_days": "6 mai"
+    },
+    {
+      "name": "Antonius",
+      "name_days": "17 ianuarie , 12 februarie , 5 iulie , 4 septembrie , 24 octombrie"
+    },
+    {
+      "name": "Ariana",
+      "name_days": "15 iunie"
+    },
+    {
+      "name": "Armand",
+      "name_days": "26 octombrie"
+    },
+    {
+      "name": "Arnold",
+      "name_days": "15 ianuarie , 1 mai , 18 iulie"
+    },
+    {
+      "name": "Arthur",
+      "name_days": "20 octombrie , 1 noiembrie , 11 decembrie"
+    },
+    {
+      "name": "Astrid",
+      "name_days": "10 august"
+    },
+    {
+      "name": "Audrey",
+      "name_days": "23 iunie"
+    },
+    {
+      "name": "August",
+      "name_days": "28 februarie , 27 mai"
+    },
+    {
+      "name": "Augustin",
+      "name_days": "1 mai , 26 mai , 28 august"
+    },
+    {
+      "name": "Aurelia",
+      "name_days": "15 octombrie"
+    },
+    {
+      "name": "Ava",
+      "name_days": "7 februarie"
+    },
+    {
+      "name": "Baltazar",
+      "name_days": "6 ianuarie"
+    },
+    {
+      "name": "Barbara",
+      "name_days": "4 decembrie"
+    },
+    {
+      "name": "Barnabas",
+      "name_days": "11 iunie"
+    },
+    {
+      "name": "Bartolomeu",
+      "name_days": "20 mai , 23 mai , 24 august"
+    },
+    {
+      "name": "Basil",
+      "name_days": "1 ianuarie , 2 ianuarie"
+    },
+    {
+      "name": "Beatrix",
+      "name_days": "2 ianuarie , 17 ianuarie , 12 martie , 29 iunie , 29 iulie , 29 august"
+    },
+    {
+      "name": "Benedict",
+      "name_days": "12 februarie , 21 martie , 4 aprilie , 11 iulie"
+    },
+    {
+      "name": "Beniamin",
+      "name_days": "3 ianuarie , 31 martie , 19 decembrie"
+    },
+    {
+      "name": "Benno / Benone",
+      "name_days": "16 iunie , 28 iulie , 3 august , 13 decembrie"
+    },
+    {
+      "name": "Bianca",
+      "name_days": "1 decembrie"
+    },
+    {
+      "name": "Blanka",
+      "name_days": "1 decembrie"
+    },
+    {
+      "name": "Blasius (Vlasie)",
+      "name_days": "3 februarie"
+    },
+    {
+      "name": "Bonifatius",
+      "name_days": "19 februarie , 14 mai , 5 iunie"
+    },
+    {
+      "name": "Boris",
+      "name_days": "2 mai , 7 mai"
+    },
+    {
+      "name": "Brigita (Brigitta, Brigitte, Birgit)",
+      "name_days": "1 februarie , 23 iulie , 8 octombrie"
+    },
+    {
+      "name": "Brunhilde",
+      "name_days": "6 octombrie"
+    },
+    {
+      "name": "Bruno",
+      "name_days": "14 februarie , 9 martie , 14 iulie , 6 octombrie , 11 octombrie , 10 decembrie"
+    },
+    {
+      "name": "Burkhard",
+      "name_days": "18 mai , 14 octombrie"
+    },
+    {
+      "name": "Cecilia",
+      "name_days": "22 noiembrie"
+    },
+    {
+      "name": "Camilla",
+      "name_days": "3 martie"
+    },
+    {
+      "name": "Camillus Camil",
+      "name_days": "14 iulie"
+    },
+    {
+      "name": "Carina",
+      "name_days": "7 noiembrie"
+    },
+    {
+      "name": "Carlo",
+      "name_days": "15 decembrie"
+    },
+    {
+      "name": "Carla",
+      "name_days": "4 noiembrie"
+    },
+    {
+      "name": "Carol",
+      "name_days": "28 ianuarie , 4 noiembrie"
+    },
+    {
+      "name": "Carola",
+      "name_days": "4 noiembrie"
+    },
+    {
+      "name": "Carmen",
+      "name_days": "16 iulie"
+    },
+    {
+      "name": "Caroline",
+      "name_days": "4 noiembrie"
+    },
+    {
+      "name": "Chantal",
+      "name_days": "12 august"
+    },
+    {
+      "name": "Christa",
+      "name_days": "4 iunie , 4 septembrie"
+    },
+    {
+      "name": "Christian",
+      "name_days": "4 februarie , 21 martie , 14 mai , 16 august , 3 noiembrie , 11 noiembrie , 12 noiembrie , 4 decembrie"
+    },
+    {
+      "name": "Christiane",
+      "name_days": "26 iulie , 15 decembrie"
+    },
+    {
+      "name": "Christina",
+      "name_days": "15 decembrie , 24 iulie"
+    },
+    {
+      "name": "Christine",
+      "name_days": "1 mai"
+    },
+    {
+      "name": "Christoph",
+      "name_days": "25 iunie , 24 iulie , 25 august"
+    },
+    {
+      "name": "Christophorus",
+      "name_days": "24 iulie"
+    },
+    {
+      "name": "Claudia",
+      "name_days": "20 martie , 18 mai , 6 iunie , 18 august"
+    },
+    {
+      "name": "Claudiu",
+      "name_days": "3 iunie (vezi Claudie )"
+    },
+    {
+      "name": "Claudius",
+      "name_days": "6 iunie"
+    },
+    {
+      "name": "Constantin",
+      "name_days": "21 mai"
+    },
+    {
+      "name": "Constanța",
+      "name_days": "21 mai"
+    },
+    {
+      "name": "Corina",
+      "name_days": "22 octombrie"
+    },
+    {
+      "name": "Cornelia",
+      "name_days": "31 martie"
+    },
+    {
+      "name": "Cornelius",
+      "name_days": "16 septembrie"
+    },
+    {
+      "name": "Chril",
+      "name_days": "18 martie , 27 iunie"
+    },
+    {
+      "name": "Claire / Clara / Chiara",
+      "name_days": "16 iulie"
+    },
+    {
+      "name": "Damian",
+      "name_days": "1 noiembrie"
+    },
+    {
+      "name": "Daniel",
+      "name_days": "17 decembrie"
+    },
+    {
+      "name": "Daniela",
+      "name_days": "17 decembrie"
+    },
+    {
+      "name": "Daria",
+      "name_days": "25 octombrie , 19 martie"
+    },
+    {
+      "name": "David",
+      "name_days": "1 martie , 26 iunie , 19 noiembrie , 11 decembrie , 29 decembrie"
+    },
+    {
+      "name": "Denis",
+      "name_days": "9 octombrie"
+    },
+    {
+      "name": "Dezideriu",
+      "name_days": "23 mai"
+    },
+    {
+      "name": "Diana",
+      "name_days": "10 iunie"
+    },
+    {
+      "name": "Dumitru",
+      "name_days": "8 octombrie , 26 octombrie , 27 octombrie"
+    },
+    {
+      "name": "Dominika",
+      "name_days": "5 august"
+    },
+    {
+      "name": "Dominic",
+      "name_days": "9 martie , 8 august"
+    },
+    {
+      "name": "Doris",
+      "name_days": "6 februarie"
+    },
+    {
+      "name": "Dorothea",
+      "name_days": "6 februarie , 25 iunie"
+    },
+    {
+      "name": "Edgar",
+      "name_days": "8 iulie"
+    },
+    {
+      "name": "Edith",
+      "name_days": "9 august , 16 septembrie , 9 decembrie"
+    },
+    {
+      "name": "Edmund",
+      "name_days": "20 noiembrie , 1 decembrie"
+    },
+    {
+      "name": "Eduard",
+      "name_days": "5 ianuarie , 13 octombrie"
+    },
+    {
+      "name": "Ecaterina",
+      "name_days": "24 martie , 29 aprilie , 25 noiembrie"
+    },
+    {
+      "name": "Elena",
+      "name_days": "21 mai"
+    },
+    {
+      "name": "Eleonora",
+      "name_days": "27 mai"
+    },
+    {
+      "name": "Eleonore",
+      "name_days": "21 februarie , 25 iunie , 9 iulie"
+    },
+    {
+      "name": "Elias",
+      "name_days": "24 martie , 20 iulie"
+    },
+    {
+      "name": "Elisabeta",
+      "name_days": "20 ianuarie , 5 februarie , 28 februarie , 3 aprilie , 18 iunie , 19 iunie , 4 iulie , 5 noiembrie , 19 noiembrie , 25 noiembrie"
+    },
+    {
+      "name": "Elvira",
+      "name_days": "16 iulie , 25 august"
+    },
+    {
+      "name": "Emanuel",
+      "name_days": "1 octombrie"
+    },
+    {
+      "name": "Emil",
+      "name_days": "8 februarie , 22 mai"
+    },
+    {
+      "name": "Emilia",
+      "name_days": "22 mai"
+    },
+    {
+      "name": "Emilie",
+      "name_days": "5 ianuarie"
+    },
+    {
+      "name": "Emma",
+      "name_days": "29 iunie , 3 decembrie"
+    },
+    {
+      "name": "Emmanuel",
+      "name_days": "27 februarie"
+    },
+    {
+      "name": "Emmerich",
+      "name_days": "2 septembrie , 5 noiembrie"
+    },
+    {
+      "name": "Ephraim",
+      "name_days": "9 iunie"
+    },
+    {
+      "name": "Erasmus",
+      "name_days": "2 iunie"
+    },
+    {
+      "name": "Erik/Erich",
+      "name_days": "18 mai , 10 iulie"
+    },
+    {
+      "name": "Ernesta",
+      "name_days": "14 aprilie"
+    },
+    {
+      "name": "Ernestina",
+      "name_days": "14 aprilie"
+    },
+    {
+      "name": "Ernst",
+      "name_days": "30 iunie , 13 iulie , 7 noiembrie"
+    },
+    {
+      "name": "Erwin",
+      "name_days": "29 mai , 25 aprilie"
+    },
+    {
+      "name": "Eugen",
+      "name_days": "23 ianuarie , 2 iunie , 13 iulie"
+    },
+    {
+      "name": "Eugenia",
+      "name_days": "26 septembrie , 25 decembrie"
+    },
+    {
+      "name": "Euphemia",
+      "name_days": "16 septembrie"
+    },
+    {
+      "name": "Eusebius",
+      "name_days": "2 august"
+    },
+    {
+      "name": "Eustachius",
+      "name_days": "20 septembrie"
+    },
+    {
+      "name": "Eva",
+      "name_days": "4 iunie , 24 decembrie"
+    },
+    {
+      "name": "Fabian",
+      "name_days": "20 ianuarie"
+    },
+    {
+      "name": "Fabiola",
+      "name_days": "27 decembrie"
+    },
+    {
+      "name": "Felix",
+      "name_days": "14 ianuarie , 18 mai , 30 mai , 12 iulie , 30 august , 20 noiembrie , 30 decembrie"
+    },
+    {
+      "name": "Ferdinand",
+      "name_days": "30 mai , 5 iunie"
+    },
+    {
+      "name": "Filip /Philipp",
+      "name_days": "8 februarie , 3 mai , 26 mai , 18 decembrie , 16 octombrie"
+    },
+    {
+      "name": "Florian",
+      "name_days": "4 mai"
+    },
+    {
+      "name": "Francisc",
+      "name_days": "4 octombrie"
+    },
+    {
+      "name": "Gabriel",
+      "name_days": "8 noiembrie"
+    },
+    {
+      "name": "Gabriela",
+      "name_days": "8 noiembrie"
+    },
+    {
+      "name": "Georg / Gheorghe",
+      "name_days": "23 aprilie"
+    },
+    {
+      "name": "German / Hermann",
+      "name_days": "28 mai , 31 iulie"
+    },
+    {
+      "name": "Gilbert",
+      "name_days": "4 februarie , 6 august"
+    },
+    {
+      "name": "Gisbert",
+      "name_days": "7 noiembrie"
+    },
+    {
+      "name": "Gisela",
+      "name_days": "13 februarie , 7 mai"
+    },
+    {
+      "name": "Grația",
+      "name_days": "9 iunie"
+    },
+    {
+      "name": "Giulia",
+      "name_days": "3 ianuarie"
+    },
+    {
+      "name": "Grigore",
+      "name_days": "3 septembrie , 2 ianuarie , 10 ianuarie , 12 februarie , 12 martie , 25 mai , 26 august , 4 noiembrie , 8 noiembrie"
+    },
+    {
+      "name": "Hedviga",
+      "name_days": "17 iulie , 16 octombrie"
+    },
+    {
+      "name": "Heike",
+      "name_days": "13 iulie"
+    },
+    {
+      "name": "Helena / Elena",
+      "name_days": "21 mai"
+    },
+    {
+      "name": "Helga",
+      "name_days": "7 mai , 8 iunie , 11 iunie , 11 septembrie"
+    },
+    {
+      "name": "Hilda",
+      "name_days": "12 ianuarie , 17 octombrie , 17 noiembrie"
+    },
+    {
+      "name": "Iraida",
+      "name_days": "5 martie"
+    },
+    {
+      "name": "Ignat",
+      "name_days": "20 decembrie"
+    },
+    {
+      "name": "Igor",
+      "name_days": "19 septembrie"
+    },
+    {
+      "name": "Ilie Elias",
+      "name_days": "20 iulie I-"
+    },
+    {
+      "name": "Inga",
+      "name_days": "20 iunie"
+    },
+    {
+      "name": "Ioan / Johann",
+      "name_days": "7 ianuarie , 20 mai , 15 august , 2 iunie"
+    },
+    {
+      "name": "Irene",
+      "name_days": "1 aprilie , 3 aprilie , 5 mai , 18 septembrie"
+    },
+    {
+      "name": "Iosif",
+      "name_days": "19 martie"
+    },
+    {
+      "name": "Iris",
+      "name_days": "4 septembrie"
+    },
+    {
+      "name": "Irma",
+      "name_days": "19 februarie"
+    },
+    {
+      "name": "Isac",
+      "name_days": "15 mai , 19 octombrie"
+    },
+    {
+      "name": "Isidor",
+      "name_days": "4 aprilie , 15 mai"
+    },
+    {
+      "name": "Iuliana",
+      "name_days": "20 iulie"
+    },
+    {
+      "name": "Jakob",
+      "name_days": "20 ianuarie , 4 februarie , 11 mai , 25 iulie , 2 octombrie , 10 octombrie , 11 octombrie"
+    },
+    {
+      "name": "Jakobus",
+      "name_days": "3 mai , 23 octombrie"
+    },
+    {
+      "name": "Janina",
+      "name_days": "12 decembrie"
+    },
+    {
+      "name": "Jean",
+      "name_days": "19 octombrie"
+    },
+    {
+      "name": "Jeanette",
+      "name_days": "30 mai"
+    },
+    {
+      "name": "Jeremia",
+      "name_days": "1 mai"
+    },
+    {
+      "name": "Joachim",
+      "name_days": "11 mai , 26 iulie , 16 august"
+    },
+    {
+      "name": "Johann / Ioan",
+      "name_days": "7 ianuarie"
+    },
+    {
+      "name": "Josef",
+      "name_days": "28 ianuarie , 19 martie , 25 august , 11 septembrie , 15 septembrie"
+    },
+    {
+      "name": "Josefa",
+      "name_days": "14 februarie"
+    },
+    {
+      "name": "Joseph",
+      "name_days": "19 martie"
+    },
+    {
+      "name": "Judas",
+      "name_days": "28 octombrie"
+    },
+    {
+      "name": "Judith",
+      "name_days": "29 iunie , 7 septembrie"
+    },
+    {
+      "name": "Julia",
+      "name_days": "20 iulie"
+    },
+    {
+      "name": "Julian",
+      "name_days": "20 iulie"
+    },
+    {
+      "name": "Juliana",
+      "name_days": "20 iulie"
+    },
+    {
+      "name": "Juliane",
+      "name_days": "20 iulie"
+    },
+    {
+      "name": "Julius",
+      "name_days": "20 iulie"
+    },
+    {
+      "name": "Justin / Iustin",
+      "name_days": "2 august"
+    },
+    {
+      "name": "Karin",
+      "name_days": "30 aprilie"
+    },
+    {
+      "name": "Karina",
+      "name_days": "7 noiembrie"
+    },
+    {
+      "name": "Karla",
+      "name_days": "4 noiembrie"
+    },
+    {
+      "name": "Karoline",
+      "name_days": "28 ianuarie"
+    },
+    {
+      "name": "Kasimir / Kazimir",
+      "name_days": "4 martie"
+    },
+    {
+      "name": "Katharina",
+      "name_days": "24 martie , 29 aprilie , 25 noiembrie"
+    },
+    {
+      "name": "Kathrin",
+      "name_days": "25 noiembrie"
+    },
+    {
+      "name": "Kilian",
+      "name_days": "8 iulie"
+    },
+    {
+      "name": "Klara",
+      "name_days": "8 mai , 11 august , 21 octombrie"
+    },
+    {
+      "name": "Klaudia",
+      "name_days": "20 martie"
+    },
+    {
+      "name": "Klaus",
+      "name_days": "10 septembrie , 6 decembrie"
+    },
+    {
+      "name": "Klemens",
+      "name_days": "15 martie , 23 noiembrie"
+    },
+    {
+      "name": "Konstantin",
+      "name_days": "21 mai"
+    },
+    {
+      "name": "Konstanze / Konstanța",
+      "name_days": "18 februarie , 25 februarie"
+    },
+    {
+      "name": "Korbinian",
+      "name_days": "9 septembrie , 20 noiembrie"
+    },
+    {
+      "name": "Kornelia",
+      "name_days": "31 martie"
+    },
+    {
+      "name": "Kornelius",
+      "name_days": "16 septembrie"
+    },
+    {
+      "name": "Laetizia",
+      "name_days": "5 iulie , 22 august"
+    },
+    {
+      "name": "Lambert",
+      "name_days": "9 februarie , 17 septembrie , 18 septembrie"
+    },
+    {
+      "name": "Larissa",
+      "name_days": "26 martie"
+    },
+    {
+      "name": "Ladislau , László",
+      "name_days": "27 iunie"
+    },
+    {
+      "name": "Laurentius Laurențiu",
+      "name_days": "21 iulie , 10 august"
+    },
+    {
+      "name": "Lavinia",
+      "name_days": "21 ianuarie"
+    },
+    {
+      "name": "Leo",
+      "name_days": "19 aprilie , 12 iunie , 10 noiembrie"
+    },
+    {
+      "name": "Leonhard Leonard",
+      "name_days": "6 noiembrie"
+    },
+    {
+      "name": "Leopold",
+      "name_days": "15 noiembrie"
+    },
+    {
+      "name": "Lilli",
+      "name_days": "4 iulie"
+    },
+    {
+      "name": "Louise",
+      "name_days": "15 martie"
+    },
+    {
+      "name": "Lucia",
+      "name_days": "13 decembrie"
+    },
+    {
+      "name": "Lucius",
+      "name_days": "2 decembrie"
+    },
+    {
+      "name": "Ludmilla",
+      "name_days": "15 septembrie"
+    },
+    {
+      "name": "Ludwig Ludovic",
+      "name_days": "25 august , 11 septembrie , 23 octombrie , 25 octombrie"
+    },
+    {
+      "name": "Luise",
+      "name_days": "15 martie , 24 iulie , 17 octombrie"
+    },
+    {
+      "name": "Luca",
+      "name_days": "4 ianuarie , 21 ianuarie , 28 ianuarie , 11 iunie"
+    },
+    {
+      "name": "Lukas",
+      "name_days": "18 octombrie"
+    },
+    {
+      "name": "Luzia",
+      "name_days": "13 decembrie"
+    },
+    {
+      "name": "Loredana / Lidia",
+      "name_days": "3 august"
+    },
+    {
+      "name": "Melinda",
+      "name_days": "2 decembrie"
+    },
+    {
+      "name": "Magdalena",
+      "name_days": "22 iulie"
+    },
+    {
+      "name": "Manuela",
+      "name_days": "1 ianuarie"
+    },
+    {
+      "name": "Manuel",
+      "name_days": "1 ianuarie"
+    },
+    {
+      "name": "Marc",
+      "name_days": "30 septembrie"
+    },
+    {
+      "name": "Marcel",
+      "name_days": "16 ianuarie"
+    },
+    {
+      "name": "Marcella / Marcela",
+      "name_days": "31 ianuarie"
+    },
+    {
+      "name": "Margareta",
+      "name_days": "22 februarie , 10 iunie , 16 octombrie , 16 noiembrie"
+    },
+    {
+      "name": "Margarete",
+      "name_days": "20 iulie , 26 august , 29 octombrie"
+    },
+    {
+      "name": "Maria",
+      "name_days": "15 august , 8 septembrie ,"
+    },
+    {
+      "name": "Maria Anna",
+      "name_days": "26 mai"
+    },
+    {
+      "name": "Marian",
+      "name_days": "24 aprilie , 22 decembrie"
+    },
+    {
+      "name": "Marianna",
+      "name_days": "26 mai"
+    },
+    {
+      "name": "Mariella",
+      "name_days": "24 noiembrie"
+    },
+    {
+      "name": "Marina",
+      "name_days": "17 iulie"
+    },
+    {
+      "name": "Marius",
+      "name_days": "19 ianuarie"
+    },
+    {
+      "name": "Marko ( Markward )",
+      "name_days": "27 februarie"
+    },
+    {
+      "name": "Marcu",
+      "name_days": "19 ianuarie , 4 martie"
+    },
+    {
+      "name": "Marin",
+      "name_days": "3 septembrie"
+    },
+    {
+      "name": "Martha",
+      "name_days": "19 ianuarie , 29 iulie"
+    },
+    {
+      "name": "Martin",
+      "name_days": "13 aprilie , 3 noiembrie , 11 noiembrie"
+    },
+    {
+      "name": "Martina",
+      "name_days": "30 ianuarie"
+    },
+    {
+      "name": "Mathilde",
+      "name_days": "14 martie"
+    },
+    {
+      "name": "Matthäus",
+      "name_days": "21 septembrie"
+    },
+    {
+      "name": "Matei",
+      "name_days": "7 ianuarie , 11 februarie , 18 februarie"
+    },
+    {
+      "name": "Matthias",
+      "name_days": "24 februarie"
+    },
+    {
+      "name": "Maurus",
+      "name_days": "15 ianuarie"
+    },
+    {
+      "name": "Maximilian",
+      "name_days": "14 august , 21 august , 12 octombrie"
+    },
+    {
+      "name": "Melanie",
+      "name_days": "31 decembrie"
+    },
+    {
+      "name": "Melchior",
+      "name_days": "6 ianuarie , 7 septembrie"
+    },
+    {
+      "name": "Mirela",
+      "name_days": "15 august , 8 septembrie"
+    },
+    {
+      "name": "Mercedes (nume)",
+      "name_days": "24 septembrie"
+    },
+    {
+      "name": "Mihai",
+      "name_days": "29 septembrie , 8 noiembrie"
+    },
+    {
+      "name": "Mihaela",
+      "name_days": "24 august, 08 noiembrie"
+    },
+    {
+      "name": "Mildred",
+      "name_days": "13 iulie"
+    },
+    {
+      "name": "Minodora",
+      "name_days": "10 septembrie"
+    },
+    {
+      "name": "Mira",
+      "name_days": "14 ianuarie , 30 aprilie , 5 mai , 20 mai , 29 iulie"
+    },
+    {
+      "name": "Miriam",
+      "name_days": "26 august"
+    },
+    {
+      "name": "Miron",
+      "name_days": "17 august"
+    },
+    {
+      "name": "Mioara",
+      "name_days": "21 ianuarie"
+    },
+    {
+      "name": "Monica",
+      "name_days": "27 august , 4 mai"
+    },
+    {
+      "name": "Moses / Moise",
+      "name_days": "7 februarie"
+    },
+    {
+      "name": "Nadja / Nadia",
+      "name_days": "17 septembrie , 1 august"
+    },
+    {
+      "name": "Nadine",
+      "name_days": "12 septembrie"
+    },
+    {
+      "name": "Natalie / Natalia",
+      "name_days": "08 septembrie"
+    },
+    {
+      "name": "Nicola",
+      "name_days": "6 decembrie"
+    },
+    {
+      "name": "Nicole",
+      "name_days": "6 decembrie"
+    },
+    {
+      "name": "Nicolae",
+      "name_days": "6 decembrie"
+    },
+    {
+      "name": "Nina",
+      "name_days": "8 mai , 15 decembrie"
+    },
+    {
+      "name": "Noah / Noe",
+      "name_days": "16 decembrie"
+    },
+    {
+      "name": "Norbert",
+      "name_days": "6 iunie"
+    },
+    {
+      "name": "Olga",
+      "name_days": "11 iulie , 21 iulie"
+    },
+    {
+      "name": "Olimpia , Olimpiada",
+      "name_days": "25 iulie , 22 octombrie"
+    },
+    {
+      "name": "Oliver",
+      "name_days": "10 iulie , 11 iulie"
+    },
+    {
+      "name": "Olivia",
+      "name_days": "10 iunie"
+    },
+    {
+      "name": "Oskar",
+      "name_days": "3 februarie"
+    },
+    {
+      "name": "Otto",
+      "name_days": "30 iunie"
+    },
+    {
+      "name": "Otilia",
+      "name_days": "18 iulie"
+    },
+    {
+      "name": "Patricia",
+      "name_days": "13 martie , 25 august"
+    },
+    {
+      "name": "Patrick",
+      "name_days": "17 martie , 2 februarie"
+    },
+    {
+      "name": "Paul / Pavel",
+      "name_days": "29 iunie"
+    },
+    {
+      "name": "Paula",
+      "name_days": "29 iunie"
+    },
+    {
+      "name": "Pauline",
+      "name_days": "29 iunie"
+    },
+    {
+      "name": "Paulus",
+      "name_days": "29 iunie"
+    },
+    {
+      "name": "Peter / Petru / Petre",
+      "name_days": "29 iunie"
+    },
+    {
+      "name": "Petrus",
+      "name_days": "29 iunie"
+    },
+    {
+      "name": "Petra",
+      "name_days": "29 iunie"
+    },
+    {
+      "name": "Philipp / Filip",
+      "name_days": "8 februarie , 3 mai , 26 mai , 18 decembrie , 16 octombrie"
+    },
+    {
+      "name": "Pia",
+      "name_days": "6 ianuarie , 19 ianuarie"
+    },
+    {
+      "name": "Procopie",
+      "name_days": "27 februarie"
+    },
+    {
+      "name": "Raluca",
+      "name_days": "17 ianuarie, 30 august"
+    },
+    {
+      "name": "Radu",
+      "name_days": "16 august , 16 februarie"
+    },
+    {
+      "name": "Ramona",
+      "name_days": "23 ianuarie , 20 iulie"
+    },
+    {
+      "name": "Raphael",
+      "name_days": "29 septembrie"
+    },
+    {
+      "name": "Raphaela",
+      "name_days": "6 ianuarie"
+    },
+    {
+      "name": "Rebekka / Rebeca",
+      "name_days": "23 martie , 30 august , 2 septembrie , 12 septembrie"
+    },
+    {
+      "name": "Regina",
+      "name_days": "18 ianuarie , 1 iunie , 22 august , 7 septembrie , 20 decembrie"
+    },
+    {
+      "name": "Regine",
+      "name_days": "10 mai"
+    },
+    {
+      "name": "Robert",
+      "name_days": "26 ianuarie , 27 martie , 29 aprilie , 7 iunie , 17 septembrie"
+    },
+    {
+      "name": "Roger",
+      "name_days": "4 ianuarie , 5 ianuarie , 1 martie"
+    },
+    {
+      "name": "Roman",
+      "name_days": "16 martie , 1 octombrie , 18 noiembrie"
+    },
+    {
+      "name": "Ronald",
+      "name_days": "20 august"
+    },
+    {
+      "name": "Rosa / Roza",
+      "name_days": "23 august , 4 septembrie , 7 octombrie"
+    },
+    {
+      "name": "Rudolf /Rudolph",
+      "name_days": "17 aprilie , 26 iunie , 6 noiembrie"
+    },
+    {
+      "name": "Sabina",
+      "name_days": "29 august"
+    },
+    {
+      "name": "Samuel",
+      "name_days": "28 octombrie"
+    },
+    {
+      "name": "Sandra",
+      "name_days": "4 iulie"
+    },
+    {
+      "name": "Sara",
+      "name_days": "13 iulie , 9 octombrie"
+    },
+    {
+      "name": "Sebastian",
+      "name_days": "20 ianuarie"
+    },
+    {
+      "name": "Sergiu",
+      "name_days": "16 aprilie , 25 septembrie , 7 octombrie"
+    },
+    {
+      "name": "Severin",
+      "name_days": "8 ianuarie , 23 octombrie"
+    },
+    {
+      "name": "Sigismund",
+      "name_days": "1 mai , 2 mai"
+    },
+    {
+      "name": "Silvana",
+      "name_days": "28 februarie"
+    },
+    {
+      "name": "Silvestru",
+      "name_days": "31 decembrie"
+    },
+    {
+      "name": "Silvia",
+      "name_days": "2 ianuarie , 3 noiembrie"
+    },
+    {
+      "name": "Sina",
+      "name_days": "11 martie"
+    },
+    {
+      "name": "Simon",
+      "name_days": "18 februarie , 28 octombrie"
+    },
+    {
+      "name": "Sonia",
+      "name_days": "15 mai"
+    },
+    {
+      "name": "Sofia",
+      "name_days": "15 mai"
+    },
+    {
+      "name": "Sophie",
+      "name_days": "15 mai , 3 septembrie , 30 septembrie"
+    },
+    {
+      "name": "Stanislaus",
+      "name_days": "11 aprilie , 7 mai , 5 august"
+    },
+    {
+      "name": "Stefania",
+      "name_days": "27 decembrie"
+    },
+    {
+      "name": "Ștefan",
+      "name_days": "27 decembrie"
+    },
+    {
+      "name": "Stella / Stela",
+      "name_days": "26 noiembrie"
+    },
+    {
+      "name": "Susanne / Suzana",
+      "name_days": "24 mai , 11 august"
+    },
+    {
+      "name": "Tiberiu",
+      "name_days": "14 aprilie"
+    },
+    {
+      "name": "Tamara",
+      "name_days": "29 decembrie"
+    },
+    {
+      "name": "Tanja / Tania",
+      "name_days": "12 ianuarie"
+    },
+    {
+      "name": "Tatjana / Tatiana",
+      "name_days": "12 ianuarie"
+    },
+    {
+      "name": "Teresa / Tereza",
+      "name_days": "26 august"
+    },
+    {
+      "name": "Theo",
+      "name_days": "11 ianuarie"
+    },
+    {
+      "name": "Theodor Teodor Tudor",
+      "name_days": "16 august , 19 septembrie , 9 noiembrie"
+    },
+    {
+      "name": "Therese",
+      "name_days": "15 octombrie"
+    },
+    {
+      "name": "Theresia",
+      "name_days": "30 septembrie"
+    },
+    {
+      "name": "Thomas Toma",
+      "name_days": "28 ianuarie , 22 iunie , 3 iulie , 25 iulie , 22 septembrie , 29 decembrie , 21 decembrie"
+    },
+    {
+      "name": "Tim",
+      "name_days": "25 ianuarie"
+    },
+    {
+      "name": "Timotheus",
+      "name_days": "23 august"
+    },
+    {
+      "name": "Titus",
+      "name_days": "26 ianuarie"
+    },
+    {
+      "name": "Tobias",
+      "name_days": "3 martie , 13 septembrie"
+    },
+    {
+      "name": "Valentin",
+      "name_days": "7 ianuarie , 14 februarie"
+    },
+    {
+      "name": "Valeria",
+      "name_days": "4 mai , 20 mai"
+    },
+    {
+      "name": "Valerie",
+      "name_days": "9 decembrie"
+    },
+    {
+      "name": "Vasile",
+      "name_days": "1 ianuarie"
+    },
+    {
+      "name": "Vera",
+      "name_days": "24 ianuarie"
+    },
+    {
+      "name": "Verena",
+      "name_days": "1 septembrie"
+    },
+    {
+      "name": "Veronica",
+      "name_days": "4 februarie , 27 februarie , 9 iulie"
+    },
+    {
+      "name": "Victor , Victoria",
+      "name_days": "22 septembrie , 30 septembrie , 10 octombrie , 17 noiembrie , 23 decembrie"
+    },
+    {
+      "name": "Viola , Viorica , Viorel",
+      "name_days": "3 mai"
+    },
+    {
+      "name": "Virginia",
+      "name_days": "7 ianuarie"
+    },
+    {
+      "name": "Vitalie",
+      "name_days": "28 aprilie"
+    },
+    {
+      "name": "Viviana , Vivien",
+      "name_days": "2 decembrie"
+    },
+    {
+      "name": "Vlad , Vladimir",
+      "name_days": "24 mai , 15 iulie"
+    },
+    {
+      "name": "Xenia",
+      "name_days": "24 ianuarie"
+    },
+    {
+      "name": "Zacharias",
+      "name_days": "15 martie 5 noiembrie"
+    },
+    {
+      "name": "Zeno",
+      "name_days": "12 aprilie"
+    },
+    {
+      "name": "Zita",
+      "name_days": "27 aprilie"
+    },
+    {
+      "name": "Zoe",
+      "name_days": "14 ianuarie"
+    },
+    {
+      "name": "Zoltan",
+      "name_days": "8 martie"
+    },
+    {
+      "name": "Zoticus",
+      "name_days": "31 decembrie"
+    },
+    {
+      "name": "Zsombor",
+      "name_days": "8 noiembrie"
+    }
+  ],
+  "meta": {
+    "title": "Zile onomastice: prenume și datele de sărbătorire - Free Download",
+    "description": "Lista prenumelor și a zilelor onomastice corespunzătoare, conform calendarului creștin. Contains 366 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Zile onomastice: prenume și datele de sărbătorire | ListBase",
+    "seo_description": "Download Zile onomastice: prenume și datele de sărbătorire — 366 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 366 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ro.wikipedia.org/wiki/Listă_de_zile_onomastice"
+    ]
+  }
+}

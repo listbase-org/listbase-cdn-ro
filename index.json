@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-19T02:23:41.511Z",
-  "total_datasets": 598,
-  "total_records": 174211,
+  "generated": "2026-12-20T02:17:20.699Z",
+  "total_datasets": 599,
+  "total_records": 174577,
   "categories": [
     {
       "id": "agriculture",
@@ -86,7 +86,7 @@
     },
     {
       "id": "time",
-      "dataset_count": 9
+      "dataset_count": 10
     },
     {
       "id": "tourism",
@@ -16352,6 +16352,29 @@
         "xlsx": {
           "name": "ro-zile-oficiale-si-comemorative_RO.xlsx",
           "size": 10550
+        }
+      }
+    },
+    {
+      "id": "ro-zile-onomastice",
+      "name": "Zile onomastice: prenume și datele de sărbătorire",
+      "category": "time",
+      "record_count": 366,
+      "columns": [
+        "name",
+        "name_days"
+      ],
+      "source": "https://ro.wikipedia.org/wiki/Listă_de_zile_onomastice",
+      "updated": "2026-12",
+      "size": 30899,
+      "files": {
+        "csv": {
+          "name": "ro-zile-onomastice_RO.csv",
+          "size": 12300
+        },
+        "xlsx": {
+          "name": "ro-zile-onomastice_RO.xlsx",
+          "size": 14959
         }
       }
     },
