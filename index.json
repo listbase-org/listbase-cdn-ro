@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-21T02:17:48.027Z",
-  "total_datasets": 601,
-  "total_records": 174686,
+  "generated": "2026-12-21T02:17:57.633Z",
+  "total_datasets": 602,
+  "total_records": 175002,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "politics",
@@ -8039,6 +8039,30 @@
         "xlsx": {
           "name": "ro-interpreti-muzica-populara_RO.xlsx",
           "size": 13928
+        }
+      }
+    },
+    {
+      "id": "ro-muzicieni",
+      "name": "Muzicieni români pe genuri și specializări",
+      "category": "music",
+      "record_count": 316,
+      "columns": [
+        "name",
+        "category",
+        "genre"
+      ],
+      "source": "https://ro.wikipedia.org/wiki/Listă_de_muzicieni_români",
+      "updated": "2026-12",
+      "size": 41769,
+      "files": {
+        "csv": {
+          "name": "ro-muzicieni_RO.csv",
+          "size": 20617
+        },
+        "xlsx": {
+          "name": "ro-muzicieni_RO.xlsx",
+          "size": 14545
         }
       }
     },
