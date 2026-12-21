@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-21T02:17:57.633Z",
-  "total_datasets": 602,
-  "total_records": 175002,
+  "generated": "2026-12-21T02:18:06.764Z",
+  "total_datasets": 603,
+  "total_records": 175031,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "music",
@@ -7684,6 +7684,28 @@
         "xlsx": {
           "name": "ro-judecatorii-curtii-constitutionale_RO.xlsx",
           "size": 7114
+        }
+      }
+    },
+    {
+      "id": "ro-legi-abrogate-de-noul-cod-civil",
+      "name": "Legi abrogate după intrarea în vigoare a noului Cod civil al României",
+      "category": "law",
+      "record_count": 29,
+      "columns": [
+        "law"
+      ],
+      "source": "https://ro.wikipedia.org/wiki/Codul_civil_al_României",
+      "updated": "2026-12",
+      "size": 8517,
+      "files": {
+        "csv": {
+          "name": "ro-legi-abrogate-de-noul-cod-civil_RO.csv",
+          "size": 6139
+        },
+        "xlsx": {
+          "name": "ro-legi-abrogate-de-noul-cod-civil_RO.xlsx",
+          "size": 8788
         }
       }
     },
