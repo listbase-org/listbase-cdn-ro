@@ -1,0 +1,322 @@
+{
+  "id": "ro-companii",
+  "name": "Companii din România (listă alfabetică)",
+  "title": "Companii din România (listă alfabetică)",
+  "description": "Listă alfabetică de companii care își desfășoară activitatea în România, de la A&D Pharma la Vodafone România.",
+  "category": "economy",
+  "source": "https://ro.wikipedia.org/wiki/Listă_de_companii_din_România",
+  "source_url": "https://ro.wikipedia.org/wiki/Listă_de_companii_din_România",
+  "updated": "2026-12",
+  "record_count": 97,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "A&D Pharma"
+    },
+    {
+      "name": "AC HELCOR"
+    },
+    {
+      "name": "Altex"
+    },
+    {
+      "name": "Allview"
+    },
+    {
+      "name": "Alro Slatina"
+    },
+    {
+      "name": "Antibiotice"
+    },
+    {
+      "name": "Arctic"
+    },
+    {
+      "name": "Ardaf"
+    },
+    {
+      "name": "Armătura"
+    },
+    {
+      "name": "ARO"
+    },
+    {
+      "name": "Astral"
+    },
+    {
+      "name": "Automobile Craiova"
+    },
+    {
+      "name": "Azur Timișoara"
+    },
+    {
+      "name": "Banca Transilvania"
+    },
+    {
+      "name": "Banatim"
+    },
+    {
+      "name": "Bega Tehnomet"
+    },
+    {
+      "name": "BILKA Steel"
+    },
+    {
+      "name": "Biofarm"
+    },
+    {
+      "name": "Brinel"
+    },
+    {
+      "name": "Carpatair"
+    },
+    {
+      "name": "Certinvest"
+    },
+    {
+      "name": "CFR"
+    },
+    {
+      "name": "Chimcomplex"
+    },
+    {
+      "name": "Comtim"
+    },
+    {
+      "name": "Dacia"
+    },
+    {
+      "name": "Dedeman"
+    },
+    {
+      "name": "Demark Construct"
+    },
+    {
+      "name": "DIGI"
+    },
+    {
+      "name": "Dorna"
+    },
+    {
+      "name": "Dunca Expediții"
+    },
+    {
+      "name": "EuroGSM"
+    },
+    {
+      "name": "ELBA"
+    },
+    {
+      "name": "ETA2U"
+    },
+    {
+      "name": "Emag"
+    },
+    {
+      "name": "Erbașu"
+    },
+    {
+      "name": "Fan Courier"
+    },
+    {
+      "name": "Farmec"
+    },
+    {
+      "name": "Fabrica de bere Timișoreana"
+    },
+    {
+      "name": "Flamingo (companie)"
+    },
+    {
+      "name": "GoodMills"
+    },
+    {
+      "name": "Guban"
+    },
+    {
+      "name": "GreenForest"
+    },
+    {
+      "name": "Hidroelectrica"
+    },
+    {
+      "name": "Holcim"
+    },
+    {
+      "name": "Intend"
+    },
+    {
+      "name": "IRUM"
+    },
+    {
+      "name": "Izometal Confort"
+    },
+    {
+      "name": "Jolidon"
+    },
+    {
+      "name": "Kandia-Excelent"
+    },
+    {
+      "name": "La Fântâna"
+    },
+    {
+      "name": "La Fourmi"
+    },
+    {
+      "name": "Lasting"
+    },
+    {
+      "name": "Lipoplast"
+    },
+    {
+      "name": "Media Galaxy"
+    },
+    {
+      "name": "Mobexpert"
+    },
+    {
+      "name": "Moda Tim"
+    },
+    {
+      "name": "Mondex"
+    },
+    {
+      "name": "Napolact"
+    },
+    {
+      "name": "Neptun Câmpina"
+    },
+    {
+      "name": "Nivea Brașov"
+    },
+    {
+      "name": "Nuclearelectrica"
+    },
+    {
+      "name": "Orange România"
+    },
+    {
+      "name": "Omniasig"
+    },
+    {
+      "name": "Petrom"
+    },
+    {
+      "name": "Pan Group"
+    },
+    {
+      "name": "Pasmatex"
+    },
+    {
+      "name": "Pro TV"
+    },
+    {
+      "name": "RAMIRA Baia Mare"
+    },
+    {
+      "name": "Roman S.A. (Autocamioane Brașov)"
+    },
+    {
+      "name": "Romaqua Group"
+    },
+    {
+      "name": "Rompetrol Rafinare"
+    },
+    {
+      "name": "Rus Savitar"
+    },
+    {
+      "name": "Romgaz"
+    },
+    {
+      "name": "Romsoft"
+    },
+    {
+      "name": "Romstal"
+    },
+    {
+      "name": "Sanex"
+    },
+    {
+      "name": "Sensiblu"
+    },
+    {
+      "name": "Silcotub"
+    },
+    {
+      "name": "Spumotim"
+    },
+    {
+      "name": "SIF1- Banat-Crișana"
+    },
+    {
+      "name": "SIF2- Moldova"
+    },
+    {
+      "name": "SIF3- Transilvania"
+    },
+    {
+      "name": "SIF4- Muntenia"
+    },
+    {
+      "name": "SIF5- Oltenia"
+    },
+    {
+      "name": "Tehnoton"
+    },
+    {
+      "name": "Tehnostrade"
+    },
+    {
+      "name": "Terapia"
+    },
+    {
+      "name": "Teraplast"
+    },
+    {
+      "name": "Transavia"
+    },
+    {
+      "name": "Transgaz"
+    },
+    {
+      "name": "Tricotaje Someșul"
+    },
+    {
+      "name": "Țiriac Holdings"
+    },
+    {
+      "name": "Ursus"
+    },
+    {
+      "name": "Uzina Tractorul Brașov"
+    },
+    {
+      "name": "Uzinele Mecanice Timișoara"
+    },
+    {
+      "name": "Uzinele Textile Timișoara"
+    },
+    {
+      "name": "Vodafone România"
+    }
+  ],
+  "meta": {
+    "title": "Companii din România (listă alfabetică) - Free Download",
+    "description": "Listă alfabetică de companii care își desfășoară activitatea în România, de la A&D Pharma la Vodafone România. Contains 97 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Companii din România (listă alfabetică) | ListBase",
+    "seo_description": "Download Companii din România (listă alfabetică) — 97 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 97 records / 1 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ro.wikipedia.org/wiki/Listă_de_companii_din_România"
+    ]
+  }
+}

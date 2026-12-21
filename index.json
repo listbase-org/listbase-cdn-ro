@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-20T02:17:29.576Z",
-  "total_datasets": 600,
-  "total_records": 174589,
+  "generated": "2026-12-21T02:17:48.027Z",
+  "total_datasets": 601,
+  "total_records": 174686,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "education",
@@ -715,6 +715,28 @@
         "xlsx": {
           "name": "ro-cei-mai-bogati-romani-2024_RO.xlsx",
           "size": 7354
+        }
+      }
+    },
+    {
+      "id": "ro-companii",
+      "name": "Companii din România (listă alfabetică)",
+      "category": "economy",
+      "record_count": 97,
+      "columns": [
+        "name"
+      ],
+      "source": "https://ro.wikipedia.org/wiki/Listă_de_companii_din_România",
+      "updated": "2026-12",
+      "size": 5290,
+      "files": {
+        "csv": {
+          "name": "ro-companii_RO.csv",
+          "size": 1332
+        },
+        "xlsx": {
+          "name": "ro-companii_RO.xlsx",
+          "size": 8197
         }
       }
     },
