@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-22T02:16:18.984Z",
-  "total_datasets": 604,
-  "total_records": 175106,
+  "generated": "2026-12-22T02:16:22.706Z",
+  "total_datasets": 605,
+  "total_records": 175233,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "reference",
@@ -8163,6 +8163,30 @@
         "xlsx": {
           "name": "ro-ministri-apararii-nationale_RO.xlsx",
           "size": 13545
+        }
+      }
+    },
+    {
+      "id": "ro-ministri-de-externe",
+      "name": "Miniștrii de externe ai României (1859–prezent)",
+      "category": "politics",
+      "record_count": 127,
+      "columns": [
+        "period",
+        "minister",
+        "term"
+      ],
+      "source": "https://ro.wikipedia.org/wiki/Lista_miniștrilor_români_de_externe",
+      "updated": "2026-12",
+      "size": 20910,
+      "files": {
+        "csv": {
+          "name": "ro-ministri-de-externe_RO.csv",
+          "size": 11333
+        },
+        "xlsx": {
+          "name": "ro-ministri-de-externe_RO.xlsx",
+          "size": 10924
         }
       }
     },
