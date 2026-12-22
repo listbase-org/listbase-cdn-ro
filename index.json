@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-21T02:18:06.764Z",
-  "total_datasets": 603,
-  "total_records": 175031,
+  "generated": "2026-12-22T02:16:18.984Z",
+  "total_datasets": 604,
+  "total_records": 175106,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "tech",
@@ -15816,6 +15816,33 @@
         "xlsx": {
           "name": "ro-cupa-romaniei-handbal-masculin-castigatoare_RO.xlsx",
           "size": 8097
+        }
+      }
+    },
+    {
+      "id": "ro-federatii-sportive",
+      "name": "Federațiile sportive naționale din România",
+      "category": "sports",
+      "record_count": 75,
+      "columns": [
+        "federation",
+        "sections",
+        "athletes",
+        "coaches",
+        "instructors",
+        "referees"
+      ],
+      "source": "https://ro.wikipedia.org/wiki/Lista_federațiilor_sportive_din_România",
+      "updated": "2026-12",
+      "size": 16360,
+      "files": {
+        "csv": {
+          "name": "ro-federatii-sportive_RO.csv",
+          "size": 4818
+        },
+        "xlsx": {
+          "name": "ro-federatii-sportive_RO.xlsx",
+          "size": 10190
         }
       }
     },

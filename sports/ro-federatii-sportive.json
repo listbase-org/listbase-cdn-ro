@@ -1,0 +1,656 @@
+{
+  "id": "ro-federatii-sportive",
+  "name": "Federațiile sportive naționale din România",
+  "title": "Federațiile sportive naționale din România",
+  "description": "Lista federațiilor sportive naționale din România, cu numărul de secții, sportivi, antrenori, instructori și arbitri.",
+  "category": "sports",
+  "source": "https://ro.wikipedia.org/wiki/Lista_federațiilor_sportive_din_România",
+  "source_url": "https://ro.wikipedia.org/wiki/Lista_federațiilor_sportive_din_România",
+  "updated": "2026-12",
+  "record_count": 75,
+  "columns": [
+    {
+      "key": "federation",
+      "label": "Federation",
+      "type": "string"
+    },
+    {
+      "key": "sections",
+      "label": "Sections",
+      "type": "number"
+    },
+    {
+      "key": "athletes",
+      "label": "Athletes",
+      "type": "number"
+    },
+    {
+      "key": "coaches",
+      "label": "Coaches",
+      "type": "number"
+    },
+    {
+      "key": "instructors",
+      "label": "Instructors",
+      "type": "number"
+    },
+    {
+      "key": "referees",
+      "label": "Referees",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "federation": "Federația Aeronautică Română",
+      "sections": "16",
+      "athletes": "617",
+      "coaches": "58",
+      "instructors": "251",
+      "referees": "84"
+    },
+    {
+      "federation": "Federația Română de Aikido",
+      "sections": "18",
+      "athletes": "1.037",
+      "coaches": "19",
+      "instructors": "34",
+      "referees": "19"
+    },
+    {
+      "federation": "Federația Română de Alpinism și Escaladă",
+      "sections": "29",
+      "athletes": "410",
+      "coaches": "11",
+      "instructors": "20",
+      "referees": "7"
+    },
+    {
+      "federation": "Federația Română de Arte Marțiale",
+      "sections": "145",
+      "athletes": "3.153",
+      "coaches": "95",
+      "instructors": "87",
+      "referees": "197"
+    },
+    {
+      "federation": "Federația Română de Arte Marțiale de Contact",
+      "sections": "73",
+      "athletes": "970",
+      "coaches": "41",
+      "instructors": "32",
+      "referees": "45"
+    },
+    {
+      "federation": "Federația Română de Atletism",
+      "sections": "230",
+      "athletes": "7.377",
+      "coaches": "578",
+      "instructors": "19",
+      "referees": "365"
+    },
+    {
+      "federation": "Federația Română de Automobilism Sportiv",
+      "sections": "141",
+      "athletes": "1.384",
+      "coaches": "-",
+      "instructors": "-",
+      "referees": "332"
+    },
+    {
+      "federation": "Federația Română de Badminton",
+      "sections": "40",
+      "athletes": "705",
+      "coaches": "32",
+      "instructors": "21",
+      "referees": "42"
+    },
+    {
+      "federation": "Federația Română de Baschet",
+      "sections": "272",
+      "athletes": "32.890",
+      "coaches": "540",
+      "instructors": "-",
+      "referees": "132"
+    },
+    {
+      "federation": "Federația Română de Baseball și Softball",
+      "sections": "27",
+      "athletes": "487",
+      "coaches": "32",
+      "instructors": "-",
+      "referees": "36"
+    },
+    {
+      "federation": "Federația Română de Bob și Sanie",
+      "sections": "28",
+      "athletes": "704",
+      "coaches": "28",
+      "instructors": "2",
+      "referees": "73"
+    },
+    {
+      "federation": "Federația Română de Bowling",
+      "sections": "18",
+      "athletes": "253",
+      "coaches": "-",
+      "instructors": "1",
+      "referees": "-"
+    },
+    {
+      "federation": "Federația Română de Box",
+      "sections": "194",
+      "athletes": "1.056",
+      "coaches": "137",
+      "instructors": "53",
+      "referees": "134"
+    },
+    {
+      "federation": "Federația Română de Bridge",
+      "sections": "26",
+      "athletes": "640",
+      "coaches": "21",
+      "instructors": "32",
+      "referees": "38"
+    },
+    {
+      "federation": "Federația Română de Canotaj",
+      "sections": "34",
+      "athletes": "753",
+      "coaches": "56",
+      "instructors": "-",
+      "referees": "59"
+    },
+    {
+      "federation": "Federația Română de Chanbara",
+      "sections": "27",
+      "athletes": "496",
+      "coaches": "266",
+      "instructors": "7",
+      "referees": "18"
+    },
+    {
+      "federation": "Federația Română de Ciclism",
+      "sections": "59",
+      "athletes": "534",
+      "coaches": "37",
+      "instructors": "5",
+      "referees": "89"
+    },
+    {
+      "federation": "Federația Română de Cricket",
+      "sections": "15",
+      "athletes": "365",
+      "coaches": "-",
+      "instructors": "-",
+      "referees": "9"
+    },
+    {
+      "federation": "Federația Română de Culturism și Fitness",
+      "sections": "73",
+      "athletes": "558",
+      "coaches": "16",
+      "instructors": "-",
+      "referees": "16"
+    },
+    {
+      "federation": "Federația Română de Dans Sportiv",
+      "sections": "213",
+      "athletes": "16.738",
+      "coaches": "186",
+      "instructors": "30",
+      "referees": "167"
+    },
+    {
+      "federation": "Federația Română de Darts",
+      "sections": "15",
+      "athletes": "131",
+      "coaches": "-",
+      "instructors": "-",
+      "referees": "-"
+    },
+    {
+      "federation": "Federația Ecvestră Română",
+      "sections": "49",
+      "athletes": "480",
+      "coaches": "42",
+      "instructors": "6",
+      "referees": "-"
+    },
+    {
+      "federation": "Federația Română de Fotbal",
+      "sections": "2.952",
+      "athletes": "127.997",
+      "coaches": "3.143",
+      "instructors": "1.969",
+      "referees": "4.405"
+    },
+    {
+      "federation": "Federația Română de Fotbal Tenis CAJ",
+      "sections": "34",
+      "athletes": "598",
+      "coaches": "14",
+      "instructors": "33",
+      "referees": "-"
+    },
+    {
+      "federation": "Federația Română de Gimnastică",
+      "sections": "48",
+      "athletes": "878",
+      "coaches": "166",
+      "instructors": "10",
+      "referees": "63"
+    },
+    {
+      "federation": "Federația Română de Gimnastică Ritmică",
+      "sections": "26",
+      "athletes": "464",
+      "coaches": "34",
+      "instructors": "5",
+      "referees": "23"
+    },
+    {
+      "federation": "Federația Română de Golf",
+      "sections": "8",
+      "athletes": "113",
+      "coaches": "-",
+      "instructors": "10",
+      "referees": "8"
+    },
+    {
+      "federation": "Federația Română de Haltere",
+      "sections": "35",
+      "athletes": "613",
+      "coaches": "47",
+      "instructors": "2",
+      "referees": "26"
+    },
+    {
+      "federation": "Federația Română de Handbal",
+      "sections": "256",
+      "athletes": "7.998",
+      "coaches": "402",
+      "instructors": "-",
+      "referees": "-"
+    },
+    {
+      "federation": "Federația Română de Hochei pe Gheață",
+      "sections": "68",
+      "athletes": "2.020",
+      "coaches": "55",
+      "instructors": "-",
+      "referees": "33"
+    },
+    {
+      "federation": "Federația Română de Hochei pe Iarbă",
+      "sections": "9",
+      "athletes": "152",
+      "coaches": "9",
+      "instructors": "-",
+      "referees": "14"
+    },
+    {
+      "federation": "Federația Română de Judo",
+      "sections": "183",
+      "athletes": "3.897",
+      "coaches": "183",
+      "instructors": "45",
+      "referees": "87"
+    },
+    {
+      "federation": "Federația Română de Kaiac-Canoe",
+      "sections": "52",
+      "athletes": "1.425",
+      "coaches": "64",
+      "instructors": "2",
+      "referees": "1"
+    },
+    {
+      "federation": "Federația Română de Karate",
+      "sections": "190",
+      "athletes": "9.983",
+      "coaches": "199",
+      "instructors": "90",
+      "referees": "113"
+    },
+    {
+      "federation": "Federația Română de Karate Kyokushin",
+      "sections": "39",
+      "athletes": "756",
+      "coaches": "17",
+      "instructors": "29",
+      "referees": "26"
+    },
+    {
+      "federation": "Federația Română de Karate Tradițional",
+      "sections": "74",
+      "athletes": "1.212",
+      "coaches": "47",
+      "instructors": "57",
+      "referees": "39"
+    },
+    {
+      "federation": "Federația Română de Karate WUKF",
+      "sections": "116",
+      "athletes": "6.119",
+      "coaches": "102",
+      "instructors": "219",
+      "referees": "86"
+    },
+    {
+      "federation": "Federația Română de Karate Kempo",
+      "sections": "144",
+      "athletes": "5.260",
+      "coaches": "132",
+      "instructors": "67",
+      "referees": "59"
+    },
+    {
+      "federation": "Federația Română de Karting",
+      "sections": "23",
+      "athletes": "188",
+      "coaches": "4",
+      "instructors": "46",
+      "referees": "82"
+    },
+    {
+      "federation": "Federația Română de Lupte",
+      "sections": "186",
+      "athletes": "3.508",
+      "coaches": "207",
+      "instructors": "5",
+      "referees": "59"
+    },
+    {
+      "federation": "Federația de Minifotbal din România",
+      "sections": "-",
+      "athletes": "-",
+      "coaches": "-",
+      "instructors": "-",
+      "referees": "-"
+    },
+    {
+      "federation": "Federația Română de Modelism",
+      "sections": "49",
+      "athletes": "862",
+      "coaches": "44",
+      "instructors": "17",
+      "referees": "188"
+    },
+    {
+      "federation": "Federația Română de Motociclism",
+      "sections": "93",
+      "athletes": "2.052",
+      "coaches": "12",
+      "instructors": "2",
+      "referees": "95"
+    },
+    {
+      "federation": "Federația Română de Natație și Pentatlon Modern",
+      "sections": "146",
+      "athletes": "4.014",
+      "coaches": "182",
+      "instructors": "57",
+      "referees": "229"
+    },
+    {
+      "federation": "Federația Română de Oină",
+      "sections": "36",
+      "athletes": "1.433",
+      "coaches": "35",
+      "instructors": "43",
+      "referees": "22"
+    },
+    {
+      "federation": "Federația Română de Orientare",
+      "sections": "46",
+      "athletes": "314",
+      "coaches": "32",
+      "instructors": "24",
+      "referees": "110"
+    },
+    {
+      "federation": "Federația Română de Pescuit Sportiv",
+      "sections": "-",
+      "athletes": "-",
+      "coaches": "-",
+      "instructors": "-",
+      "referees": "-"
+    },
+    {
+      "federation": "Federația Română de Pangration Athlima",
+      "sections": "16",
+      "athletes": "228",
+      "coaches": "-",
+      "instructors": "-",
+      "referees": "10"
+    },
+    {
+      "federation": "Federația Română de Patinaj",
+      "sections": "39",
+      "athletes": "274",
+      "coaches": "23",
+      "instructors": "27",
+      "referees": "-"
+    },
+    {
+      "federation": "Federația Română de Polo",
+      "sections": "41",
+      "athletes": "887",
+      "coaches": "66",
+      "instructors": "2",
+      "referees": "93"
+    },
+    {
+      "federation": "Federația Română de Popice",
+      "sections": "23",
+      "athletes": "338",
+      "coaches": "8",
+      "instructors": "7",
+      "referees": "16"
+    },
+    {
+      "federation": "Federația Română de Powerlifting",
+      "sections": "35",
+      "athletes": "786",
+      "coaches": "7",
+      "instructors": "21",
+      "referees": "14"
+    },
+    {
+      "federation": "Federația Română de Radioamatorism",
+      "sections": "51",
+      "athletes": "1.212",
+      "coaches": "31",
+      "instructors": "5",
+      "referees": "85"
+    },
+    {
+      "federation": "Federația Română de Rugby",
+      "sections": "103",
+      "athletes": "3.123",
+      "coaches": "101",
+      "instructors": "252",
+      "referees": "96"
+    },
+    {
+      "federation": "Federația Română de Sambo",
+      "sections": "41",
+      "athletes": "736",
+      "coaches": "16",
+      "instructors": "11",
+      "referees": "10"
+    },
+    {
+      "federation": "Federația Română de Schi Biatlon",
+      "sections": "67",
+      "athletes": "2.308",
+      "coaches": "107",
+      "instructors": "-",
+      "referees": "169"
+    },
+    {
+      "federation": "Federația Română de Scrabble",
+      "sections": "22",
+      "athletes": "419",
+      "coaches": "4",
+      "instructors": "-",
+      "referees": "6"
+    },
+    {
+      "federation": "Federația Română de Scrimă",
+      "sections": "68",
+      "athletes": "1.621",
+      "coaches": "83",
+      "instructors": "25",
+      "referees": "38"
+    },
+    {
+      "federation": "Federația Română de Snooker",
+      "sections": "11",
+      "athletes": "272",
+      "coaches": "4",
+      "instructors": "-",
+      "referees": "4"
+    },
+    {
+      "federation": "Federația Română de Squash",
+      "sections": "16",
+      "athletes": "687",
+      "coaches": "26",
+      "instructors": "16",
+      "referees": "34"
+    },
+    {
+      "federation": "Federația Română de Șah",
+      "sections": "241",
+      "athletes": "18.341",
+      "coaches": "181",
+      "instructors": "229",
+      "referees": "170"
+    },
+    {
+      "federation": "Federația Română Sportul Pentru Toți",
+      "sections": "42",
+      "athletes": "-",
+      "coaches": "-",
+      "instructors": "1.813",
+      "referees": "-"
+    },
+    {
+      "federation": "Federația Română de Table/Backgammon",
+      "sections": "-",
+      "athletes": "-",
+      "coaches": "-",
+      "instructors": "-",
+      "referees": "-"
+    },
+    {
+      "federation": "Federația Română de Tawkwondo ITF",
+      "sections": "27",
+      "athletes": "2.958",
+      "coaches": "26",
+      "instructors": "61",
+      "referees": "57"
+    },
+    {
+      "federation": "Federația Română de Tawkwondo WT",
+      "sections": "49",
+      "athletes": "4.764",
+      "coaches": "47",
+      "instructors": "70",
+      "referees": "76"
+    },
+    {
+      "federation": "Federația Română de Tenis",
+      "sections": "386",
+      "athletes": "3.386",
+      "coaches": "-",
+      "instructors": "-",
+      "referees": "-"
+    },
+    {
+      "federation": "Federația Română de Tenis de Masă",
+      "sections": "113",
+      "athletes": "1.009",
+      "coaches": "84",
+      "instructors": "3",
+      "referees": "211"
+    },
+    {
+      "federation": "Federația Română de Tir cu Arcul",
+      "sections": "40",
+      "athletes": "610",
+      "coaches": "20",
+      "instructors": "28",
+      "referees": "39"
+    },
+    {
+      "federation": "Federația Română de Tir Sportiv",
+      "sections": "70",
+      "athletes": "1.267",
+      "coaches": "57",
+      "instructors": "5",
+      "referees": "41"
+    },
+    {
+      "federation": "Federația Română de Triatlon",
+      "sections": "-",
+      "athletes": "-",
+      "coaches": "-",
+      "instructors": "-",
+      "referees": "-"
+    },
+    {
+      "federation": "Federația Română de Volei",
+      "sections": "180",
+      "athletes": "3.651",
+      "coaches": "209",
+      "instructors": "-",
+      "referees": "168"
+    },
+    {
+      "federation": "Federația Română de Vovinam Viet-Vo-Dao",
+      "sections": "8",
+      "athletes": "171",
+      "coaches": "4",
+      "instructors": "7",
+      "referees": "19"
+    },
+    {
+      "federation": "Federația Română de Wushu Kungfu",
+      "sections": "29",
+      "athletes": "702",
+      "coaches": "27",
+      "instructors": "19",
+      "referees": "41"
+    },
+    {
+      "federation": "Federația Română de Yachting",
+      "sections": "23",
+      "athletes": "799",
+      "coaches": "13",
+      "instructors": "8",
+      "referees": "19"
+    },
+    {
+      "federation": "Comitetul Național Paralimpic",
+      "sections": "29",
+      "athletes": "385",
+      "coaches": "14",
+      "instructors": "-",
+      "referees": "-"
+    }
+  ],
+  "meta": {
+    "title": "Federațiile sportive naționale din România - Free Download",
+    "description": "Lista federațiilor sportive naționale din România, cu numărul de secții, sportivi, antrenori, instructori și arbitri. Contains 75 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Federațiile sportive naționale din România | ListBase",
+    "seo_description": "Download Federațiile sportive naționale din România — 75 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 75 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ro.wikipedia.org/wiki/Lista_federațiilor_sportive_din_România"
+    ]
+  }
+}
