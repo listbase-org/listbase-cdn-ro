@@ -1,0 +1,364 @@
+{
+  "id": "ro-filme-cu-distinctii-internationale",
+  "name": "Filme românești cu distincții internaționale",
+  "title": "Filme românești cu distincții internaționale",
+  "description": "Filme românești premiate sau distinse la festivaluri și gale internaționale: film, regizor, distincție și an.",
+  "category": "entertainment",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 53,
+  "columns": [
+    {
+      "key": "Film",
+      "label": "Film",
+      "type": "string"
+    },
+    {
+      "key": "Regizor",
+      "label": "Regizor",
+      "type": "string"
+    },
+    {
+      "key": "Distincție",
+      "label": "DistincțIe",
+      "type": "string"
+    },
+    {
+      "key": "An",
+      "label": "An",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "Film": "Țara Moților",
+      "Regizor": "Paul Călinescu",
+      "Distincție": "Câștigător : Premiul filmului documentar la Festivalul de film de la Veneția",
+      "An": "1939"
+    },
+    {
+      "Film": "România în lupta contra bolșevismului",
+      "Regizor": "Paul Călinescu",
+      "Distincție": "Câștigător: Premiul filmului documentar la Festivalul de film de la Veneția",
+      "An": "1941"
+    },
+    {
+      "Film": "Odessa în flăcări",
+      "Regizor": "Carmine Gallone",
+      "Distincție": "Câștigător : Trofeul Bienal al Festivalului de film de la Veneția",
+      "An": "1942"
+    },
+    {
+      "Film": "Scurtă istorie",
+      "Regizor": "Ion Popescu-Gopo",
+      "Distincție": "Câștigător : Palme d’Or pentru film de scurt-metraj, Festivalul de la Cannes",
+      "An": "1957"
+    },
+    {
+      "Film": "La moara cu noroc",
+      "Regizor": "Victor Iliu",
+      "Distincție": "Nominalizat : Palme d’Or, Festivalul de la Cannes",
+      "An": "1957"
+    },
+    {
+      "Film": "Telegrame",
+      "Regizor": "Aurel Miheleș Gheorghe Naghi",
+      "Distincție": "Nominalizat : Palme d’Or, Festivalul de la Cannes",
+      "An": "1959"
+    },
+    {
+      "Film": "S-a furat o bombă",
+      "Regizor": "Ion Popescu-Gopo",
+      "Distincție": "Nominalizat : Palme d’Or, Festivalul de la Cannes",
+      "An": "1962"
+    },
+    {
+      "Film": "Pădurea spânzuraților",
+      "Regizor": "Liviu Ciulei",
+      "Distincție": "Câștigător : Premiul pentru cea mai bună regie, Festivalul de la Cannes",
+      "An": "1965"
+    },
+    {
+      "Film": "De-aș fi... Harap Alb",
+      "Regizor": "Ion Popescu-Gopo",
+      "Distincție": "Câștigător : Premiul pentru cea mai bună regie, Festivalul Internațional de Film de la Moscova",
+      "An": "1965"
+    },
+    {
+      "Film": "Răscoala",
+      "Regizor": "Mircea Mureșan",
+      "Distincție": "Câștigător : Premiul pentru cel mai bun debut, Festivalul de la Cannes",
+      "An": "1966"
+    },
+    {
+      "Film": "Dacii",
+      "Regizor": "Sergiu Nicolaescu",
+      "Distincție": "Câștigător : premiul III la Festivalul filmului muncitoresc de la Praga (1968)",
+      "An": "1967"
+    },
+    {
+      "Film": "Cîntecele Renașterii",
+      "Regizor": "Mirel Ilieșiu",
+      "Distincție": "Câștigător : Palme d’Or pentru film de scurt-metraj, Festivalul de la Cannes",
+      "An": "1969"
+    },
+    {
+      "Film": "Tinerețe fără bătrânețe",
+      "Regizor": "Elisabeta Bostan",
+      "Distincție": "Câștigător : Moscova - Premiul special al juriului Câștigător : Teheran - Placheta de aur Câștigător : Ciudad de La Plata - Medalia de aur pentru cel mai bun film",
+      "An": "1969"
+    },
+    {
+      "Film": "Mihai Viteazul",
+      "Regizor": "Sergiu Nicolaescu",
+      "Distincție": "Câștigător : Premiul pentru cel mai bun film istoric la Festivalul Internațional C.I.D.A.L.C. al filmului istoric de la Beaume (1974)",
+      "An": "1971"
+    },
+    {
+      "Film": "Printre colinele verzi",
+      "Regizor": "Nicolae Breban",
+      "Distincție": "Nominalizat : Palme d’Or, Festivalul de la Cannes",
+      "An": "1971"
+    },
+    {
+      "Film": "Comedie fantastică",
+      "Regizor": "Ion Popescu-Gopo",
+      "Distincție": "Nominalizat : Ursul de Aur, Festivalul Internațional de Film de la Berlin",
+      "An": "1975"
+    },
+    {
+      "Film": "Bătrînețea",
+      "Regizor": "Cornel Diaconu",
+      "Distincție": "Câștigător : Marele Premiu, Festivalul de Filme Documentare și de Scurt-Metraj de la Bilbao",
+      "An": "1983"
+    },
+    {
+      "Film": "Pas în doi",
+      "Regizor": "Dan Pița",
+      "Distincție": "Câștigător : Silberner Bär, Festivalul de la Berlin",
+      "An": "1985"
+    },
+    {
+      "Film": "La capătul liniei",
+      "Regizor": "Dinu Tănase",
+      "Distincție": "Nominalizat : Pardo d'Oro, Festivalul de la Locarno",
+      "An": "1990"
+    },
+    {
+      "Film": "Hotel de lux",
+      "Regizor": "Dan Pița",
+      "Distincție": "Câștigător : Leone d’Argento, Festivalul de la Veneția",
+      "An": "1992"
+    },
+    {
+      "Film": "Patul conjugal",
+      "Regizor": "Mircea Daneliuc",
+      "Distincție": "Nominalizat : Goldener Bär, Festivalul de la Berlin",
+      "An": "1993"
+    },
+    {
+      "Film": "O vară de neuitat",
+      "Regizor": "Lucian Pintilie",
+      "Distincție": "Nominalizat : Palme d’Or, Festivalul de la Cannes",
+      "An": "1994"
+    },
+    {
+      "Film": "Senatorul melcilor",
+      "Regizor": "Mircea Daneliuc",
+      "Distincție": "Nominalizat : Palme d’Or, Festivalul de la Cannes",
+      "An": "1995"
+    },
+    {
+      "Film": "Prea târziu",
+      "Regizor": "Lucian Pintilie",
+      "Distincție": "Nominalizat : Palme d’Or, Festivalul de la Cannes",
+      "An": "1996"
+    },
+    {
+      "Film": "Terminus Paradis",
+      "Regizor": "Lucian Pintilie",
+      "Distincție": "Câștigător : Premiul Special al Juriului, Festivalul de la Veneția",
+      "An": "1998"
+    },
+    {
+      "Film": "Dolce far niente",
+      "Regizor": "Nae Caranfil",
+      "Distincție": "Nominalizat : Crystal Globe, Festivalul de la Karlovy Vary",
+      "An": "1998"
+    },
+    {
+      "Film": "După-amiaza unui torționar",
+      "Regizor": "Lucian Pintilie",
+      "Distincție": "Nominalizat : Leone d'Oro, Festivalul de la Veneția",
+      "An": "2001"
+    },
+    {
+      "Film": "Marfa și banii",
+      "Regizor": "Cristi Puiu",
+      "Distincție": "Câștigător : Premiul FIPRESCI, Festivalul de la Thessaloniki",
+      "An": "2001"
+    },
+    {
+      "Film": "Occident",
+      "Regizor": "Cristian Mungiu",
+      "Distincție": "Câștigător : Premiul Publicului, Festivalul de la Thessaloniki; Marele Premiu al Festivalului Internațional al Primului Film , în 2003",
+      "An": "2002"
+    },
+    {
+      "Film": "Binecuvântată fii, închisoare",
+      "Regizor": "Nicolae Mărgineanu",
+      "Distincție": "Câștigător : premiul pentru cea mai bună contribuție artistică, Festivalul de la Montréal",
+      "An": "2003"
+    },
+    {
+      "Film": "Trafic",
+      "Regizor": "Cătălin Mitulescu",
+      "Distincție": "Câștigător : Palme d’Or pentru film de scurt-metraj, Festivalul de la Cannes",
+      "An": "2004"
+    },
+    {
+      "Film": "Un cartuș de Kent și un pachet de cafea",
+      "Regizor": "Cristi Puiu",
+      "Distincție": "Câștigător : Goldener Bär pentru film de scurt-metraj, Festivalul de la Berlin Câștigător : Premiul UIP pentru fim de scurt-metraj, Festivalul de la Berlin",
+      "An": "2004"
+    },
+    {
+      "Film": "Poveste la scara 'C'",
+      "Regizor": "Cristian Nemescu",
+      "Distincție": "Nominalizat : Cel mai bun scurt-metraj, European Film Awards",
+      "An": "2004"
+    },
+    {
+      "Film": "Moartea domnului Lăzărescu",
+      "Regizor": "Cristi Puiu",
+      "Distincție": "Câștigător : “Un Certain Regard”, Festivalul de la Cannes Câștigător : Silver Hugo, Festivalul de la Chicago Câștigător : Le Bayard d’Or pentru cel mai bun film francofon, Festivalul de la Namur Câștigător : Mențiune Specială pentru cel mai bun film, Festivalul de la Namur Nominalizat : Cea mai bună regie, European Film Awards Nominalizat : Cel mai bun scenariu, European Film Awards",
+      "An": "2005"
+    },
+    {
+      "Film": "A fost sau n-a fost?",
+      "Regizor": "Corneliu Porumboiu",
+      "Distincție": "Câștigător : “Caméra d’or”, Festivalul de la Cannes Nominalizat : Cel mai bun scenariu, European Film Awards",
+      "An": "2006"
+    },
+    {
+      "Film": "California Dreamin'",
+      "Regizor": "Cristian Nemescu",
+      "Distincție": "Câștigător : “Un Certain Regard”, Festivalul de la Cannes",
+      "An": "2007"
+    },
+    {
+      "Film": "4 luni, 3 săptămâni și 2 zile",
+      "Regizor": "Cristian Mungiu",
+      "Distincție": "Câștigător : “Palme d’or”, Festivalul de la Cannes Câștigător : Premiul FIPRESCI, Festivalul de la Cannes Câștigător : Premiul pentru cel mai bun film, European Film Awards Câștigător : Premiul pentru cea mai bună regie, European Film Awards Câștigător : Premiul FIPRESCI, Festivalul de la San Sebastián Nominalizat : Cel mai bun scenariu, European Film Awards Nominalizat : Golden Globe",
+      "An": "2007"
+    },
+    {
+      "Film": "O zi bună de plajă",
+      "Regizor": "Bogdan Mustață",
+      "Distincție": "Câștigător : Goldener Bär pentru film de scurt-metraj, Festivalul de la Berlin",
+      "An": "2008"
+    },
+    {
+      "Film": "Elevator",
+      "Regizor": "George Dorobanțu",
+      "Distincție": "Câștigător : Premiul pentru montaj, Uniunea Cineaștilor din România Câștigător : Tînără speranță, GOPO 2009 Câștigător : Audience Choice Award, Auburn Film Festival for Children and Youth Câștigător : Fresh Generation Award, Fresh Film Fest Karlovy Vary Câștigător : Premiul pentru debut în filmul românesc, Transilvania International Film Festival",
+      "An": "2008 2009"
+    },
+    {
+      "Film": "Polițist, adjectiv",
+      "Regizor": "Corneliu Porumboiu",
+      "Distincție": "Câștigător : Premiul FIPRESCI, Festivalul de la Cannes Câștigător : Premiul Juriului, secțiunea: Un Certain Regard , Festivalul de la Cannes Câștigător : Marele Premiu la Festivalul Internațional de Film Transilvania (TIFF) de la Cluj-Napoca",
+      "An": "2009"
+    },
+    {
+      "Film": "Medalia de onoare",
+      "Regizor": "Călin Peter Netzer",
+      "Distincție": "Câștigător : cinci premii la Festivalul Internațional de Film de la Salonic Câștigător : Premiul publicului și Premiul special pentru scenariu la Festivalul de Film de la Torino",
+      "An": "2009"
+    },
+    {
+      "Film": "Cealaltă Irina",
+      "Regizor": "Andrei Gruzsniczki",
+      "Distincție": "Câștigător : Premiul pentru cea mai bună regie - Atlas d'Argent - la Festivalul Internațional de Film de la Arras, Franța Câștigător : Marele Premiu și Premiul FIPRESCI la Festivalul de Film de la CinePécs Moveast",
+      "An": "2010"
+    },
+    {
+      "Film": "Eu când vreau să fluier, fluier",
+      "Regizor": "Florin Șerban",
+      "Distincție": "Câștigător : Marele Premiu al Juriului (Ursul de Argint), Festivalul de la Berlin Câștigător : Premiul Alfred Bauer, Festivalul de la Berlin",
+      "An": "2010"
+    },
+    {
+      "Film": "Portretul luptătorului la tinerețe",
+      "Regizor": "Constantin Popescu",
+      "Distincție": "Câștigător : Premiul pentru Regie, la Festivalul Internațional de Film de la Bratislava Câștigător : Premiul Publicului și Premiul pentru Imagine ( Liviu Marghidan ), la Festivalul Internațional al Filmului B-EST, București",
+      "An": "2010"
+    },
+    {
+      "Film": "Morgen",
+      "Regizor": "Marian Crișan",
+      "Distincție": "Câștigător : Premiul special al Juriului, Premiul Juriului Ecumenic, Premiul Don Quijote, Festivalul Internațional al Filmului de la Locarno",
+      "An": "2010"
+    },
+    {
+      "Film": "Din dragoste cu cele mai bune intenții",
+      "Regizor": "Adrian Sitaru",
+      "Distincție": "Câștigător : Premiul pentru interpretare masculina (Bogdan Dumitrache), Festivalul Internațional al Filmului de la Locarno Câștigător : Premiul pentru Regie, Festivalul Internațional al Filmului de la Locarno",
+      "An": "2011"
+    },
+    {
+      "Film": "Superman, Spiderman sau Batman",
+      "Regizor": "Tudor Giurgiu",
+      "Distincție": "Câștigător : Premiul pentru cel mai bun scurtmetraj, European Film Awards Câștigător : Marele Premiu, Manhattan Short Film Festival",
+      "An": "2011"
+    },
+    {
+      "Film": "După dealuri",
+      "Regizor": "Cristian Mungiu",
+      "Distincție": "Câștigător : Cea mai bună interpretare feminină (Cosmina Stratan, Cristina Flutur), Festivalul de la Cannes Câștigător : Cel mai bun scenariu (Cristian Mungiu), Festivalul de la Cannes Câștigător : Premiul pentru cel mai bun film, Mar del Plata Film Festival",
+      "An": "2012"
+    },
+    {
+      "Film": "Poziția copilului",
+      "Regizor": "Călin Peter Netzer",
+      "Distincție": "Câștigător : Premiul FIPRESCI, Festivalul de la Berlin (Berlinale) Câștigător : Ursul de Aur pentru cel mai bun film, Festivalul de la Berlin (Berlinale)",
+      "An": "2013"
+    },
+    {
+      "Film": "Aferim!",
+      "Regizor": "Radu Jude",
+      "Distincție": "Câștigător : Ursul de Argint pentru cel mai bun film, Festivalul de la Berlin (Berlinale)",
+      "An": "2015"
+    },
+    {
+      "Film": "Nu mă atinge-mă",
+      "Regizor": "Adina Pintilie",
+      "Distincție": "Câștigător : Ursul de Aur pentru cel mai bun film, Festivalul de la Berlin (Berlinale)",
+      "An": "2018"
+    },
+    {
+      "Film": "Colectiv",
+      "Regizor": "Alexander Nanau",
+      "Distincție": "Câștigător : Cel mai bun film documentar, European Film Awards",
+      "An": "2020"
+    },
+    {
+      "Film": "Babardeală cu bucluc sau porno balamuc",
+      "Regizor": "Radu Jude",
+      "Distincție": "Câștigător : Ursul de Aur pentru cel mai bun film, Festivalul de la Berlin (Berlinale)",
+      "An": "2021"
+    }
+  ],
+  "meta": {
+    "title": "Filme românești cu distincții internaționale - Free Download",
+    "description": "Filme românești premiate sau distinse la festivaluri și gale internaționale: film, regizor, distincție și an. Contains 53 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Filme românești cu distincții internaționale | ListBase",
+    "seo_description": "Download Filme românești cu distincții internaționale — 53 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 53 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
