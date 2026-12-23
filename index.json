@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-23T02:25:10.363Z",
-  "total_datasets": 606,
-  "total_records": 175252,
+  "generated": "2026-12-23T02:25:19.751Z",
+  "total_datasets": 607,
+  "total_records": 175307,
   "categories": [
     {
       "id": "agriculture",
@@ -62,7 +62,7 @@
     },
     {
       "id": "politics",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "reference",
@@ -8450,6 +8450,30 @@
         "xlsx": {
           "name": "ro-primarii-iasiului_RO.xlsx",
           "size": 12467
+        }
+      }
+    },
+    {
+      "id": "ro-sefi-servicii-secrete",
+      "name": "Șefii serviciilor secrete din România",
+      "category": "politics",
+      "record_count": 55,
+      "columns": [
+        "Nume",
+        "Perioada în care a activat",
+        "Funcția și serviciul secret"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 13880,
+      "files": {
+        "csv": {
+          "name": "ro-sefi-servicii-secrete_RO.csv",
+          "size": 6695
+        },
+        "xlsx": {
+          "name": "ro-sefi-servicii-secrete_RO.xlsx",
+          "size": 9169
         }
       }
     },
