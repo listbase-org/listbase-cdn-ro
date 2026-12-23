@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-22T02:16:22.706Z",
-  "total_datasets": 605,
-  "total_records": 175233,
+  "generated": "2026-12-23T02:25:10.363Z",
+  "total_datasets": 606,
+  "total_records": 175252,
   "categories": [
     {
       "id": "agriculture",
@@ -30,7 +30,7 @@
     },
     {
       "id": "finance",
-      "dataset_count": 17
+      "dataset_count": 18
     },
     {
       "id": "food",
@@ -3329,6 +3329,36 @@
         "xlsx": {
           "name": "ro-iasi-banci_RO.xlsx",
           "size": 6952
+        }
+      }
+    },
+    {
+      "id": "ro-lista-bancilor-indicatori-financiari",
+      "name": "Băncile din România — indicatori financiari",
+      "category": "finance",
+      "record_count": 19,
+      "columns": [
+        "Bancă",
+        "Active (mil. lei)",
+        "Capital propriu (mil. lei)",
+        "Profit net (mil. lei)",
+        "Sucursale",
+        "ATM-uri",
+        "Nr. angajați",
+        "Capital social",
+        "Proprietar"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 8331,
+      "files": {
+        "csv": {
+          "name": "ro-lista-bancilor-indicatori-financiari_RO.csv",
+          "size": 1944
+        },
+        "xlsx": {
+          "name": "ro-lista-bancilor-indicatori-financiari_RO.xlsx",
+          "size": 8544
         }
       }
     },

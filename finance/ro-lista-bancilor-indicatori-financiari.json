@@ -1,0 +1,280 @@
+{
+  "id": "ro-lista-bancilor-indicatori-financiari",
+  "name": "Băncile din România — indicatori financiari",
+  "title": "Băncile din România — indicatori financiari",
+  "description": "Băncile care operează în România: active, capital propriu, profit net, sucursale, ATM-uri, număr de angajați, capital social și proprietar.",
+  "category": "finance",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 19,
+  "columns": [
+    {
+      "key": "Bancă",
+      "label": "Bancă",
+      "type": "string"
+    },
+    {
+      "key": "Active (mil. lei)",
+      "label": "Active (Mil. Lei)",
+      "type": "number"
+    },
+    {
+      "key": "Capital propriu (mil. lei)",
+      "label": "Capital Propriu (Mil. Lei)",
+      "type": "number"
+    },
+    {
+      "key": "Profit net (mil. lei)",
+      "label": "Profit Net (Mil. Lei)",
+      "type": "number"
+    },
+    {
+      "key": "Sucursale",
+      "label": "Sucursale",
+      "type": "number"
+    },
+    {
+      "key": "ATM-uri",
+      "label": "ATM Uri",
+      "type": "number"
+    },
+    {
+      "key": "Nr. angajați",
+      "label": "Nr. AngajațI",
+      "type": "number"
+    },
+    {
+      "key": "Capital social",
+      "label": "Capital Social",
+      "type": "string"
+    },
+    {
+      "key": "Proprietar",
+      "label": "Proprietar",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "Bancă": "BCR",
+      "Active (mil. lei)": "98.850",
+      "Capital propriu (mil. lei)": "11.054",
+      "Profit net (mil. lei)": "1.745",
+      "Sucursale": "321",
+      "ATM-uri": "1.700",
+      "Nr. angajați": "5.018",
+      "Capital social": "1.625.341.625",
+      "Proprietar": "EGB Ceps Holding GmbH"
+    },
+    {
+      "Bancă": "BRD",
+      "Active (mil. lei)": "71.522",
+      "Capital propriu (mil. lei)": "6.577",
+      "Profit net (mil. lei)": "1.285",
+      "Sucursale": "460",
+      "ATM-uri": "305",
+      "Nr. angajați": "5.833",
+      "Capital social": "696.901.518",
+      "Proprietar": "Société Générale"
+    },
+    {
+      "Bancă": "Banca Transilvania",
+      "Active (mil. lei)": "133.960",
+      "Capital propriu (mil. lei)": "7.958",
+      "Profit net (mil. lei)": "2.178",
+      "Sucursale": "513",
+      "ATM-uri": "2.137",
+      "Nr. angajați": "9.175",
+      "Capital social": "7.163.083.000",
+      "Proprietar": "Capital românesc (75,26%) Capital străin (24,74%)"
+    },
+    {
+      "Bancă": "Raiffeisen Bank",
+      "Active (mil. lei)": "62.598",
+      "Capital propriu (mil. lei)": "6.453",
+      "Profit net (mil. lei)": "1.256",
+      "Sucursale": "291",
+      "ATM-uri": "594",
+      "Nr. angajați": "4.930",
+      "Capital social": "1.200.000.000",
+      "Proprietar": "Raiffeisen SEE Region Holding GmbH"
+    },
+    {
+      "Bancă": "CEC Bank",
+      "Active (mil. lei)": "61.748",
+      "Capital propriu (mil. lei)": "3.893",
+      "Profit net (mil. lei)": "424",
+      "Sucursale": "1011",
+      "ATM-uri": "1.000",
+      "Nr. angajați": "6.584",
+      "Capital social": "2.499.746",
+      "Proprietar": "Ministerul Finanțelor Publice"
+    },
+    {
+      "Bancă": "UniCredit Bank România",
+      "Active (mil. lei)": "60.444",
+      "Capital propriu (mil. lei)": "6.475",
+      "Profit net (mil. lei)": "952",
+      "Sucursale": "162",
+      "ATM-uri": "-",
+      "Nr. angajați": "3.004",
+      "Capital social": "455.219.478,30",
+      "Proprietar": "UniCredit Bank Austria AG"
+    },
+    {
+      "Bancă": "Alpha Bank",
+      "Active (mil. lei)": "21.130",
+      "Capital propriu (mil. lei)": "2.117",
+      "Profit net (mil. lei)": "128",
+      "Sucursale": "133",
+      "ATM-uri": "-",
+      "Nr. angajați": "2.063",
+      "Capital social": "958.811.443,20",
+      "Proprietar": "Alpha Bank A.E."
+    },
+    {
+      "Bancă": "ING Bank",
+      "Active (mil. lei)": "63.100",
+      "Capital propriu (mil. lei)": "-",
+      "Profit net (mil. lei)": "1060",
+      "Sucursale": "-",
+      "ATM-uri": "-",
+      "Nr. angajați": "3.580",
+      "Capital social": "-",
+      "Proprietar": "ING Bank N.V."
+    },
+    {
+      "Bancă": "Credit Europe Bank",
+      "Active (mil. lei)": "4.000",
+      "Capital propriu (mil. lei)": "-",
+      "Profit net (mil. lei)": "34",
+      "Sucursale": "22",
+      "ATM-uri": "-",
+      "Nr. angajați": "-",
+      "Capital social": "763.605.997",
+      "Proprietar": "Credit Europe Bank N.V."
+    },
+    {
+      "Bancă": "OTP Bank România",
+      "Active (mil. lei)": "19.200",
+      "Capital propriu (mil. lei)": "-",
+      "Profit net (mil. lei)": "15",
+      "Sucursale": "123",
+      "ATM-uri": "1.059",
+      "Nr. angajați": "1.740",
+      "Capital social": "2.279.253.360",
+      "Proprietar": "OTP Bank"
+    },
+    {
+      "Bancă": "Garanti Bank România",
+      "Active (mil. lei)": "11.359",
+      "Capital propriu (mil. lei)": "1.618",
+      "Profit net (mil. lei)": "138",
+      "Sucursale": "71",
+      "ATM-uri": "-",
+      "Nr. angajați": "960",
+      "Capital social": "1.208.087.000",
+      "Proprietar": "Turkiye Garanti Bankasi"
+    },
+    {
+      "Bancă": "Intesa Sanpaolo România",
+      "Active (mil. lei)": "7.671",
+      "Capital propriu (mil. lei)": "952",
+      "Profit net (mil. lei)": "30",
+      "Sucursale": "34",
+      "ATM-uri": "-",
+      "Nr. angajați": "571",
+      "Capital social": "1.156.639.410",
+      "Proprietar": "Intesa Sanpaolo"
+    },
+    {
+      "Bancă": "Vista Bank România",
+      "Active (mil. lei)": "4.455",
+      "Capital propriu (mil. lei)": "326",
+      "Profit net (mil. lei)": "6",
+      "Sucursale": "31",
+      "ATM-uri": "-",
+      "Nr. angajați": "273",
+      "Capital social": "317.499.748",
+      "Proprietar": "Marfin Investment Group"
+    },
+    {
+      "Bancă": "Patria Bank",
+      "Active (mil. lei)": "4.157",
+      "Capital propriu (mil. lei)": "345",
+      "Profit net (mil. lei)": "20",
+      "Sucursale": "48",
+      "ATM-uri": "700",
+      "Nr. angajați": "606",
+      "Capital social": "327.881.437,60",
+      "Proprietar": "MKB Bank"
+    },
+    {
+      "Bancă": "Eximbank",
+      "Active (mil. lei)": "22.962",
+      "Capital propriu (mil. lei)": "1.481",
+      "Profit net (mil. lei)": "43",
+      "Sucursale": "109",
+      "ATM-uri": "-",
+      "Nr. angajați": "1.322",
+      "Capital social": "803.675.412",
+      "Proprietar": "Statul Român"
+    },
+    {
+      "Bancă": "Procredit Bank România",
+      "Active (mil. lei)": "2.593",
+      "Capital propriu (mil. lei)": "219",
+      "Profit net (mil. lei)": "13",
+      "Sucursale": "6",
+      "ATM-uri": "670",
+      "Nr. angajați": "150",
+      "Capital social": "253.725.090",
+      "Proprietar": "ProCredit Holding AG"
+    },
+    {
+      "Bancă": "Libra Internet Bank",
+      "Active (mil. lei)": "9.618",
+      "Capital propriu (mil. lei)": "1.042",
+      "Profit net (mil. lei)": "238",
+      "Sucursale": "54",
+      "ATM-uri": "-",
+      "Nr. angajați": "1.037",
+      "Capital social": "462.616.000",
+      "Proprietar": "New Century Holdings"
+    },
+    {
+      "Bancă": "Creditcoop",
+      "Active (mil. lei)": "1.597",
+      "Capital propriu (mil. lei)": "385",
+      "Profit net (mil. lei)": "5",
+      "Sucursale": "34",
+      "ATM-uri": "-",
+      "Nr. angajați": "-",
+      "Capital social": "variabil",
+      "Proprietar": "-"
+    },
+    {
+      "Bancă": "TechVentures Bank",
+      "Active (mil. lei)": "869",
+      "Capital propriu (mil. lei)": "41",
+      "Profit net (mil. lei)": "-17",
+      "Sucursale": "16",
+      "ATM-uri": "-",
+      "Nr. angajați": "111",
+      "Capital social": "78.398.000",
+      "Proprietar": "Vasile-Olimpiu Bălaș (61,31%)"
+    }
+  ],
+  "meta": {
+    "title": "Băncile din România — indicatori financiari - Free Download",
+    "description": "Băncile care operează în România: active, capital propriu, profit net, sucursale, ATM-uri, număr de angajați, capital social și proprietar. Contains 19 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Băncile din România — indicatori financiari | ListBase",
+    "seo_description": "Download Băncile din România — indicatori financiari — 19 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 19 records / 9 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
