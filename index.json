@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-23T02:25:28.115Z",
-  "total_datasets": 608,
-  "total_records": 175360,
+  "generated": "2026-12-24T02:21:22.216Z",
+  "total_datasets": 609,
+  "total_records": 175585,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "economy",
@@ -661,6 +661,33 @@
         "xlsx": {
           "name": "ro-sarbatori-traditionale-populare_RO.xlsx",
           "size": 7233
+        }
+      }
+    },
+    {
+      "id": "ro-statui-publice",
+      "name": "Statui și busturi publice din România",
+      "category": "culture",
+      "record_count": 225,
+      "columns": [
+        "locality",
+        "name",
+        "gender",
+        "author",
+        "unveiling_date",
+        "details"
+      ],
+      "source": "https://ro.wikipedia.org/wiki/Lista_statuilor_publice_din_Rom%C3%A2nia",
+      "updated": "2026-12",
+      "size": 55610,
+      "files": {
+        "csv": {
+          "name": "ro-statui-publice_RO.csv",
+          "size": 26202
+        },
+        "xlsx": {
+          "name": "ro-statui-publice_RO.xlsx",
+          "size": 19614
         }
       }
     },
