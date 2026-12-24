@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-24T02:21:32.272Z",
-  "total_datasets": 610,
-  "total_records": 175640,
+  "generated": "2026-12-24T02:21:40.842Z",
+  "total_datasets": 611,
+  "total_records": 176096,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "society",
@@ -15441,6 +15441,37 @@
         "xlsx": {
           "name": "ro-membrii-academiei-romane_RO.xlsx",
           "size": 51362
+        }
+      }
+    },
+    {
+      "id": "ro-pasari-din-romania",
+      "name": "Păsările din România",
+      "category": "science",
+      "record_count": 456,
+      "columns": [
+        "order",
+        "family",
+        "subfamily",
+        "tribe",
+        "scientific_name",
+        "romanian_name",
+        "subspecies",
+        "phenological_category",
+        "estimated_population_romania",
+        "iucn_status"
+      ],
+      "source": "https://ro.wikipedia.org/wiki/P%C4%83s%C4%83rile_Rom%C3%A2niei",
+      "updated": "2026-12",
+      "size": 301692,
+      "files": {
+        "csv": {
+          "name": "ro-pasari-din-romania_RO.csv",
+          "size": 187832
+        },
+        "xlsx": {
+          "name": "ro-pasari-din-romania_RO.xlsx",
+          "size": 66408
         }
       }
     },
