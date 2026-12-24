@@ -1,0 +1,436 @@
+{
+  "id": "ro-denumiri-dacice-plante-medicinale",
+  "name": "Denumiri dacice ale plantelor medicinale",
+  "title": "Denumiri dacice ale plantelor medicinale",
+  "description": "Denumirile în limba dacă ale plantelor medicinale, cu denumirea științifică, denumirile românești și sursele antice.",
+  "category": "language",
+  "source": "https://ro.wikipedia.org/wiki/List%C4%83_de_denumiri_dacice_de_plante_medicinale",
+  "source_url": "https://ro.wikipedia.org/wiki/List%C4%83_de_denumiri_dacice_de_plante_medicinale",
+  "updated": "2026-12",
+  "record_count": 55,
+  "columns": [
+    {
+      "key": "number",
+      "label": "Number",
+      "type": "number"
+    },
+    {
+      "key": "scientific_name",
+      "label": "Scientific Name",
+      "type": "string"
+    },
+    {
+      "key": "dacian_names",
+      "label": "Dacian Names",
+      "type": "string"
+    },
+    {
+      "key": "romanian_names",
+      "label": "Romanian Names",
+      "type": "string"
+    },
+    {
+      "key": "bibliographic_references",
+      "label": "Bibliographic References",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "number": "1",
+      "scientific_name": "Aconitum napellus ( toxicum ) ; Aristolochia clematitis",
+      "dacian_names": "ionitis ( bessă ) ; sopitis ( dardană )",
+      "romanian_names": "aconit ; curcubețică ; omag ; omag-veninos ; mărul-lupului",
+      "bibliographic_references": "Todor p. 115, 120, 226; pl. 91 (4), 165 (5) ; Prodan p. 294 ; Bianu p. 11"
+    },
+    {
+      "number": "2",
+      "scientific_name": "Agrostis stolonifera ( canina )",
+      "dacian_names": "anoupsi ; anuspe",
+      "romanian_names": "bucățel ; iarba-câmpului",
+      "bibliographic_references": "Todor p. 124, 185; pl. 25 (1), 127 (1) ; Prodan p. 79 ; Bianu p. 80"
+    },
+    {
+      "number": "3",
+      "scientific_name": "Cynoglossum officinale",
+      "dacian_names": "atilia ; azila ; udacila ; usagila ; usazila",
+      "romanian_names": "arierel ; arățel ; boroanță ; limba-câinelui ; limba-mielului ; otrățel",
+      "bibliographic_references": "Todor p. 236; pl. 161 (3) ; Prodan p. 843 ; Bianu p. 423"
+    },
+    {
+      "number": "4",
+      "scientific_name": "Ajuga chamaepitys ( genevensis , reptans )",
+      "dacian_names": "chodela ; docdila ; dochela ; doctila ; dohela ; dolecha ; dordila ; emenepsa ; nemenepsa",
+      "romanian_names": "jugărel ; lămâioară ; tămâiță-de-câmp ; pedicuță ; suliman",
+      "bibliographic_references": "Todor p. 121, 155, 172, 183, 230 pl. 170 (1) ; Prodan p. 976 ; Bianu —"
+    },
+    {
+      "number": "4",
+      "scientific_name": "Lycopodium annotium ( clavatum , selago )",
+      "dacian_names": "chodela ; docdila ; dochela ; doctila ; dohela ; dolecha ; dordila ; emenepsa ; nemenepsa",
+      "romanian_names": "brânca-ursului ; brădișor ; cornișor ; pedică ; pedicuță",
+      "bibliographic_references": "Todor p. 41, 71, 72, 123, 156 pl. 10 (3) ; Prodan p. ? ; Bianu p. 19"
+    },
+    {
+      "number": "4",
+      "scientific_name": "Teucrium chamaedrys",
+      "dacian_names": "chodela ; docdila ; dochela ; doctila ; dohela ; dolecha ; dordila ; emenepsa ; nemenepsa",
+      "romanian_names": "dumbeț ; iarbă-usturoasă ; jugărel ; usturoi-de-lac",
+      "bibliographic_references": "Todor p. 179, pl. 143 (4) ; Prodan p. ? ; Bianu p. 355"
+    },
+    {
+      "number": "5",
+      "scientific_name": "Amaranthus albus ( angustifolius , blitum , retroflexus )",
+      "dacian_names": "bles ; bleta ; blis ; blita",
+      "romanian_names": "știr ; știr-alb ; talpa-gâștii",
+      "bibliographic_references": "Todor p. 218; pl. 48 (1) ; Prodan p. 340; 341 ; Bianu —"
+    },
+    {
+      "number": "6",
+      "scientific_name": "Anagallis arvensis",
+      "dacian_names": "cercer ; cerceraphron ; kerker ; kerkeraphron ; kerkeraphrum ; toura ; tura",
+      "romanian_names": "brândușă-de-toamnă ; ceapa-ciorii ; scânteiuță ; scânteuță",
+      "bibliographic_references": "; Todor p. 235, 241; pl. 142 (1), 167 (5) ; Prodan p. 186, 814 ; Bianu p. 113"
+    },
+    {
+      "number": "7",
+      "scientific_name": "Anchusa officinalis ( italica )",
+      "dacian_names": "boudalla ; boudathla ; buclama ; budalla ; budama",
+      "romanian_names": "limba-boului ; miruță",
+      "bibliographic_references": "Todor p.183, 241; pl. 169 (1) ; Prodan p. 848 ; Bianu —"
+    },
+    {
+      "number": "8",
+      "scientific_name": "Anemone pulsatilla",
+      "dacian_names": "dakeina ; dacina ; dakina",
+      "romanian_names": "adormițele ; dedițel ; suflețele ; vânturele",
+      "bibliographic_references": "Todor p. 47, 48; pl. 58 (2) ; Prodan p. 422 ; Bianu p. 224"
+    },
+    {
+      "number": "8",
+      "scientific_name": "Beta vulgaris",
+      "dacian_names": "dakeina ; dacina ; dakina",
+      "romanian_names": "napi ; sfeclă",
+      "bibliographic_references": "Todor p. ; pl. ? ; Prodan p. 323 ; Bianu —"
+    },
+    {
+      "number": "8",
+      "scientific_name": "Veratrum album",
+      "dacian_names": "dakeina ; dacina ; dakina",
+      "romanian_names": "helebor-alb ; steregoaie ; strigoaie ; stirigoaie",
+      "bibliographic_references": "Todor p. 46; pl. 54 (4) ; Prodan p. 182 ; Bianu p. 698"
+    },
+    {
+      "number": "9",
+      "scientific_name": "Anethum graveolens",
+      "dacian_names": "polpoloum ; polpoum ; polpu ; polpum ; poltoum",
+      "romanian_names": "mărar",
+      "bibliographic_references": "Todor — ; Prodan p. 789 ; Bianu p. 445"
+    },
+    {
+      "number": "10",
+      "scientific_name": "Arctium lappa",
+      "dacian_names": "peribobasta ; periborasta ; peripomasta ; ribobasta ; riborasta",
+      "romanian_names": "brusture ; lipan",
+      "bibliographic_references": "Todor p. 237, 238; pl. 150 (1) ; Prodan p. 1065-1066 ; Bianu p. 118"
+    },
+    {
+      "number": "11",
+      "scientific_name": "Arum maculatum",
+      "dacian_names": "adila ; arizofat ; azirafot ; courionnecum ; couriounecum ; curionnecum ; kourionnekoum ; kurionnekoum ; kyrionnekou",
+      "romanian_names": "barba-lui-Aron ; cocoșoaică ; mărceț ; piciorul-vițelului ; porumbul-cucului ; rodul-pământului",
+      "bibliographic_references": "Todor: p. 80; pl. 45 (1) ; Prodan p. 165 ; Bianu p. 837"
+    },
+    {
+      "number": "12",
+      "scientific_name": "Artemisia absinthium ( campestris , scoparia , vulgaris )",
+      "dacian_names": "absentium, ; apsenthion ; bitumen ; bricumum ; nitumen ; titumen ; zired ; zonusta ; zouoste ; zououste ; zououster ; zuste ; zuuster ; zyred",
+      "romanian_names": "pelin ; pelin-alb ; pelin-brun ; pelin-negru ; pelinariță ; piloniu",
+      "bibliographic_references": "Todor p. 174, 231; pl. 115 (3) ; Prodan p. 1048-1052 ; Bianu p. 218, 569"
+    },
+    {
+      "number": "13",
+      "scientific_name": "Asplenium kallitrichon ( adiantum , nigrum , trichomanes )",
+      "dacian_names": "fithofdedela ; phithophthaithela ; phithophthethela ; phitophthethela",
+      "romanian_names": "fereguță ; părul-fetei ; părul-Maicii-Domnului ; strașnic ; streșnic",
+      "bibliographic_references": "Todor p. 41, 64, 70, 71; pl. 6 (3.4) ; Prodan p. 9 ; Bianu p. 704"
+    },
+    {
+      "number": "14",
+      "scientific_name": "Aster amellus",
+      "dacian_names": "rathibida ; rathibis ; radibida",
+      "romanian_names": "steliță vânătă",
+      "bibliographic_references": "Todor p. 122; pl. 175 (3) ; Prodan p. 1024-1025 ; Bianu —"
+    },
+    {
+      "number": "15",
+      "scientific_name": "Bryonia alba ( dioica ) ; Cucurbita foetidissima ; Ranunculum sardous ( ficaria ) ; Tamus communis ; Vitis",
+      "dacian_names": "dicotella ; dinupula ; diskopella ( bessă ) ; discopela ; diskotela ; dochlea ; dolchea ; kinouboila ; patrina ; pegrina ; priadela ; priadila ; priadina",
+      "romanian_names": "brie ; brioală ; curcubățea ; curcubățică ; curpen ; curpen-de-pădure ; împărăteasă ; mutătoare ; strugure ; tidvă-de-pământ ; viță-albă",
+      "bibliographic_references": "Todor 18, 59, 88, 167, 189, 226; pl. 58, 88 (2), 91, 140 ; Prodan p. 213, 427, 717, 993, 996, ; Bianu p. 370, 705, 743"
+    },
+    {
+      "number": "16",
+      "scientific_name": "Centaurium umbellatum ( pulchellum , erithraea )",
+      "dacian_names": "stirfozila ; stirsotila ; stirsozila ; stirzozila ; storsoria ; storsura ; tirkozila ; torsoria ; toulbela ; toulbila ; tulbala ; tulbela ; tulpila",
+      "romanian_names": "corobatică ; dioc ; fierea-pământului ; frigurică ; ghioc ; frigor ; potroacă ; sglăvoc ; smoc ; țintaură",
+      "bibliographic_references": "Todor p. 912 ; Prodan p. 823 ; Bianu p. 246, 307"
+    },
+    {
+      "number": "17",
+      "scientific_name": "Chelidonium majus",
+      "dacian_names": "coustane ; croustane ; crustana ; crustane ; custane ; ebustrone ; euripillenae ; koustane ; krousane ; kroustane ; kroustani ; kustane ; mopop",
+      "romanian_names": "calce mare ; crucea-voinicului ; iarbă-de-negi ; iarba-rândunelei ; negelariță ; pleoscăniță ; rostopască",
+      "bibliographic_references": "Todor 227; pl. 92 (2) ; Prodan — ; Bianu p. 638"
+    },
+    {
+      "number": "17",
+      "scientific_name": "Ranunculus cassubicus ; Ficaria verna",
+      "dacian_names": "coustane ; croustane ; crustana ; crustane ; custane ; ebustrone ; euripillenae ; koustane ; krousane ; kroustane ; kroustani ; kustane ; mopop",
+      "romanian_names": "grâușor ; piciorul-cocoșului ; untișor",
+      "bibliographic_references": "Todor p. 86, 90, 98, 165; pl. 87 (2) ; Prodan p. 427-440 ; Bianu —"
+    },
+    {
+      "number": "18",
+      "scientific_name": "Cicuta virosa ; Conium maculatum",
+      "dacian_names": "dzena ; zena",
+      "romanian_names": "buciniș ; cucută ; cucută-mare ; cucută-mică ; cucută-de-apă ; dudaie",
+      "bibliographic_references": "Todor p. 208, 221, 222; pl. 71 (2), 72(3) ; Prodan p. 771 ; Bianu p. 218"
+    },
+    {
+      "number": "19",
+      "scientific_name": "Cucumis citrullus ; Cucurbitaceae Fam.",
+      "dacian_names": "troutrastra ; toutastra ; toutrasra ; toutrastra ; trutrastra ; tutastra ; tutrastra",
+      "romanian_names": "boșar ; castravete ; dovleac ; harbuz ; lebeniță ; lubeniță ; pepene-verde ; șiarchin",
+      "bibliographic_references": "Todor — ; Prodan p. 993, 995 ; Bianu p. 571"
+    },
+    {
+      "number": "20",
+      "scientific_name": "Cynodon dactylon ; Triticum repens",
+      "dacian_names": "parithia ; paritia ; parthia ; percia",
+      "romanian_names": "pir-gros ; iarba-pajiștei",
+      "bibliographic_references": "Todor p. 193, 214; pl. 21 ; Prodan p. 988, 1126 ; Bianu p. 584"
+    },
+    {
+      "number": "21",
+      "scientific_name": "Digitaria sanguinalis",
+      "dacian_names": "cotiata ; kotiata ; kotikta",
+      "romanian_names": "iarbă-tare ; meișor-roșu",
+      "bibliographic_references": "Todor p. 213; pl. 23 (1) ; Prodan p. 69, 70 ; Bianu —"
+    },
+    {
+      "number": "22",
+      "scientific_name": "Dipsacus laciniatus ( pilosus , silvestris ) ; Xanthium spinosum",
+      "dacian_names": "skiara ; skiare ; skithe",
+      "romanian_names": "scai ; scaiete ; scăiuș",
+      "bibliographic_references": "Todor p. 150, 240; pl. 162 ; Prodan p. 987 ; Bianu p. 353"
+    },
+    {
+      "number": "23",
+      "scientific_name": "Eryngium campestre ( maritimum , planum )",
+      "dacian_names": "sikounoups ; sikoupnex ; sikoupnoex ; sikupnoex ; sikupnux",
+      "romanian_names": "sărăcică ; scaiul-dracului ; scaiul-vânăt ; spin",
+      "bibliographic_references": "Todor p. 154, 163, 200, 221 ; Prodan p. 770 ; Bianu p. 353"
+    },
+    {
+      "number": "24",
+      "scientific_name": "Geranium sylvaticum ; Calendula officinalis",
+      "dacian_names": "aurimetellum ; aurimetti",
+      "romanian_names": "ciocul-berzei ; gălbenele ; floare-broștească ; piciorul-cocoșului",
+      "bibliographic_references": "Todor p.189, 226; pl. 88 (2) ; Prodan p. 667-673 ; Bianu p. 308"
+    },
+    {
+      "number": "25",
+      "scientific_name": "Gratiola officinalis",
+      "dacian_names": "abiano ; apiana ; amalusta ; amolusta ; amulusta",
+      "romanian_names": "avrămeasă ; crestăneasă ; milostivă ; potroacă ; veninarniță",
+      "bibliographic_references": "Todor p. 135; pl. 77 ; Prodan p. 929 ; Bianu p. 786"
+    },
+    {
+      "number": "26",
+      "scientific_name": "Hedera helix",
+      "dacian_names": "arborria ; arpropria ; edera",
+      "romanian_names": "iarba-zânelor ; iederă",
+      "bibliographic_references": "Todor p. 84; pl. (52) ; Prodan p. 754 ; Bianu —"
+    },
+    {
+      "number": "27",
+      "scientific_name": "Helleborus niger ( purpurascens )",
+      "dacian_names": "prodiarna ; prodiorna",
+      "romanian_names": "spânz",
+      "bibliographic_references": "Todor p. 82; pl. 52 ; Prodan p. 754 ; Bianu —"
+    },
+    {
+      "number": "28",
+      "scientific_name": "Hyoscyamus niger",
+      "dacian_names": "dieleia ; dieleian ; dielia ; dielian ; dielleina ; dielina ; diellena",
+      "romanian_names": "măsălar ; măselariță ; nebulariță",
+      "bibliographic_references": "Todor p. 230; pl. 109 ; Prodan p. 911-912 ; Bianu p. 451"
+    },
+    {
+      "number": "29",
+      "scientific_name": "Hypericum procumbens ( perforatum , hirsutum ) ; Ornithopus compressus ; Polypodium vulgare",
+      "dacian_names": "caropithla ; crepula ; karopithla",
+      "romanian_names": "pojarniță ; sănitoare ; sunătoare",
+      "bibliographic_references": "Todor p. 54, 100. 140; 171; pl. 105 ; Prodan p. 13, 725 ; Bianu p. 596"
+    },
+    {
+      "number": "30",
+      "scientific_name": "Iris florentina ( foetidissima )",
+      "dacian_names": "aprono ; aprous ; aprus",
+      "romanian_names": "crin-vânăt ; iris ; lilie-vânătă ; stânjenel",
+      "bibliographic_references": "Todor p. 119, 167, 209; pl. 85 (3) ; Prodan p. 218-219 ; Bianu p. 695"
+    },
+    {
+      "number": "31",
+      "scientific_name": "Lithospermum arvense",
+      "dacian_names": "gonoleta ; gonolita ; gouoleta ; guoleta ; guolete",
+      "romanian_names": "mărgelușă ; mei-păsăresc",
+      "bibliographic_references": "Todor p. 223; pl. 77 ; Prodan p. 853 ; Bianu —"
+    },
+    {
+      "number": "32",
+      "scientific_name": "Matricaria chamomilla ; Origanum majorana",
+      "dacian_names": "diodela ; diodeta ; duodela ; duodella ; ziodela",
+      "romanian_names": "mătricea ; moruna ; moșițel ; mușețel ; romaniță",
+      "bibliographic_references": "Todor p. 189, 225; pl. 81 (2) ; Prodan p. 1045 ; Bianu p. 493"
+    },
+    {
+      "number": "33",
+      "scientific_name": "Mentha piperita ( aquatica , gentilis , longifolia , pulegium , rotundifolia , silvestris , spicata , tomentosa , viridis )",
+      "dacian_names": "tanidila ; taudila ; tavidila ; tendila ; teudeila ; teudila",
+      "romanian_names": "busuiocul-cerbilor ; ghiazmă ; ismă ; izmă-de-câmp ; mentă ; mintă ; piperigî",
+      "bibliographic_references": "Todor p. 149, 212; pl. 162 (1, 2) ; Prodan p. 891-907 ; Bianu p. 397"
+    },
+    {
+      "number": "34",
+      "scientific_name": "Onobrychis caput galii ( transsilvanica , viciifolia )",
+      "dacian_names": "aniarsexe ; aniassexe ; anniassexe",
+      "romanian_names": "baltacină ; iarbă-săracă ; sparcetă ; sparcetă-de-munte",
+      "bibliographic_references": "Todor p. 59, 148; pl. 137 (3) ; Prodan p. 649, 650 ; Bianu —"
+    },
+    {
+      "number": "35",
+      "scientific_name": "Physalis alkekengi",
+      "dacian_names": "cicolida ; cocalida ; colida ; coicolida ; cycolis ; koikodila ; koikolida ; kokalida ; kukolida ; kolida ; kykolida ; kykolis ; vacina",
+      "romanian_names": "beșicuri ; gogoașe ; iarba-bubei ; papele ; păpălău ; zârnă",
+      "bibliographic_references": "Todor p. 94; pl. 75 (4) ; Prodan p. 912 ; Bianu p. 556"
+    },
+    {
+      "number": "36",
+      "scientific_name": "Pimpinella anisum",
+      "dacian_names": "salia ; salie",
+      "romanian_names": "alaun ; anason ; anis ; anison ; bădean ; laur ; pătrunjel-de-câmp",
+      "bibliographic_references": "Todor p. 134 ; Prodan p. 773 ; Bianu p. 49-50"
+    },
+    {
+      "number": "37",
+      "scientific_name": "Plantago major",
+      "dacian_names": "porno ; scinpoax ; simpeax ; simplax ; simpleax ; simpotax ; sipoax ; sipota ; skinpoax ; spioax",
+      "romanian_names": "limba-oii ; pătlagină ; pirdanică ; platagină",
+      "bibliographic_references": "Todor p. 136, 165, 166, 224; pl. 78 (2, 3, 4) ; Prodan p. 959-962 ; Bianu p. 564"
+    },
+    {
+      "number": "38",
+      "scientific_name": "Portulaca oleracea ; Sempervivum tectorum",
+      "dacian_names": "laca ; lax",
+      "romanian_names": "iarbă-grasă ; iarba-ciutei ; iarbă-de-ureche ; urechelniță ; urecheriță",
+      "bibliographic_references": "Todor p. 226 ; Prodan p. 344, 529 ; Bianu p. 768"
+    },
+    {
+      "number": "39",
+      "scientific_name": "Potamogeton crispus ( fluitans , natans , pussillus , zosteraefolium )",
+      "dacian_names": "coadama ; kardama ; koadama ; koalama",
+      "romanian_names": "broasca apei ; broscariță ; broscariță-plutitoare ; codru ; limba-bălților ; limba-broaștei ; limba-oii ; limbariță ; pătlagina-apei ; podbal-de-apă",
+      "bibliographic_references": "Todor p. 204, 205; pl. 43 (1, 2) ; Prodan p. 37 ; Bianu p. 397"
+    },
+    {
+      "number": "40",
+      "scientific_name": "Potentilla reptans",
+      "dacian_names": "drocila ; kallipetalon ; pempedula ; pompedula ; pongaidoula ; prepoudoula ; probedoula ; probedula ; procedila ; procila ; propedila ; propedoula ; propedula ; propodila ; propoudoula",
+      "romanian_names": "cinci-degete ; iarba-degetelor",
+      "bibliographic_references": "Todor p. 139, 229; pl. 99 (5) ; Prodan p. 566 ; Bianu —"
+    },
+    {
+      "number": "41",
+      "scientific_name": "Rosmarinus officinalis",
+      "dacian_names": "dracontos ; dracor ; drakontos",
+      "romanian_names": "rosmarin ; rozmarin ; rușmalin",
+      "bibliographic_references": "Todor — ; Prodan p. 865 ; Bianu p. 638"
+    },
+    {
+      "number": "42",
+      "scientific_name": "Rubus amoenus ( caesius , fruticosus , tomentosus )",
+      "dacian_names": "manteia ; mantia ; manthia ; mantoia ; mantua",
+      "romanian_names": "amură ; mur ; mur-de-miriște ; rug ; rug-de-mure ; rug-de-pădure ; smeură ; zmeur",
+      "bibliographic_references": "Todor p. 91, 221; pl. 66 (2) ; Prodan p. 556-564 ; Bianu p. 684"
+    },
+    {
+      "number": "43",
+      "scientific_name": "Salvia officinalis",
+      "dacian_names": "hormea ; hormes ; hormia ; ormea ; ormia",
+      "romanian_names": "jale ; jaleș-de-câmp ; salvie ; salvie-de-câmp ; salvie-domestică",
+      "bibliographic_references": "Todor — ; Prodan p. 878-882 ; Bianu p. 400"
+    },
+    {
+      "number": "44",
+      "scientific_name": "Sambucus ebulus",
+      "dacian_names": "holma ; olma",
+      "romanian_names": "boj ; boz ; bozie",
+      "bibliographic_references": "Todor p. 224; pl. 80 (1) ; Prodan p. 976 ; Bianu p. 112"
+    },
+    {
+      "number": "45",
+      "scientific_name": "Sambucus nigra",
+      "dacian_names": "seba",
+      "romanian_names": "soc ; iboz",
+      "bibliographic_references": "Todor p. 224; pl. 80 (1) ; Prodan p. 976 ; Bianu p. 685"
+    },
+    {
+      "number": "46",
+      "scientific_name": "Thymus vulgaris",
+      "dacian_names": "mizela ; mizila ; mizola ; mizoula ; mozoula ; mozula ; mouzula",
+      "romanian_names": "cimbrișor ; cimbru-de-grădină ; cimbrișor-de-munte",
+      "bibliographic_references": "Todor p. 61, 149; pl. 146 (3) ; Prodan p. 886-891 ; Bianu p. 404"
+    },
+    {
+      "number": "47",
+      "scientific_name": "Tussilago farfara",
+      "dacian_names": "asa ( bessă )",
+      "romanian_names": "podbal ; podbeal ; podval",
+      "bibliographic_references": "Todor p. 231; pl. 114 (2) ; Prodan p. 1052 ; Bianu p. 594"
+    },
+    {
+      "number": "48",
+      "scientific_name": "Urtica dioica",
+      "dacian_names": "diky ; din ; dyn",
+      "romanian_names": "oișea ; urzică ; urzică-mare",
+      "bibliographic_references": "Todor p. 215; pl. 47 (1) ; Prodan p. 285 ; Bianu p. 772"
+    },
+    {
+      "number": "49",
+      "scientific_name": "Veratrum album",
+      "dacian_names": "mendrouta ( moesă ) ; mendruta ( moesă )",
+      "romanian_names": "elebor-alb ; strigoaie ; știrigoaie",
+      "bibliographic_references": "Todor p. 46, 131; pl. 54 (4) ; Prodan p. 182 ; Bianu p. 787, 698"
+    },
+    {
+      "number": "50",
+      "scientific_name": "Verbascum thaspus",
+      "dacian_names": "diesapter ; diesema ; diesathel ; diessachel",
+      "romanian_names": "coada-boului ; coada-lupului ; coada-mielului ; coada-vacii ; lumânare ; lumânărică",
+      "bibliographic_references": "Todor p. 141, 152, 173, 182; pl. 109, 161 ; Prodan p. 920-925 ; Bianu p. 432"
+    }
+  ],
+  "meta": {
+    "title": "Denumiri dacice ale plantelor medicinale - Free Download",
+    "description": "Denumirile în limba dacă ale plantelor medicinale, cu denumirea științifică, denumirile românești și sursele antice. Contains 55 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Denumiri dacice ale plantelor medicinale | ListBase",
+    "seo_description": "Download Denumiri dacice ale plantelor medicinale — 55 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 55 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ro.wikipedia.org/wiki/List%C4%83_de_denumiri_dacice_de_plante_medicinale"
+    ]
+  }
+}

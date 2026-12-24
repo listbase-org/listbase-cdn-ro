@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-24T02:21:22.216Z",
-  "total_datasets": 609,
-  "total_records": 175585,
+  "generated": "2026-12-24T02:21:32.272Z",
+  "total_datasets": 610,
+  "total_records": 175640,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "law",
@@ -7472,6 +7472,32 @@
         "xlsx": {
           "name": "ro-demonime_RO.xlsx",
           "size": 15815
+        }
+      }
+    },
+    {
+      "id": "ro-denumiri-dacice-plante-medicinale",
+      "name": "Denumiri dacice ale plantelor medicinale",
+      "category": "language",
+      "record_count": 55,
+      "columns": [
+        "number",
+        "scientific_name",
+        "dacian_names",
+        "romanian_names",
+        "bibliographic_references"
+      ],
+      "source": "https://ro.wikipedia.org/wiki/List%C4%83_de_denumiri_dacice_de_plante_medicinale",
+      "updated": "2026-12",
+      "size": 21612,
+      "files": {
+        "csv": {
+          "name": "ro-denumiri-dacice-plante-medicinale_RO.csv",
+          "size": 12259
+        },
+        "xlsx": {
+          "name": "ro-denumiri-dacice-plante-medicinale_RO.xlsx",
+          "size": 12905
         }
       }
     },
