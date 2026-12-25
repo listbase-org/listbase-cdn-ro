@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-25T02:15:03.919Z",
-  "total_datasets": 613,
-  "total_records": 176391,
+  "generated": "2026-12-25T02:15:12.808Z",
+  "total_datasets": 614,
+  "total_records": 176523,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "transport",
@@ -16928,6 +16928,30 @@
         "xlsx": {
           "name": "ro-muzeele-bucurestiului_RO.xlsx",
           "size": 13681
+        }
+      }
+    },
+    {
+      "id": "ro-palate-din-romania",
+      "name": "Palate din România",
+      "category": "tourism",
+      "record_count": 132,
+      "columns": [
+        "palace",
+        "region",
+        "county"
+      ],
+      "source": "https://ro.wikipedia.org/wiki/Listă_de_palate_din_România",
+      "updated": "2026-12",
+      "size": 17796,
+      "files": {
+        "csv": {
+          "name": "ro-palate-din-romania_RO.csv",
+          "size": 8196
+        },
+        "xlsx": {
+          "name": "ro-palate-din-romania_RO.xlsx",
+          "size": 10295
         }
       }
     },

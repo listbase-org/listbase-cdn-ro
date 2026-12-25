@@ -1,0 +1,701 @@
+{
+  "id": "ro-palate-din-romania",
+  "name": "Palate din România",
+  "title": "Palate din România",
+  "description": "Lista palatelor din România, grupate pe regiuni istorice și județe.",
+  "category": "tourism",
+  "source": "https://ro.wikipedia.org/wiki/Listă_de_palate_din_România",
+  "source_url": "https://ro.wikipedia.org/wiki/Listă_de_palate_din_România",
+  "updated": "2026-12",
+  "record_count": 132,
+  "columns": [
+    {
+      "key": "palace",
+      "label": "Palace",
+      "type": "string"
+    },
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "string"
+    },
+    {
+      "key": "county",
+      "label": "County",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "palace": "Palatul Baroc, Timișoara",
+      "region": "Banat",
+      "county": ""
+    },
+    {
+      "palace": "Palatul Băncilor Bănățene, ulterior Pension Central, Hotel Timișoara, Timișoara",
+      "region": "Banat",
+      "county": ""
+    },
+    {
+      "palace": "Palatul Camerei de Comerț, Timișoara",
+      "region": "Banat",
+      "county": ""
+    },
+    {
+      "palace": "Palatul Comunității de Avere, Caransebeș",
+      "region": "Banat",
+      "county": ""
+    },
+    {
+      "palace": "Palatul Cultural, Reșița",
+      "region": "Banat",
+      "county": ""
+    },
+    {
+      "palace": "Palatul Culturii, Timișoara",
+      "region": "Banat",
+      "county": ""
+    },
+    {
+      "palace": "Palatul Dauerbach, Timișoara",
+      "region": "Banat",
+      "county": ""
+    },
+    {
+      "palace": "Palatul Dejan, Timișoara",
+      "region": "Banat",
+      "county": ""
+    },
+    {
+      "palace": "Palatul Dicasterial, Timișoara",
+      "region": "Banat",
+      "county": ""
+    },
+    {
+      "palace": "Palatul Episcopal romano-catolic, Timișoara",
+      "region": "Banat",
+      "county": ""
+    },
+    {
+      "palace": "Palatul Fondului de Pensii, Timișoara",
+      "region": "Banat",
+      "county": ""
+    },
+    {
+      "palace": "Palatul Hilt, Timișoara",
+      "region": "Banat",
+      "county": ""
+    },
+    {
+      "palace": "Palatul Korongy, Caransebeș",
+      "region": "Banat",
+      "county": ""
+    },
+    {
+      "palace": "Palatul Lloyd, Timișoara",
+      "region": "Banat",
+      "county": ""
+    },
+    {
+      "palace": "Palatul Löffler, Timișoara",
+      "region": "Banat",
+      "county": ""
+    },
+    {
+      "palace": "Palatul Merbl, Timișoara",
+      "region": "Banat",
+      "county": ""
+    },
+    {
+      "palace": "Palatul Neuhausz, Timișoara",
+      "region": "Banat",
+      "county": ""
+    },
+    {
+      "palace": "Palatul Széchenyi, Timișoara",
+      "region": "Banat",
+      "county": ""
+    },
+    {
+      "palace": "Palatul Weiss, Timișoara",
+      "region": "Banat",
+      "county": ""
+    },
+    {
+      "palace": "Palatul Administrativ din Arad",
+      "region": "Crișana și Maramureș",
+      "county": "Județul Arad"
+    },
+    {
+      "palace": "Palatul Administrației Financiare din Arad",
+      "region": "Crișana și Maramureș",
+      "county": "Județul Arad"
+    },
+    {
+      "palace": "Palatul Andrenyi, Arad",
+      "region": "Crișana și Maramureș",
+      "county": "Județul Arad"
+    },
+    {
+      "palace": "Palatul Băncii Naționale, Arad",
+      "region": "Crișana și Maramureș",
+      "county": "Județul Arad"
+    },
+    {
+      "palace": "Palatul Bohuș, Arad",
+      "region": "Crișana și Maramureș",
+      "county": "Județul Arad"
+    },
+    {
+      "palace": "Palatul Cenad, Arad",
+      "region": "Crișana și Maramureș",
+      "county": "Județul Arad"
+    },
+    {
+      "palace": "Palatul Comitatului, Arad",
+      "region": "Crișana și Maramureș",
+      "county": "Județul Arad"
+    },
+    {
+      "palace": "Palatul Cultural, Arad",
+      "region": "Crișana și Maramureș",
+      "county": "Județul Arad"
+    },
+    {
+      "palace": "Palatul Doman Stefan, Arad",
+      "region": "Crișana și Maramureș",
+      "county": "Județul Arad"
+    },
+    {
+      "palace": "Palatul Foldes, Arad",
+      "region": "Crișana și Maramureș",
+      "county": "Județul Arad"
+    },
+    {
+      "palace": "Palatul Herman Gyula, Arad",
+      "region": "Crișana și Maramureș",
+      "county": "Județul Arad"
+    },
+    {
+      "palace": "Palatul Jakabffyi, Arad",
+      "region": "Crișana și Maramureș",
+      "county": "Județul Arad"
+    },
+    {
+      "palace": "Palatul Justiției, Arad",
+      "region": "Crișana și Maramureș",
+      "county": "Județul Arad"
+    },
+    {
+      "palace": "Palatul Karpaty, Arad",
+      "region": "Crișana și Maramureș",
+      "county": "Județul Arad"
+    },
+    {
+      "palace": "Palatul Kohn, Arad",
+      "region": "Crișana și Maramureș",
+      "county": "Județul Arad"
+    },
+    {
+      "palace": "Palatul Kovács, Arad",
+      "region": "Crișana și Maramureș",
+      "county": "Județul Arad"
+    },
+    {
+      "palace": "Palatul Nadasdy, Arad",
+      "region": "Crișana și Maramureș",
+      "county": "Județul Arad"
+    },
+    {
+      "palace": "Palatul Neumann, Arad",
+      "region": "Crișana și Maramureș",
+      "county": "Județul Arad"
+    },
+    {
+      "palace": "Palatul Prefecturii, Arad",
+      "region": "Crișana și Maramureș",
+      "county": "Județul Arad"
+    },
+    {
+      "palace": "Palatul Sârbesc, Arad",
+      "region": "Crișana și Maramureș",
+      "county": "Județul Arad"
+    },
+    {
+      "palace": "Palatul Suciu Maria, Arad",
+      "region": "Crișana și Maramureș",
+      "county": "Județul Arad"
+    },
+    {
+      "palace": "Palatul Szantay, Arad",
+      "region": "Crișana și Maramureș",
+      "county": "Județul Arad"
+    },
+    {
+      "palace": "Palatul Tribunei, Arad",
+      "region": "Crișana și Maramureș",
+      "county": "Județul Arad"
+    },
+    {
+      "palace": "Palatul Baroc, Oradea",
+      "region": "Crișana și Maramureș",
+      "county": "Județul Bihor"
+    },
+    {
+      "palace": "Palatul Episcopiei Ortodoxe, Oradea",
+      "region": "Crișana și Maramureș",
+      "county": "Județul Bihor"
+    },
+    {
+      "palace": "Palatul Episcopiei Greco-Catolice, Oradea",
+      "region": "Crișana și Maramureș",
+      "county": "Județul Bihor"
+    },
+    {
+      "palace": "Palatul Poinar, Oradea",
+      "region": "Crișana și Maramureș",
+      "county": "Județul Bihor"
+    },
+    {
+      "palace": "Palatul Primăriei, Oradea",
+      "region": "Crișana și Maramureș",
+      "county": "Județul Bihor"
+    },
+    {
+      "palace": "Palatul Rimanoczy Junior, Oradea",
+      "region": "Crișana și Maramureș",
+      "county": "Județul Bihor"
+    },
+    {
+      "palace": "Palatul Rimanoczy Senior, Oradea",
+      "region": "Crișana și Maramureș",
+      "county": "Județul Bihor"
+    },
+    {
+      "palace": "Palatul Ullman, Oradea",
+      "region": "Crișana și Maramureș",
+      "county": "Județul Bihor"
+    },
+    {
+      "palace": "Palatul Vulturul Negru, Oradea",
+      "region": "Crișana și Maramureș",
+      "county": "Județul Bihor"
+    },
+    {
+      "palace": "Palatul Arhiepiscopiei Tomisului, Constanța",
+      "region": "Dobrogea",
+      "county": ""
+    },
+    {
+      "palace": "Palatul Comisiunii Europene a Dunării de Jos, Sulina",
+      "region": "Dobrogea",
+      "county": ""
+    },
+    {
+      "palace": "Palatul Pașei de la Tulcea, Tulcea",
+      "region": "Dobrogea",
+      "county": ""
+    },
+    {
+      "palace": "Palatul Administrativ din Bacău",
+      "region": "Moldova",
+      "county": "Județul Bacău"
+    },
+    {
+      "palace": "Palatul Știrbei, Dărmănești",
+      "region": "Moldova",
+      "county": "Județul Bacău"
+    },
+    {
+      "palace": "Palatul Ghika-Comănești, Comănești",
+      "region": "Moldova",
+      "county": "Județul Bacău"
+    },
+    {
+      "palace": "Palatul de Justiție, Botoșani",
+      "region": "Moldova",
+      "county": "Județul Botoșani"
+    },
+    {
+      "palace": "Palatul Episcopal, Galați",
+      "region": "Moldova",
+      "county": "Județul Galați"
+    },
+    {
+      "palace": "Palatul de Justiție, Galați",
+      "region": "Moldova",
+      "county": "Județul Galați"
+    },
+    {
+      "palace": "Palatul Comisiei Europene a Dunării, Galați",
+      "region": "Moldova",
+      "county": "Județul Galați"
+    },
+    {
+      "palace": "Palatul Administrativ din Galați",
+      "region": "Moldova",
+      "county": "Județul Galați"
+    },
+    {
+      "palace": "Palatul Poștei, Galați",
+      "region": "Moldova",
+      "county": "Județul Galați"
+    },
+    {
+      "palace": "Palatul Chrissoveloni de la Ghidigeni",
+      "region": "Moldova",
+      "county": "Județul Galați"
+    },
+    {
+      "palace": "Palatul Culturii, Iași",
+      "region": "Moldova",
+      "county": "Județul Iași"
+    },
+    {
+      "palace": "Palatul Roset-Roznovanu, Iași",
+      "region": "Moldova",
+      "county": "Județul Iași"
+    },
+    {
+      "palace": "Palatul Mitropolitan, Iași",
+      "region": "Moldova",
+      "county": "Județul Iași"
+    },
+    {
+      "palace": "Palatul Grigore Sturza, Iași",
+      "region": "Moldova",
+      "county": "Județul Iași"
+    },
+    {
+      "palace": "Palatul de vară a lui Ioniță Sandu Sturza, Iași",
+      "region": "Moldova",
+      "county": "Județul Iași"
+    },
+    {
+      "palace": "Palatul Domnesc, Iași",
+      "region": "Moldova",
+      "county": "Județul Iași"
+    },
+    {
+      "palace": "Palatul Domnitorului Alexandru Ioan Cuza, Iași",
+      "region": "Moldova",
+      "county": "Județul Iași"
+    },
+    {
+      "palace": "Palatul Braunstein, Iași",
+      "region": "Moldova",
+      "county": "Județul Iași"
+    },
+    {
+      "palace": "Palatul Calimachi, Iași",
+      "region": "Moldova",
+      "county": "Județul Iași"
+    },
+    {
+      "palace": "Palatul Cantacuzino-Pașcanu, Iași",
+      "region": "Moldova",
+      "county": "Județul Iași"
+    },
+    {
+      "palace": "Palatul Neuschotz, Iași",
+      "region": "Moldova",
+      "county": "Județul Iași"
+    },
+    {
+      "palace": "Palatul \"Pentru Femei\" (ruine), Iași",
+      "region": "Moldova",
+      "county": "Județul Iași"
+    },
+    {
+      "palace": "Palatul Mihai Sturza, Iași",
+      "region": "Moldova",
+      "county": "Județul Iași"
+    },
+    {
+      "palace": "Palatul Telefoanelor, Iași",
+      "region": "Moldova",
+      "county": "Județul Iași"
+    },
+    {
+      "palace": "Palatul de pe Ziduri, Iași",
+      "region": "Moldova",
+      "county": "Județul Iași"
+    },
+    {
+      "palace": "Palatul Sturza, Ruginoasa, ulterior reședință al domnitorului Alexandru Ioan Cuza",
+      "region": "Moldova",
+      "county": "Județul Iași"
+    },
+    {
+      "palace": "Palatul Sturdza, Miroslava",
+      "region": "Moldova",
+      "county": "Județul Iași"
+    },
+    {
+      "palace": "Palatul Sturdza, Miclăușeni",
+      "region": "Moldova",
+      "county": "Județul Iași"
+    },
+    {
+      "palace": "Palatul Sturdza, Cozmești",
+      "region": "Moldova",
+      "county": "Județul Iași"
+    },
+    {
+      "palace": "Palatul Domnesc (ruine), Cotnari",
+      "region": "Moldova",
+      "county": "Județul Iași"
+    },
+    {
+      "palace": "Palatul Familiei Cantacuzino-Pașcanu, Pașcani",
+      "region": "Moldova",
+      "county": "Județul Iași"
+    },
+    {
+      "palace": "Palatul Episcopal, Roman, Neamț",
+      "region": "Moldova",
+      "county": "Județul Neamț"
+    },
+    {
+      "palace": "Palat, Tazlău, Neamț",
+      "region": "Moldova",
+      "county": "Județul Neamț"
+    },
+    {
+      "palace": "Palatul Cnejilor (ruine), Ceahlău, Neamț",
+      "region": "Moldova",
+      "county": "Județul Neamț"
+    },
+    {
+      "palace": "Palatul Domnesc (ruine), Suceava",
+      "region": "Moldova",
+      "county": "Județul Suceava"
+    },
+    {
+      "palace": "Palatul de Justiție, Suceava",
+      "region": "Moldova",
+      "county": "Județul Suceava"
+    },
+    {
+      "palace": "Palatul Administrativ din Suceava",
+      "region": "Moldova",
+      "county": "Județul Suceava"
+    },
+    {
+      "palace": "Palatul Justiției, Vaslui",
+      "region": "Moldova",
+      "county": "Județul Vaslui"
+    },
+    {
+      "palace": "Palatul Egumenesc, Florești, Vaslui",
+      "region": "Moldova",
+      "county": "Județul Vaslui"
+    },
+    {
+      "palace": "Palatul Episcopal, Huși",
+      "region": "Moldova",
+      "county": "Județul Vaslui"
+    },
+    {
+      "palace": "Palatul Știrbey, Buftea",
+      "region": "Muntenia",
+      "county": "Județul Ilfov"
+    },
+    {
+      "palace": "Palatul Mogoșoaia",
+      "region": "Muntenia",
+      "county": "Județul Ilfov"
+    },
+    {
+      "palace": "Palatul Ghica din Căciulați",
+      "region": "Muntenia",
+      "county": "Județul Ilfov"
+    },
+    {
+      "palace": "Palatul Brâncovenesc Potlogi",
+      "region": "Muntenia",
+      "county": "Județul Dâmbovița"
+    },
+    {
+      "palace": "Palatul Justiției Târgoviște (Muzeul de Istorie din Târgoviște)",
+      "region": "Muntenia",
+      "county": "Județul Dâmbovița"
+    },
+    {
+      "palace": "Palatul de la Dobreni, județul Giurgiu",
+      "region": "Muntenia",
+      "county": "Județul Giurgiu"
+    },
+    {
+      "palace": "Castelul Peleș, Sinaia",
+      "region": "Muntenia",
+      "county": "Județul Prahova"
+    },
+    {
+      "palace": "Castelul Pelișor, Sinaia",
+      "region": "Muntenia",
+      "county": "Județul Prahova"
+    },
+    {
+      "palace": "Castelul Foișor, Sinaia",
+      "region": "Muntenia",
+      "county": "Județul Prahova"
+    },
+    {
+      "palace": "Palatul \"Micul Trianon\", Florești, Prahova",
+      "region": "Muntenia",
+      "county": "Județul Prahova"
+    },
+    {
+      "palace": "Palatul Administrativ, Craiova",
+      "region": "Oltenia",
+      "county": ""
+    },
+    {
+      "palace": "Palatul Banca Comerțului, Craiova",
+      "region": "Oltenia",
+      "county": ""
+    },
+    {
+      "palace": "Palatul Constantin Mihail, Craiova",
+      "region": "Oltenia",
+      "county": ""
+    },
+    {
+      "palace": "Palatul Cultural \"Theodor Costescu\", Drobeta Turnu Severin",
+      "region": "Oltenia",
+      "county": ""
+    },
+    {
+      "palace": "Palatul Domnesc, Romanii de Jos, Vâlcea - Horezu",
+      "region": "Oltenia",
+      "county": ""
+    },
+    {
+      "palace": "Palatul Domnesc, Strehaia",
+      "region": "Oltenia",
+      "county": ""
+    },
+    {
+      "palace": "Palatul Cosma Constantinescu, Corabia, Olt",
+      "region": "Oltenia",
+      "county": ""
+    },
+    {
+      "palace": "Palatul Episcopal, Râmnicu Vâlcea",
+      "region": "Oltenia",
+      "county": ""
+    },
+    {
+      "palace": "Palatul Finanțelor, Târgu Jiu",
+      "region": "Oltenia",
+      "county": ""
+    },
+    {
+      "palace": "Palatul de Justiție, Craiova",
+      "region": "Oltenia",
+      "county": ""
+    },
+    {
+      "palace": "Palatul Marincu, Calafat",
+      "region": "Oltenia",
+      "county": ""
+    },
+    {
+      "palace": "Palatul Mitropolitan, Craiova",
+      "region": "Oltenia",
+      "county": ""
+    },
+    {
+      "palace": "Palatul Pleșa, Obârșia de Câmp, Mehedinți",
+      "region": "Oltenia",
+      "county": ""
+    },
+    {
+      "palace": "Palatul Jean Mihail, Craiova",
+      "region": "Oltenia",
+      "county": ""
+    },
+    {
+      "palace": "Palatul Principilor din Alba Iulia",
+      "region": "Transilvania",
+      "county": "Județul Alba"
+    },
+    {
+      "palace": "Palatul Apor din Alba Iulia",
+      "region": "Transilvania",
+      "county": "Județul Alba"
+    },
+    {
+      "palace": "Palatul Finanțelor (Primăria), Brașov",
+      "region": "Transilvania",
+      "county": "Județul Brașov"
+    },
+    {
+      "palace": "Palatul de Justiție, Brașov",
+      "region": "Transilvania",
+      "county": "Județul Brașov"
+    },
+    {
+      "palace": "Palatul Poștei, Brașov",
+      "region": "Transilvania",
+      "county": "Județul Brașov"
+    },
+    {
+      "palace": "Palatul Telefoanelor, Brașov",
+      "region": "Transilvania",
+      "county": "Județul Brașov"
+    },
+    {
+      "palace": "Palatul Administrativ din Deva",
+      "region": "Transilvania",
+      "county": "Județul Hunedoara"
+    },
+    {
+      "palace": "Palatul Apollo din Târgu Mureș",
+      "region": "Transilvania",
+      "county": "Județul Mureș"
+    },
+    {
+      "palace": "Palatul Culturii din Târgu Mureș",
+      "region": "Transilvania",
+      "county": "Județul Mureș"
+    },
+    {
+      "palace": "Palatul Prefecturii din Târgu Mureș",
+      "region": "Transilvania",
+      "county": "Județul Mureș"
+    },
+    {
+      "palace": "Palatul Episcopal, Satu Mare",
+      "region": "Transilvania",
+      "county": "Județul Satu Mare"
+    },
+    {
+      "palace": "Palatul Brukenthal, Sibiu",
+      "region": "Transilvania",
+      "county": "Județul Sibiu"
+    },
+    {
+      "palace": "Palatul Brukenthal din Avrig",
+      "region": "Transilvania",
+      "county": "Județul Sibiu"
+    },
+    {
+      "palace": "Palatul Filek, Sibiu",
+      "region": "Transilvania",
+      "county": "Județul Sibiu"
+    }
+  ],
+  "meta": {
+    "title": "Palate din România - Free Download",
+    "description": "Lista palatelor din România, grupate pe regiuni istorice și județe. Contains 132 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Palate din România | ListBase",
+    "seo_description": "Download Palate din România — 132 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 132 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ro.wikipedia.org/wiki/Listă_de_palate_din_România"
+    ]
+  }
+}
