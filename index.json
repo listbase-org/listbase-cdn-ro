@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-24T02:21:40.842Z",
-  "total_datasets": 611,
-  "total_records": 176096,
+  "generated": "2026-12-25T02:14:54.362Z",
+  "total_datasets": 612,
+  "total_records": 176231,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "society",
@@ -15441,6 +15441,29 @@
         "xlsx": {
           "name": "ro-membrii-academiei-romane_RO.xlsx",
           "size": 51362
+        }
+      }
+    },
+    {
+      "id": "ro-minerale-din-romania",
+      "name": "Minerale din România",
+      "category": "science",
+      "record_count": 135,
+      "columns": [
+        "mineral",
+        "occurrence_area"
+      ],
+      "source": "https://ro.wikipedia.org/wiki/Listă_de_minerale_din_România",
+      "updated": "2026-12",
+      "size": 13601,
+      "files": {
+        "csv": {
+          "name": "ro-minerale-din-romania_RO.csv",
+          "size": 4776
+        },
+        "xlsx": {
+          "name": "ro-minerale-din-romania_RO.xlsx",
+          "size": 10141
         }
       }
     },

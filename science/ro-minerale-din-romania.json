@@ -1,0 +1,576 @@
+{
+  "id": "ro-minerale-din-romania",
+  "name": "Minerale din România",
+  "title": "Minerale din România",
+  "description": "Lista mineralelor întâlnite în România și zonele de proveniență ale acestora.",
+  "category": "science",
+  "source": "https://ro.wikipedia.org/wiki/Listă_de_minerale_din_România",
+  "source_url": "https://ro.wikipedia.org/wiki/Listă_de_minerale_din_România",
+  "updated": "2026-12",
+  "record_count": 135,
+  "columns": [
+    {
+      "key": "mineral",
+      "label": "Mineral",
+      "type": "string"
+    },
+    {
+      "key": "occurrence_area",
+      "label": "Occurrence Area",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "mineral": "Actinot",
+      "occurrence_area": "Carpații Orientali, Carpații Meridionali, Munții Apuseni, Masivul Bihor"
+    },
+    {
+      "mineral": "Adular",
+      "occurrence_area": "Munții Metaliferi, Baia Mare, Cavnic, Dobrogea de Nord, Carpații Meridionali, Oravița"
+    },
+    {
+      "mineral": "Albit",
+      "occurrence_area": "Banat"
+    },
+    {
+      "mineral": "Allanit",
+      "occurrence_area": "Munții Făgăraș, Munții Lotru, Munții Retezat, Munții Parâng, Muntele Mic, Oravița"
+    },
+    {
+      "mineral": "Almandin",
+      "occurrence_area": "Munții Preluca, Munții Rodnei, Munții Bistriței, Munții Lotru, Munții Godeanu"
+    },
+    {
+      "mineral": "Ametist",
+      "occurrence_area": "Banat, Nistru, Maramureș"
+    },
+    {
+      "mineral": "Analcim",
+      "occurrence_area": "Moldova Nouă, Oravița"
+    },
+    {
+      "mineral": "Anatas",
+      "occurrence_area": "Răzoare, Rodna, Deva"
+    },
+    {
+      "mineral": "Andaluzit",
+      "occurrence_area": "Baia Borșa, Răzoare, Ocna de Fier, Zărnești"
+    },
+    {
+      "mineral": "Andradit",
+      "occurrence_area": "Ocna de Fier"
+    },
+    {
+      "mineral": "Anglezit",
+      "occurrence_area": "Ilba, Bihor, Baia Borșa, Baia Sprie"
+    },
+    {
+      "mineral": "Anhidrit",
+      "occurrence_area": "Pucioasa"
+    },
+    {
+      "mineral": "Annabergit",
+      "occurrence_area": "Banat"
+    },
+    {
+      "mineral": "Anortit",
+      "occurrence_area": "Poeni"
+    },
+    {
+      "mineral": "Apatit",
+      "occurrence_area": "Carpații Orientali, Carpații Meridionali, Munții Apuseni"
+    },
+    {
+      "mineral": "Aragonit",
+      "occurrence_area": "Băile Herculane, Târgu Lăpuș"
+    },
+    {
+      "mineral": "Argentit",
+      "occurrence_area": "Ilba, Rodna"
+    },
+    {
+      "mineral": "Argint",
+      "occurrence_area": "Baia Mare, Sacarâmb"
+    },
+    {
+      "mineral": "Aur",
+      "occurrence_area": "Ilba, Baia Sprie, Dognecea"
+    },
+    {
+      "mineral": "Auripigment",
+      "occurrence_area": "Baia Mare"
+    },
+    {
+      "mineral": "Azurit",
+      "occurrence_area": "Oravița, Ocna de Fier"
+    },
+    {
+      "mineral": "Auricalcit",
+      "occurrence_area": "Ocna de Fier, Moldova Nouă"
+    },
+    {
+      "mineral": "Baritină",
+      "occurrence_area": "Poiana Mărului, Măcin, Rodna"
+    },
+    {
+      "mineral": "Bauxită",
+      "occurrence_area": "Munții Apuseni, Dobrogea, Carpații Orientali"
+    },
+    {
+      "mineral": "Beril",
+      "occurrence_area": "Muntele Mic"
+    },
+    {
+      "mineral": "Biotit",
+      "occurrence_area": "Ocna de Fier, Oravița"
+    },
+    {
+      "mineral": "Blenda",
+      "occurrence_area": "Baia Mare"
+    },
+    {
+      "mineral": "Bornit",
+      "occurrence_area": "Moldova Nouă, Oravița"
+    },
+    {
+      "mineral": "Boulangerit",
+      "occurrence_area": "Herja"
+    },
+    {
+      "mineral": "Bournonit",
+      "occurrence_area": "Rodna"
+    },
+    {
+      "mineral": "Bronzit",
+      "occurrence_area": "Rășinari"
+    },
+    {
+      "mineral": "Calcedonie",
+      "occurrence_area": "Carpații Orientali, Munții Apuseni"
+    },
+    {
+      "mineral": "Calcită",
+      "occurrence_area": "Ocna de Fier, Muntii Rodna"
+    },
+    {
+      "mineral": "Calcopirita",
+      "occurrence_area": "Rodna, Nistru"
+    },
+    {
+      "mineral": "Celestină",
+      "occurrence_area": "Dumbrava"
+    },
+    {
+      "mineral": "Ceruzit",
+      "occurrence_area": "Colțești"
+    },
+    {
+      "mineral": "Chihlimbar",
+      "occurrence_area": "Slănic Moldova, Colți"
+    },
+    {
+      "mineral": "Cinabru",
+      "occurrence_area": "Ilba"
+    },
+    {
+      "mineral": "Cobaltit",
+      "occurrence_area": "Oravița, Lipova, Ilba"
+    },
+    {
+      "mineral": "Corindon",
+      "occurrence_area": "Pietroasa, Poeni, Sasar, Caprioara"
+    },
+    {
+      "mineral": "Covelit",
+      "occurrence_area": "Cavnic, Herja"
+    },
+    {
+      "mineral": "Crisocol",
+      "occurrence_area": "Ocna de Fier"
+    },
+    {
+      "mineral": "Cuarț",
+      "occurrence_area": "Munții Banat, Munții Apuseni, Carpații Orientali"
+    },
+    {
+      "mineral": "Cuarțit",
+      "occurrence_area": "Hațeg"
+    },
+    {
+      "mineral": "Cuprit",
+      "occurrence_area": "Oravița, Dognecea, Ocna de Fier"
+    },
+    {
+      "mineral": "Cupru",
+      "occurrence_area": "Pietroasa, Deva, Sacarâmb"
+    },
+    {
+      "mineral": "Dacit",
+      "occurrence_area": "Baia Mare, Băișoara, Poieni, Iara"
+    },
+    {
+      "mineral": "Desmin",
+      "occurrence_area": "Moldova Nouă"
+    },
+    {
+      "mineral": "Diaspor",
+      "occurrence_area": "Dobrești, Bratca"
+    },
+    {
+      "mineral": "Diopsid",
+      "occurrence_area": "Ocna de Fier, Greci"
+    },
+    {
+      "mineral": "Dioptaz",
+      "occurrence_area": "Bihor"
+    },
+    {
+      "mineral": "Disten",
+      "occurrence_area": "Munții Făgăraș, Munții Lotrului"
+    },
+    {
+      "mineral": "Dolomit",
+      "occurrence_area": "Măgura, Roșia Montană, Munții Poiana Ruscă"
+    },
+    {
+      "mineral": "Egirin",
+      "occurrence_area": "Dobrogea"
+    },
+    {
+      "mineral": "Enargit",
+      "occurrence_area": "Munții Metaliferi, Măcin, Carpații Orientali"
+    },
+    {
+      "mineral": "Epidot",
+      "occurrence_area": "Banat, Carpații Meridionali, Munții Apuseni, Dobrogea"
+    },
+    {
+      "mineral": "Epsomit",
+      "occurrence_area": "Roșia Montană, Tîrgu Ocna"
+    },
+    {
+      "mineral": "Eritrin",
+      "occurrence_area": "Oravița"
+    },
+    {
+      "mineral": "Fayalit",
+      "occurrence_area": "Carpații Meridionali"
+    },
+    {
+      "mineral": "Ferberit",
+      "occurrence_area": "Oravița"
+    },
+    {
+      "mineral": "Flogopit",
+      "occurrence_area": "Ditrău, Ocna de Fier"
+    },
+    {
+      "mineral": "Fluorină",
+      "occurrence_area": "Rodna, Moldova Nouă"
+    },
+    {
+      "mineral": "Franklinit",
+      "occurrence_area": "Ocna de Fier"
+    },
+    {
+      "mineral": "Galenă",
+      "occurrence_area": "Baia Mare, Cavnic, Ocna de Fier"
+    },
+    {
+      "mineral": "Gibbsit",
+      "occurrence_area": "Munții Bihor"
+    },
+    {
+      "mineral": "Gips",
+      "occurrence_area": "Carpații Orientali"
+    },
+    {
+      "mineral": "Glaucofan",
+      "occurrence_area": "Tincova, Iacobeni"
+    },
+    {
+      "mineral": "Glauconit",
+      "occurrence_area": "Cernavodă"
+    },
+    {
+      "mineral": "Goethit",
+      "occurrence_area": "Razoare, Carlibaba"
+    },
+    {
+      "mineral": "Grafit",
+      "occurrence_area": "Baia de Fier"
+    },
+    {
+      "mineral": "Granatil",
+      "occurrence_area": "Moldova Nouă, Ocna de Fier, Dognecea, Munții Lotrului, Munții Rodnei, Munții Bistriței"
+    },
+    {
+      "mineral": "Hauerit",
+      "occurrence_area": "Moneasa"
+    },
+    {
+      "mineral": "Hausmanit",
+      "occurrence_area": "Iacobeni, Vatra Dornei"
+    },
+    {
+      "mineral": "Hedenbergit",
+      "occurrence_area": "Oravița"
+    },
+    {
+      "mineral": "Hematit",
+      "occurrence_area": "Iacobeni, Păltiniș"
+    },
+    {
+      "mineral": "Hemimorfit",
+      "occurrence_area": "Ocna de Fier"
+    },
+    {
+      "mineral": "Heulandit",
+      "occurrence_area": "Căprioara"
+    },
+    {
+      "mineral": "Hidromagnezit",
+      "occurrence_area": "Tisovița"
+    },
+    {
+      "mineral": "Hornblendă",
+      "occurrence_area": "Dobrogea, Munții Apuseni, Munții Căpățânii"
+    },
+    {
+      "mineral": "Ilmenit",
+      "occurrence_area": "Carpații Meridionali, Carpații Orientali, Carpații Occidentali"
+    },
+    {
+      "mineral": "Ilvait",
+      "occurrence_area": "Dognecea"
+    },
+    {
+      "mineral": "Jamesonit",
+      "occurrence_area": "Baia Mare, Rodna"
+    },
+    {
+      "mineral": "Kainit",
+      "occurrence_area": "Târgu Ocna"
+    },
+    {
+      "mineral": "Kerargirit",
+      "occurrence_area": "Rodna"
+    },
+    {
+      "mineral": "Labradorit",
+      "occurrence_area": "Munții Drocea"
+    },
+    {
+      "mineral": "Lepidolit",
+      "occurrence_area": "Tălmaciu"
+    },
+    {
+      "mineral": "Limonit",
+      "occurrence_area": "Banat, Maramures"
+    },
+    {
+      "mineral": "Lotrit",
+      "occurrence_area": "Masivul Parâng"
+    },
+    {
+      "mineral": "Magnetit",
+      "occurrence_area": "Greci, Măcin, Harghita, Ocna de Fier, Roșia Montană"
+    },
+    {
+      "mineral": "Magnezit",
+      "occurrence_area": "Rodna, Techirghiol"
+    },
+    {
+      "mineral": "Malachit",
+      "occurrence_area": "Măcin, Baia de Aramă, Colțești"
+    },
+    {
+      "mineral": "Manganit",
+      "occurrence_area": "Moneasa, Telicu"
+    },
+    {
+      "mineral": "Marcasită",
+      "occurrence_area": "Căpeni, Lupeni"
+    },
+    {
+      "mineral": "Molibdenit",
+      "occurrence_area": "Tergova"
+    },
+    {
+      "mineral": "Muscovit",
+      "occurrence_area": "Razoare"
+    },
+    {
+      "mineral": "Nagyagit",
+      "occurrence_area": "Baia de Arieș"
+    },
+    {
+      "mineral": "Natrolit",
+      "occurrence_area": "Crăciunești, Banat"
+    },
+    {
+      "mineral": "Nefelin",
+      "occurrence_area": "Ditrău, Orșova"
+    },
+    {
+      "mineral": "Nichelină",
+      "occurrence_area": "Oravița"
+    },
+    {
+      "mineral": "Oficalcit",
+      "occurrence_area": "Banat"
+    },
+    {
+      "mineral": "Olivină",
+      "occurrence_area": "Oravița, Ocna de Fier, Moldova Nouă"
+    },
+    {
+      "mineral": "Ortoză",
+      "occurrence_area": "Teregova"
+    },
+    {
+      "mineral": "Pirargirit",
+      "occurrence_area": "Zlatna"
+    },
+    {
+      "mineral": "Pirită",
+      "occurrence_area": "Poiana Mărului"
+    },
+    {
+      "mineral": "Pirofilit",
+      "occurrence_area": "Băiuț"
+    },
+    {
+      "mineral": "Piroluzit",
+      "occurrence_area": "Ilba, Baia Sprie"
+    },
+    {
+      "mineral": "Piromorfit",
+      "occurrence_area": "Cavnic, Ocna de Fier"
+    },
+    {
+      "mineral": "Pirotină",
+      "occurrence_area": "Rodna"
+    },
+    {
+      "mineral": "Platina",
+      "occurrence_area": "Pianul de Sus"
+    },
+    {
+      "mineral": "Prehnit",
+      "occurrence_area": "Munții Făgăraș"
+    },
+    {
+      "mineral": "Proustit",
+      "occurrence_area": "Roșia Montană"
+    },
+    {
+      "mineral": "Realgar",
+      "occurrence_area": "Moldova Nouă"
+    },
+    {
+      "mineral": "Rodocrozit",
+      "occurrence_area": "Ciocănești, Iacobeni"
+    },
+    {
+      "mineral": "Rodonit",
+      "occurrence_area": "Ilba, Baia Sprie"
+    },
+    {
+      "mineral": "Rutil",
+      "occurrence_area": "Carpații Meridionali, Dobrogea"
+    },
+    {
+      "mineral": "Scheelit",
+      "occurrence_area": "Baia Mare,"
+    },
+    {
+      "mineral": "Sfen",
+      "occurrence_area": "Munții Măcin, Munții Apuseni"
+    },
+    {
+      "mineral": "Siderit",
+      "occurrence_area": "Cavnic, Rodna"
+    },
+    {
+      "mineral": "Silvanit",
+      "occurrence_area": "Baia de Arieș"
+    },
+    {
+      "mineral": "Smithsonit",
+      "occurrence_area": "Cavnic"
+    },
+    {
+      "mineral": "Sodalit",
+      "occurrence_area": "Masivul Ditrău"
+    },
+    {
+      "mineral": "Spodumen",
+      "occurrence_area": "Carpații Meridionali"
+    },
+    {
+      "mineral": "Staurolit",
+      "occurrence_area": "Munții Făgăraș, Munții Poiana Ruscă"
+    },
+    {
+      "mineral": "Stibină",
+      "occurrence_area": "Cavnic"
+    },
+    {
+      "mineral": "Sulf",
+      "occurrence_area": "Pucioasa"
+    },
+    {
+      "mineral": "Talc",
+      "occurrence_area": "Cerișor"
+    },
+    {
+      "mineral": "Tetraedrit",
+      "occurrence_area": "Deva"
+    },
+    {
+      "mineral": "Tremolit",
+      "occurrence_area": "Oravița, Ocna de Fier"
+    },
+    {
+      "mineral": "Turmalină",
+      "occurrence_area": "Munții Retezat, Dobrogea"
+    },
+    {
+      "mineral": "Vezuvianit",
+      "occurrence_area": "Oravița, Ocna de Fier"
+    },
+    {
+      "mineral": "Vivianit",
+      "occurrence_area": "Roșia Montană, Sibiu, Deva"
+    },
+    {
+      "mineral": "Wawellit",
+      "occurrence_area": "Cavnic"
+    },
+    {
+      "mineral": "Wolastonit",
+      "occurrence_area": "Răzoare"
+    },
+    {
+      "mineral": "Wolframit",
+      "occurrence_area": "Cavnic"
+    },
+    {
+      "mineral": "Zoizit",
+      "occurrence_area": "Moldova Nouă, Ocna de Fier"
+    }
+  ],
+  "meta": {
+    "title": "Minerale din România - Free Download",
+    "description": "Lista mineralelor întâlnite în România și zonele de proveniență ale acestora. Contains 135 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Minerale din România | ListBase",
+    "seo_description": "Download Minerale din România — 135 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 135 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ro.wikipedia.org/wiki/Listă_de_minerale_din_România"
+    ]
+  }
+}
