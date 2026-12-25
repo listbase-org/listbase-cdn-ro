@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-25T02:14:54.362Z",
-  "total_datasets": 612,
-  "total_records": 176231,
+  "generated": "2026-12-25T02:15:03.919Z",
+  "total_datasets": 613,
+  "total_records": 176391,
   "categories": [
     {
       "id": "agriculture",
@@ -70,7 +70,7 @@
     },
     {
       "id": "science",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "society",
@@ -15521,6 +15521,34 @@
         "xlsx": {
           "name": "ro-reptile-din-romania_RO.xlsx",
           "size": 8820
+        }
+      }
+    },
+    {
+      "id": "ro-statii-meteorologice",
+      "name": "Stații meteorologice din România",
+      "category": "science",
+      "record_count": 160,
+      "columns": [
+        "number",
+        "station",
+        "station_code",
+        "altitude_m",
+        "coordinates_dms",
+        "latitude",
+        "longitude"
+      ],
+      "source": "https://ro.wikipedia.org/wiki/Listă_de_stații_meteorologice_din_România",
+      "updated": "2026-12",
+      "size": 40335,
+      "files": {
+        "csv": {
+          "name": "ro-statii-meteorologice_RO.csv",
+          "size": 13578
+        },
+        "xlsx": {
+          "name": "ro-statii-meteorologice_RO.xlsx",
+          "size": 17213
         }
       }
     },

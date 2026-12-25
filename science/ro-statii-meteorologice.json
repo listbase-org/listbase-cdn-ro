@@ -1,0 +1,1501 @@
+{
+  "id": "ro-statii-meteorologice",
+  "name": "Stații meteorologice din România",
+  "title": "Stații meteorologice din România",
+  "description": "Lista stațiilor meteorologice din România cu codul stației, altitudinea și coordonatele geografice.",
+  "category": "science",
+  "source": "https://ro.wikipedia.org/wiki/Listă_de_stații_meteorologice_din_România",
+  "source_url": "https://ro.wikipedia.org/wiki/Listă_de_stații_meteorologice_din_România",
+  "updated": "2026-12",
+  "record_count": 160,
+  "columns": [
+    {
+      "key": "number",
+      "label": "Number",
+      "type": "number"
+    },
+    {
+      "key": "station",
+      "label": "Station",
+      "type": "string"
+    },
+    {
+      "key": "station_code",
+      "label": "Station Code",
+      "type": "number"
+    },
+    {
+      "key": "altitude_m",
+      "label": "Altitude M",
+      "type": "number"
+    },
+    {
+      "key": "coordinates_dms",
+      "label": "Coordinates Dms",
+      "type": "string"
+    },
+    {
+      "key": "latitude",
+      "label": "Latitude",
+      "type": "number"
+    },
+    {
+      "key": "longitude",
+      "label": "Longitude",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "number": "1",
+      "station": "Adamclisi",
+      "station_code": "15479",
+      "altitude_m": "158",
+      "coordinates_dms": "44°05′17″N 27°57′58″E",
+      "latitude": "44.088",
+      "longitude": "27.966"
+    },
+    {
+      "number": "2",
+      "station": "Adjud",
+      "station_code": "15219",
+      "altitude_m": "101",
+      "coordinates_dms": "46°06′18″N 27°10′12″E",
+      "latitude": "46.105",
+      "longitude": "27.17"
+    },
+    {
+      "number": "3",
+      "station": "Alba Iulia",
+      "station_code": "15208",
+      "altitude_m": "246",
+      "coordinates_dms": "46°03′50″N 23°33′47″E",
+      "latitude": "46.064",
+      "longitude": "23.563"
+    },
+    {
+      "number": "4",
+      "station": "Alexandria",
+      "station_code": "15489",
+      "altitude_m": "75",
+      "coordinates_dms": "43°58′41″N 25°21′11″E",
+      "latitude": "43.978",
+      "longitude": "25.353"
+    },
+    {
+      "number": "5",
+      "station": "Apa Neagră",
+      "station_code": "15341",
+      "altitude_m": "250",
+      "coordinates_dms": "44°59′49″N 22°51′36″E",
+      "latitude": "44.997",
+      "longitude": "22.86"
+    },
+    {
+      "number": "6",
+      "station": "Arad",
+      "station_code": "15200",
+      "altitude_m": "117",
+      "coordinates_dms": "46°08′02″N 21°21′14″E",
+      "latitude": "46.134",
+      "longitude": "21.354"
+    },
+    {
+      "number": "7",
+      "station": "Bacău",
+      "station_code": "15150",
+      "altitude_m": "174",
+      "coordinates_dms": "46°33′29″N 26°53′49″E",
+      "latitude": "46.558",
+      "longitude": "26.897"
+    },
+    {
+      "number": "8",
+      "station": "Bâcleș",
+      "station_code": "15412",
+      "altitude_m": "313",
+      "coordinates_dms": "44°28′34″N 23°06′47″E",
+      "latitude": "44.476",
+      "longitude": "23.113"
+    },
+    {
+      "number": "9",
+      "station": "Baia Mare",
+      "station_code": "15014",
+      "altitude_m": "186",
+      "coordinates_dms": "47°39′40″N 23°28′23″E",
+      "latitude": "47.661",
+      "longitude": "23.473"
+    },
+    {
+      "number": "10",
+      "station": "Băile Herculane",
+      "station_code": "15366",
+      "altitude_m": "190",
+      "coordinates_dms": "44°52′52″N 22°24′58″E",
+      "latitude": "44.881",
+      "longitude": "22.416"
+    },
+    {
+      "number": "11",
+      "station": "Băilești",
+      "station_code": "15465",
+      "altitude_m": "57",
+      "coordinates_dms": "44°01′44″N 23°19′52″E",
+      "latitude": "44.029",
+      "longitude": "23.331"
+    },
+    {
+      "number": "12",
+      "station": "Băișoara",
+      "station_code": "15163",
+      "altitude_m": "1360",
+      "coordinates_dms": "46°32′06″N 23°18′36″E",
+      "latitude": "46.535",
+      "longitude": "23.31"
+    },
+    {
+      "number": "13",
+      "station": "Bâlea Lac",
+      "station_code": "15279",
+      "altitude_m": "2070",
+      "coordinates_dms": "45°36′14″N 24°36′54″E",
+      "latitude": "45.604",
+      "longitude": "24.615"
+    },
+    {
+      "number": "14",
+      "station": "Banloc",
+      "station_code": "15289",
+      "altitude_m": "83",
+      "coordinates_dms": "45°22′59″N 21°08′10″E",
+      "latitude": "45.383",
+      "longitude": "21.136"
+    },
+    {
+      "number": "15",
+      "station": "Baraolt",
+      "station_code": "15215",
+      "altitude_m": "508",
+      "coordinates_dms": "46°04′52″N 25°35′46″E",
+      "latitude": "46.081",
+      "longitude": "25.596"
+    },
+    {
+      "number": "16",
+      "station": "Bârlad",
+      "station_code": "15197",
+      "altitude_m": "172",
+      "coordinates_dms": "46°13′59″N 27°38′38″E",
+      "latitude": "46.233",
+      "longitude": "27.644"
+    },
+    {
+      "number": "17",
+      "station": "Bârnova",
+      "station_code": "15094",
+      "altitude_m": "396",
+      "coordinates_dms": "47°00′43″N 27°34′55″E",
+      "latitude": "47.012",
+      "longitude": "27.582"
+    },
+    {
+      "number": "18",
+      "station": "Batoș",
+      "station_code": "15124",
+      "altitude_m": "449",
+      "coordinates_dms": "46°53′10″N 24°38′42″E",
+      "latitude": "46.886",
+      "longitude": "24.645"
+    },
+    {
+      "number": "19",
+      "station": "Bechet",
+      "station_code": "15494",
+      "altitude_m": "36",
+      "coordinates_dms": "43°47′24″N 23°56′38″E",
+      "latitude": "43.79",
+      "longitude": "23.944"
+    },
+    {
+      "number": "20",
+      "station": "Bisoca",
+      "station_code": "15285",
+      "altitude_m": "850",
+      "coordinates_dms": "45°32′56″N 26°42′36″E",
+      "latitude": "45.549",
+      "longitude": "26.71"
+    },
+    {
+      "number": "21",
+      "station": "Bistrița",
+      "station_code": "15085",
+      "altitude_m": "366",
+      "coordinates_dms": "47°08′56″N 24°30′50″E",
+      "latitude": "47.149",
+      "longitude": "24.514"
+    },
+    {
+      "number": "22",
+      "station": "Blaj",
+      "station_code": "15209",
+      "altitude_m": "337",
+      "coordinates_dms": "46°10′41″N 23°56′06″E",
+      "latitude": "46.178",
+      "longitude": "23.935"
+    },
+    {
+      "number": "23",
+      "station": "Boița",
+      "station_code": "15277",
+      "altitude_m": "518",
+      "coordinates_dms": "45°39′11″N 24°16′19″E",
+      "latitude": "45.653",
+      "longitude": "24.272"
+    },
+    {
+      "number": "24",
+      "station": "Borod",
+      "station_code": "15095",
+      "altitude_m": "333",
+      "coordinates_dms": "46°59′38″N 22°35′24″E",
+      "latitude": "46.994",
+      "longitude": "22.59"
+    },
+    {
+      "number": "25",
+      "station": "Botoșani",
+      "station_code": "15020",
+      "altitude_m": "161",
+      "coordinates_dms": "47°44′10″N 26°38′46″E",
+      "latitude": "47.736",
+      "longitude": "26.646"
+    },
+    {
+      "number": "26",
+      "station": "Bozovici",
+      "station_code": "15364",
+      "altitude_m": "256",
+      "coordinates_dms": "44°55′05″N 22°00′22″E",
+      "latitude": "44.918",
+      "longitude": "22.006"
+    },
+    {
+      "number": "27",
+      "station": "Brăila",
+      "station_code": "15333",
+      "altitude_m": "15",
+      "coordinates_dms": "45°12′25″N 27°55′12″E",
+      "latitude": "45.207",
+      "longitude": "27.92"
+    },
+    {
+      "number": "28",
+      "station": "Brașov-Ghimbav",
+      "station_code": "15300",
+      "altitude_m": "534",
+      "coordinates_dms": "45°41′46″N 25°31′34″E",
+      "latitude": "45.696",
+      "longitude": "25.526"
+    },
+    {
+      "number": "29",
+      "station": "Bucin",
+      "station_code": "15148",
+      "altitude_m": "1282",
+      "coordinates_dms": "46°38′56″N 25°17′49″E",
+      "latitude": "46.649",
+      "longitude": "25.297"
+    },
+    {
+      "number": "30",
+      "station": "București Afumați",
+      "station_code": "15421",
+      "altitude_m": "90",
+      "coordinates_dms": "44°30′00″N 26°12′47″E",
+      "latitude": "44.5",
+      "longitude": "26.213"
+    },
+    {
+      "number": "31",
+      "station": "București Băneasa",
+      "station_code": "15420",
+      "altitude_m": "90",
+      "coordinates_dms": "44°30′36″N 26°04′41″E",
+      "latitude": "44.51",
+      "longitude": "26.078"
+    },
+    {
+      "number": "32",
+      "station": "București Filaret",
+      "station_code": "15422",
+      "altitude_m": "82",
+      "coordinates_dms": "44°24′43″N 26°05′38″E",
+      "latitude": "44.412",
+      "longitude": "26.094"
+    },
+    {
+      "number": "33",
+      "station": "Buzău",
+      "station_code": "15350",
+      "altitude_m": "97",
+      "coordinates_dms": "45°07′59″N 26°51′07″E",
+      "latitude": "45.133",
+      "longitude": "26.852"
+    },
+    {
+      "number": "34",
+      "station": "Calafat",
+      "station_code": "15482",
+      "altitude_m": "61",
+      "coordinates_dms": "43°59′06″N 22°56′46″E",
+      "latitude": "43.985",
+      "longitude": "22.946"
+    },
+    {
+      "number": "35",
+      "station": "Călărași",
+      "station_code": "15460",
+      "altitude_m": "19",
+      "coordinates_dms": "44°12′22″N 27°20′17″E",
+      "latitude": "44.206",
+      "longitude": "27.338"
+    },
+    {
+      "number": "36",
+      "station": "Călimani Rețițiș",
+      "station_code": "15088",
+      "altitude_m": "2022",
+      "coordinates_dms": "47°05′53″N 25°14′46″E",
+      "latitude": "47.098",
+      "longitude": "25.246"
+    },
+    {
+      "number": "37",
+      "station": "Câmpeni",
+      "station_code": "15162",
+      "altitude_m": "591",
+      "coordinates_dms": "46°21′50″N 23°02′24″E",
+      "latitude": "46.364",
+      "longitude": "23.04"
+    },
+    {
+      "number": "38",
+      "station": "Câmpina",
+      "station_code": "15349",
+      "altitude_m": "461",
+      "coordinates_dms": "45°08′38″N 25°43′59″E",
+      "latitude": "45.144",
+      "longitude": "25.733"
+    },
+    {
+      "number": "39",
+      "station": "Câmpulung Muscel",
+      "station_code": "15324",
+      "altitude_m": "681",
+      "coordinates_dms": "45°16′30″N 25°02′13″E",
+      "latitude": "45.275",
+      "longitude": "25.037"
+    },
+    {
+      "number": "40",
+      "station": "Caracal",
+      "station_code": "15469",
+      "altitude_m": "106",
+      "coordinates_dms": "44°06′00″N 24°21′25″E",
+      "latitude": "44.1",
+      "longitude": "24.357"
+    },
+    {
+      "number": "41",
+      "station": "Caransebeș",
+      "station_code": "15292",
+      "altitude_m": "241",
+      "coordinates_dms": "45°25′01″N 22°13′44″E",
+      "latitude": "45.417",
+      "longitude": "22.229"
+    },
+    {
+      "number": "42",
+      "station": "Ceahlău Toaca",
+      "station_code": "15108",
+      "altitude_m": "1897",
+      "coordinates_dms": "46°58′41″N 25°57′00″E",
+      "latitude": "46.978",
+      "longitude": "25.95"
+    },
+    {
+      "number": "43",
+      "station": "Cernavodă",
+      "station_code": "15445",
+      "altitude_m": "87",
+      "coordinates_dms": "44°20′46″N 28°02′38″E",
+      "latitude": "44.346",
+      "longitude": "28.044"
+    },
+    {
+      "number": "44",
+      "station": "Chișineu-Criș",
+      "station_code": "15136",
+      "altitude_m": "96",
+      "coordinates_dms": "46°31′08″N 21°32′31″E",
+      "latitude": "46.519",
+      "longitude": "21.542"
+    },
+    {
+      "number": "45",
+      "station": "Cluj-Napoca",
+      "station_code": "15120",
+      "altitude_m": "410",
+      "coordinates_dms": "46°46′41″N 23°34′16″E",
+      "latitude": "46.778",
+      "longitude": "23.571"
+    },
+    {
+      "number": "46",
+      "station": "Constanța",
+      "station_code": "15480",
+      "altitude_m": "13",
+      "coordinates_dms": "44°12′50″N 28°38′46″E",
+      "latitude": "44.214",
+      "longitude": "28.646"
+    },
+    {
+      "number": "47",
+      "station": "Constanța dig",
+      "station_code": "15483",
+      "altitude_m": "0",
+      "coordinates_dms": "44°13′12″N 28°38′56″E",
+      "latitude": "44.22",
+      "longitude": "28.649"
+    },
+    {
+      "number": "48",
+      "station": "Corugea",
+      "station_code": "15408",
+      "altitude_m": "219",
+      "coordinates_dms": "44°44′02″N 28°20′31″E",
+      "latitude": "44.734",
+      "longitude": "28.342"
+    },
+    {
+      "number": "49",
+      "station": "Cotnari",
+      "station_code": "15056",
+      "altitude_m": "289",
+      "coordinates_dms": "47°21′29″N 26°55′34″E",
+      "latitude": "47.358",
+      "longitude": "26.926"
+    },
+    {
+      "number": "50",
+      "station": "Craiova",
+      "station_code": "15450",
+      "altitude_m": "192",
+      "coordinates_dms": "44°18′36″N 23°52′01″E",
+      "latitude": "44.31",
+      "longitude": "23.867"
+    },
+    {
+      "number": "51",
+      "station": "Cuntu , Munții Țarcu",
+      "station_code": "15316",
+      "altitude_m": "1456",
+      "coordinates_dms": "45°18′00″N 22°30′04″E",
+      "latitude": "45.3",
+      "longitude": "22.501"
+    },
+    {
+      "number": "52",
+      "station": "Curtea de Argeș",
+      "station_code": "15347",
+      "altitude_m": "448",
+      "coordinates_dms": "45°10′44″N 24°40′12″E",
+      "latitude": "45.179",
+      "longitude": "24.67"
+    },
+    {
+      "number": "53",
+      "station": "Darabani",
+      "station_code": "15000",
+      "altitude_m": "259",
+      "coordinates_dms": "48°11′42″N 26°34′23″E",
+      "latitude": "48.195",
+      "longitude": "26.573"
+    },
+    {
+      "number": "54",
+      "station": "Dej",
+      "station_code": "15083",
+      "altitude_m": "232",
+      "coordinates_dms": "47°07′41″N 23°53′56″E",
+      "latitude": "47.128",
+      "longitude": "23.899"
+    },
+    {
+      "number": "55",
+      "station": "Deva",
+      "station_code": "15230",
+      "altitude_m": "240",
+      "coordinates_dms": "45°51′54″N 22°53′56″E",
+      "latitude": "45.865",
+      "longitude": "22.899"
+    },
+    {
+      "number": "56",
+      "station": "Drăgășani",
+      "station_code": "15395",
+      "altitude_m": "280",
+      "coordinates_dms": "44°39′54″N 24°14′13″E",
+      "latitude": "44.665",
+      "longitude": "24.237"
+    },
+    {
+      "number": "57",
+      "station": "Drobeta-Turnu Severin",
+      "station_code": "15410",
+      "altitude_m": "77",
+      "coordinates_dms": "44°37′34″N 22°37′34″E",
+      "latitude": "44.626",
+      "longitude": "22.626"
+    },
+    {
+      "number": "58",
+      "station": "Dumbrăveni",
+      "station_code": "15189",
+      "altitude_m": "318",
+      "coordinates_dms": "46°13′41″N 24°35′31″E",
+      "latitude": "46.228",
+      "longitude": "24.592"
+    },
+    {
+      "number": "59",
+      "station": "Dumbrăvița de Codru",
+      "station_code": "15138",
+      "altitude_m": "586",
+      "coordinates_dms": "46°38′42″N 22°10′16″E",
+      "latitude": "46.645",
+      "longitude": "22.171"
+    },
+    {
+      "number": "60",
+      "station": "Făgăraș",
+      "station_code": "15235",
+      "altitude_m": "428",
+      "coordinates_dms": "45°50′10″N 24°56′06″E",
+      "latitude": "45.836",
+      "longitude": "24.935"
+    },
+    {
+      "number": "61",
+      "station": "Fetești",
+      "station_code": "15444",
+      "altitude_m": "58",
+      "coordinates_dms": "44°23′31″N 27°50′20″E",
+      "latitude": "44.392",
+      "longitude": "27.839"
+    },
+    {
+      "number": "62",
+      "station": "Focșani",
+      "station_code": "15264",
+      "altitude_m": "57",
+      "coordinates_dms": "45°41′17″N 27°12′00″E",
+      "latitude": "45.688",
+      "longitude": "27.2"
+    },
+    {
+      "number": "63",
+      "station": "Fundata",
+      "station_code": "15301",
+      "altitude_m": "1384",
+      "coordinates_dms": "45°25′52″N 25°16′19″E",
+      "latitude": "45.431",
+      "longitude": "25.272"
+    },
+    {
+      "number": "64",
+      "station": "Galați",
+      "station_code": "15310",
+      "altitude_m": "69",
+      "coordinates_dms": "45°28′23″N 28°01′55″E",
+      "latitude": "45.473",
+      "longitude": "28.032"
+    },
+    {
+      "number": "65",
+      "station": "Giurgiu",
+      "station_code": "15491",
+      "altitude_m": "24",
+      "coordinates_dms": "43°52′30″N 25°55′59″E",
+      "latitude": "43.875",
+      "longitude": "25.933"
+    },
+    {
+      "number": "66",
+      "station": "Gorgova",
+      "station_code": "15336",
+      "altitude_m": "1",
+      "coordinates_dms": "45°10′34″N 29°09′07″E",
+      "latitude": "45.176",
+      "longitude": "29.152"
+    },
+    {
+      "number": "67",
+      "station": "Grivița",
+      "station_code": "15405",
+      "altitude_m": "50",
+      "coordinates_dms": "44°44′28″N 27°17′42″E",
+      "latitude": "44.741",
+      "longitude": "27.295"
+    },
+    {
+      "number": "68",
+      "station": "Gura Portiței",
+      "station_code": "15428",
+      "altitude_m": "2",
+      "coordinates_dms": "44°41′24″N 28°59′56″E",
+      "latitude": "44.69",
+      "longitude": "28.999"
+    },
+    {
+      "number": "69",
+      "station": "Gurahonț",
+      "station_code": "15182",
+      "altitude_m": "177",
+      "coordinates_dms": "46°16′44″N 22°19′59″E",
+      "latitude": "46.279",
+      "longitude": "22.333"
+    },
+    {
+      "number": "70",
+      "station": "Hârșova",
+      "station_code": "15406",
+      "altitude_m": "38",
+      "coordinates_dms": "44°41′31″N 27°57′50″E",
+      "latitude": "44.692",
+      "longitude": "27.964"
+    },
+    {
+      "number": "71",
+      "station": "Holod",
+      "station_code": "15117",
+      "altitude_m": "163",
+      "coordinates_dms": "46°47′20″N 22°06′43″E",
+      "latitude": "46.789",
+      "longitude": "22.112"
+    },
+    {
+      "number": "72",
+      "station": "Horezu 1550",
+      "station_code": "15343",
+      "altitude_m": "1555",
+      "coordinates_dms": "45°15′18″N 23°56′53″E",
+      "latitude": "45.255",
+      "longitude": "23.948"
+    },
+    {
+      "number": "73",
+      "station": "Huedin",
+      "station_code": "15099",
+      "altitude_m": "560",
+      "coordinates_dms": "46°51′25″N 23°01′59″E",
+      "latitude": "46.857",
+      "longitude": "23.033"
+    },
+    {
+      "number": "74",
+      "station": "Iași",
+      "station_code": "15090",
+      "altitude_m": "74",
+      "coordinates_dms": "47°09′47″N 27°37′37″E",
+      "latitude": "47.163",
+      "longitude": "27.627"
+    },
+    {
+      "number": "75",
+      "station": "Iezer",
+      "station_code": "15033",
+      "altitude_m": "1785",
+      "coordinates_dms": "47°36′11″N 24°38′56″E",
+      "latitude": "47.603",
+      "longitude": "24.649"
+    },
+    {
+      "number": "76",
+      "station": "Întorsura Buzăului",
+      "station_code": "15261",
+      "altitude_m": "707",
+      "coordinates_dms": "45°40′05″N 26°03′25″E",
+      "latitude": "45.668",
+      "longitude": "26.057"
+    },
+    {
+      "number": "77",
+      "station": "Jimbolia",
+      "station_code": "15245",
+      "altitude_m": "79",
+      "coordinates_dms": "45°46′52″N 20°42′07″E",
+      "latitude": "45.781",
+      "longitude": "20.702"
+    },
+    {
+      "number": "78",
+      "station": "Joseni",
+      "station_code": "15127",
+      "altitude_m": "750",
+      "coordinates_dms": "46°42′22″N 25°30′47″E",
+      "latitude": "46.706",
+      "longitude": "25.513"
+    },
+    {
+      "number": "79",
+      "station": "Jurilovca",
+      "station_code": "15409",
+      "altitude_m": "38",
+      "coordinates_dms": "44°45′58″N 28°52′34″E",
+      "latitude": "44.766",
+      "longitude": "28.876"
+    },
+    {
+      "number": "80",
+      "station": "Lăcăuți , Munții Vrancei",
+      "station_code": "15262",
+      "altitude_m": "1776",
+      "coordinates_dms": "45°49′26″N 26°22′34″E",
+      "latitude": "45.824",
+      "longitude": "26.376"
+    },
+    {
+      "number": "81",
+      "station": "Lugoj",
+      "station_code": "15270",
+      "altitude_m": "123",
+      "coordinates_dms": "45°41′13″N 21°55′59″E",
+      "latitude": "45.687",
+      "longitude": "21.933"
+    },
+    {
+      "number": "82",
+      "station": "Mahmudia",
+      "station_code": "15337",
+      "altitude_m": "168",
+      "coordinates_dms": "45°05′13″N 29°04′23″E",
+      "latitude": "45.087",
+      "longitude": "29.073"
+    },
+    {
+      "number": "83",
+      "station": "Mangalia",
+      "station_code": "15499",
+      "altitude_m": "6",
+      "coordinates_dms": "43°48′58″N 28°35′13″E",
+      "latitude": "43.816",
+      "longitude": "28.587"
+    },
+    {
+      "number": "84",
+      "station": "Medgidia",
+      "station_code": "15462",
+      "altitude_m": "70",
+      "coordinates_dms": "44°14′35″N 28°15′04″E",
+      "latitude": "44.243",
+      "longitude": "28.251"
+    },
+    {
+      "number": "85",
+      "station": "Miercurea Ciuc",
+      "station_code": "15170",
+      "altitude_m": "661",
+      "coordinates_dms": "46°22′16″N 25°46′23″E",
+      "latitude": "46.371",
+      "longitude": "25.773"
+    },
+    {
+      "number": "86",
+      "station": "Moldova Veche",
+      "station_code": "15388",
+      "altitude_m": "82",
+      "coordinates_dms": "44°43′19″N 21°37′59″E",
+      "latitude": "44.722",
+      "longitude": "21.633"
+    },
+    {
+      "number": "87",
+      "station": "Morărești",
+      "station_code": "15345",
+      "altitude_m": "548",
+      "coordinates_dms": "45°00′58″N 24°34′12″E",
+      "latitude": "45.016",
+      "longitude": "24.57"
+    },
+    {
+      "number": "88",
+      "station": "Negrești",
+      "station_code": "15113",
+      "altitude_m": "133",
+      "coordinates_dms": "46°50′17″N 27°26′31″E",
+      "latitude": "46.838",
+      "longitude": "27.442"
+    },
+    {
+      "number": "89",
+      "station": "Obârșia Lotrului",
+      "station_code": "15297",
+      "altitude_m": "1348",
+      "coordinates_dms": "45°26′06″N 23°37′52″E",
+      "latitude": "45.435",
+      "longitude": "23.631"
+    },
+    {
+      "number": "90",
+      "station": "Ocna Șugatag",
+      "station_code": "15015",
+      "altitude_m": "503",
+      "coordinates_dms": "47°46′37″N 23°56′24″E",
+      "latitude": "47.777",
+      "longitude": "23.94"
+    },
+    {
+      "number": "91",
+      "station": "Odorheiul Secuiesc",
+      "station_code": "15168",
+      "altitude_m": "523",
+      "coordinates_dms": "46°17′49″N 25°17′31″E",
+      "latitude": "46.297",
+      "longitude": "25.292"
+    },
+    {
+      "number": "92",
+      "station": "Oltenița",
+      "station_code": "15475",
+      "altitude_m": "15",
+      "coordinates_dms": "44°04′30″N 26°38′13″E",
+      "latitude": "44.075",
+      "longitude": "26.637"
+    },
+    {
+      "number": "93",
+      "station": "Oradea",
+      "station_code": "15080",
+      "altitude_m": "136",
+      "coordinates_dms": "47°02′10″N 21°53′46″E",
+      "latitude": "47.036",
+      "longitude": "21.896"
+    },
+    {
+      "number": "94",
+      "station": "Oravița",
+      "station_code": "15338",
+      "altitude_m": "309",
+      "coordinates_dms": "45°02′20″N 21°42′36″E",
+      "latitude": "45.039",
+      "longitude": "21.71"
+    },
+    {
+      "number": "95",
+      "station": "Păltiniș, Sibiu",
+      "station_code": "15254",
+      "altitude_m": "1453",
+      "coordinates_dms": "45°39′25″N 23°55′55″E",
+      "latitude": "45.657",
+      "longitude": "23.932"
+    },
+    {
+      "number": "96",
+      "station": "Parâng",
+      "station_code": "15320",
+      "altitude_m": "1548",
+      "coordinates_dms": "45°23′13″N 23°27′47″E",
+      "latitude": "45.387",
+      "longitude": "23.463"
+    },
+    {
+      "number": "97",
+      "station": "Pătârlagele",
+      "station_code": "15328",
+      "altitude_m": "289",
+      "coordinates_dms": "45°19′30″N 26°22′12″E",
+      "latitude": "45.325",
+      "longitude": "26.37"
+    },
+    {
+      "number": "98",
+      "station": "Penteleu",
+      "station_code": "15284",
+      "altitude_m": "1632",
+      "coordinates_dms": "45°36′11″N 26°24′36″E",
+      "latitude": "45.603",
+      "longitude": "26.41"
+    },
+    {
+      "number": "99",
+      "station": "Petroșani",
+      "station_code": "15296",
+      "altitude_m": "607",
+      "coordinates_dms": "45°24′22″N 23°22′37″E",
+      "latitude": "45.406",
+      "longitude": "23.377"
+    },
+    {
+      "number": "100",
+      "station": "Piatra Neamț",
+      "station_code": "15109",
+      "altitude_m": "360",
+      "coordinates_dms": "46°56′02″N 26°23′24″E",
+      "latitude": "46.934",
+      "longitude": "26.39"
+    },
+    {
+      "number": "101",
+      "station": "Pitești",
+      "station_code": "15373",
+      "altitude_m": "316",
+      "coordinates_dms": "44°50′56″N 24°51′58″E",
+      "latitude": "44.849",
+      "longitude": "24.866"
+    },
+    {
+      "number": "102",
+      "station": "Ploiești",
+      "station_code": "15377",
+      "altitude_m": "177",
+      "coordinates_dms": "44°57′22″N 25°59′13″E",
+      "latitude": "44.956",
+      "longitude": "25.987"
+    },
+    {
+      "number": "103",
+      "station": "Poiana Stampei",
+      "station_code": "15069",
+      "altitude_m": "923",
+      "coordinates_dms": "47°19′30″N 25°08′02″E",
+      "latitude": "47.325",
+      "longitude": "25.134"
+    },
+    {
+      "number": "104",
+      "station": "Polovragi",
+      "station_code": "15344",
+      "altitude_m": "531",
+      "coordinates_dms": "45°09′54″N 23°48′32″E",
+      "latitude": "45.165",
+      "longitude": "23.809"
+    },
+    {
+      "number": "105",
+      "station": "Predeal",
+      "station_code": "15302",
+      "altitude_m": "1090",
+      "coordinates_dms": "45°30′22″N 25°35′02″E",
+      "latitude": "45.506",
+      "longitude": "25.584"
+    },
+    {
+      "number": "106",
+      "station": "Rădăuți",
+      "station_code": "15007",
+      "altitude_m": "389",
+      "coordinates_dms": "47°50′17″N 25°53′24″E",
+      "latitude": "47.838",
+      "longitude": "25.89"
+    },
+    {
+      "number": "107",
+      "station": "Râmnicu Sărat",
+      "station_code": "15307",
+      "altitude_m": "152",
+      "coordinates_dms": "45°23′28″N 27°02′20″E",
+      "latitude": "45.391",
+      "longitude": "27.039"
+    },
+    {
+      "number": "108",
+      "station": "Râmnicu Vâlcea",
+      "station_code": "15346",
+      "altitude_m": "237",
+      "coordinates_dms": "45°05′20″N 24°21′47″E",
+      "latitude": "45.089",
+      "longitude": "24.363"
+    },
+    {
+      "number": "109",
+      "station": "Reșița",
+      "station_code": "15314",
+      "altitude_m": "279",
+      "coordinates_dms": "45°18′50″N 21°53′13″E",
+      "latitude": "45.314",
+      "longitude": "21.887"
+    },
+    {
+      "number": "110",
+      "station": "Roman",
+      "station_code": "15111",
+      "altitude_m": "216",
+      "coordinates_dms": "46°58′08″N 26°54′43″E",
+      "latitude": "46.969",
+      "longitude": "26.912"
+    },
+    {
+      "number": "111",
+      "station": "Roșia Montană",
+      "station_code": "15184",
+      "altitude_m": "1196",
+      "coordinates_dms": "46°19′05″N 23°08′20″E",
+      "latitude": "46.318",
+      "longitude": "23.139"
+    },
+    {
+      "number": "112",
+      "station": "Roșiorii de Vede",
+      "station_code": "15470",
+      "altitude_m": "102",
+      "coordinates_dms": "44°06′25″N 24°58′44″E",
+      "latitude": "44.107",
+      "longitude": "24.979"
+    },
+    {
+      "number": "113",
+      "station": "Săcuieni",
+      "station_code": "15042",
+      "altitude_m": "124",
+      "coordinates_dms": "47°20′38″N 22°05′42″E",
+      "latitude": "47.344",
+      "longitude": "22.095"
+    },
+    {
+      "number": "114",
+      "station": "Sânnicolau Mare",
+      "station_code": "15199",
+      "altitude_m": "85",
+      "coordinates_dms": "46°04′16″N 20°36′07″E",
+      "latitude": "46.071",
+      "longitude": "20.602"
+    },
+    {
+      "number": "115",
+      "station": "Sărmașu",
+      "station_code": "15123",
+      "altitude_m": "399",
+      "coordinates_dms": "46°44′53″N 24°09′36″E",
+      "latitude": "46.748",
+      "longitude": "24.16"
+    },
+    {
+      "number": "116",
+      "station": "Satu Mare",
+      "station_code": "15010",
+      "altitude_m": "123",
+      "coordinates_dms": "47°43′16″N 22°53′13″E",
+      "latitude": "47.721",
+      "longitude": "22.887"
+    },
+    {
+      "number": "117",
+      "station": "Sebeș",
+      "station_code": "15231",
+      "altitude_m": "271",
+      "coordinates_dms": "45°57′50″N 23°31′59″E",
+      "latitude": "45.964",
+      "longitude": "23.533"
+    },
+    {
+      "number": "118",
+      "station": "Semenic",
+      "station_code": "15315",
+      "altitude_m": "1432",
+      "coordinates_dms": "45°10′52″N 22°03′22″E",
+      "latitude": "45.181",
+      "longitude": "22.056"
+    },
+    {
+      "number": "119",
+      "station": "Sfântu Gheorghe, Covasna",
+      "station_code": "15238",
+      "altitude_m": "523",
+      "coordinates_dms": "45°52′19″N 25°48′07″E",
+      "latitude": "45.872",
+      "longitude": "25.802"
+    },
+    {
+      "number": "120",
+      "station": "Sfântu Gheorghe, Deltă",
+      "station_code": "15387",
+      "altitude_m": "1",
+      "coordinates_dms": "44°53′53″N 29°35′56″E",
+      "latitude": "44.898",
+      "longitude": "29.599"
+    },
+    {
+      "number": "121",
+      "station": "Sibiu",
+      "station_code": "15260",
+      "altitude_m": "450",
+      "coordinates_dms": "45°47′24″N 24°02′10″E",
+      "latitude": "45.79",
+      "longitude": "24.036"
+    },
+    {
+      "number": "122",
+      "station": "Sighetu Marmației",
+      "station_code": "15004",
+      "altitude_m": "275",
+      "coordinates_dms": "47°56′20″N 23°54′14″E",
+      "latitude": "47.939",
+      "longitude": "23.904"
+    },
+    {
+      "number": "123",
+      "station": "Sinaia 1500",
+      "station_code": "15325",
+      "altitude_m": "1510",
+      "coordinates_dms": "45°21′18″N 25°30′50″E",
+      "latitude": "45.355",
+      "longitude": "25.514"
+    },
+    {
+      "number": "124",
+      "station": "Șiria",
+      "station_code": "15179",
+      "altitude_m": "473",
+      "coordinates_dms": "46°15′54″N 21°39′47″E",
+      "latitude": "46.265",
+      "longitude": "21.663"
+    },
+    {
+      "number": "125",
+      "station": "Slatina",
+      "station_code": "15434",
+      "altitude_m": "172",
+      "coordinates_dms": "44°26′31″N 24°21′18″E",
+      "latitude": "44.442",
+      "longitude": "24.355"
+    },
+    {
+      "number": "126",
+      "station": "Slobozia",
+      "station_code": "15425",
+      "altitude_m": "51",
+      "coordinates_dms": "44°33′11″N 27°23′02″E",
+      "latitude": "44.553",
+      "longitude": "27.384"
+    },
+    {
+      "number": "127",
+      "station": "Stâna de Vale",
+      "station_code": "15118",
+      "altitude_m": "1111",
+      "coordinates_dms": "46°41′17″N 22°37′26″E",
+      "latitude": "46.688",
+      "longitude": "22.624"
+    },
+    {
+      "number": "128",
+      "station": "Stânca Ștefănești",
+      "station_code": "15025",
+      "altitude_m": "110",
+      "coordinates_dms": "47°49′55″N 27°13′12″E",
+      "latitude": "47.832",
+      "longitude": "27.22"
+    },
+    {
+      "number": "129",
+      "station": "Ștei",
+      "station_code": "15160",
+      "altitude_m": "278",
+      "coordinates_dms": "46°31′41″N 22°27′58″E",
+      "latitude": "46.528",
+      "longitude": "22.466"
+    },
+    {
+      "number": "130",
+      "station": "Stolnici",
+      "station_code": "15416",
+      "altitude_m": "209",
+      "coordinates_dms": "44°33′47″N 24°47′24″E",
+      "latitude": "44.563",
+      "longitude": "24.79"
+    },
+    {
+      "number": "131",
+      "station": "Suceava",
+      "station_code": "15023",
+      "altitude_m": "352",
+      "coordinates_dms": "47°37′59″N 26°14′28″E",
+      "latitude": "47.633",
+      "longitude": "26.241"
+    },
+    {
+      "number": "132",
+      "station": "Sulina",
+      "station_code": "15360",
+      "altitude_m": "13",
+      "coordinates_dms": "45°09′43″N 29°43′37″E",
+      "latitude": "45.162",
+      "longitude": "29.727"
+    },
+    {
+      "number": "133",
+      "station": "Supuru de Jos",
+      "station_code": "15044",
+      "altitude_m": "159",
+      "coordinates_dms": "47°27′18″N 22°47′02″E",
+      "latitude": "47.455",
+      "longitude": "22.784"
+    },
+    {
+      "number": "134",
+      "station": "Țarcu , Munții Țarcu",
+      "station_code": "15317",
+      "altitude_m": "2180",
+      "coordinates_dms": "45°16′52″N 22°31′59″E",
+      "latitude": "45.281",
+      "longitude": "22.533"
+    },
+    {
+      "number": "135",
+      "station": "Târgoviște",
+      "station_code": "15375",
+      "altitude_m": "296",
+      "coordinates_dms": "44°55′48″N 25°25′41″E",
+      "latitude": "44.93",
+      "longitude": "25.428"
+    },
+    {
+      "number": "136",
+      "station": "Târgu Lăpuș",
+      "station_code": "15047",
+      "altitude_m": "363",
+      "coordinates_dms": "47°26′24″N 23°52′19″E",
+      "latitude": "47.44",
+      "longitude": "23.872"
+    },
+    {
+      "number": "137",
+      "station": "Târgu Logrești",
+      "station_code": "15369",
+      "altitude_m": "262",
+      "coordinates_dms": "44°52′41″N 23°42′32″E",
+      "latitude": "44.878",
+      "longitude": "23.709"
+    },
+    {
+      "number": "138",
+      "station": "Târgu Neamț",
+      "station_code": "15073",
+      "altitude_m": "387",
+      "coordinates_dms": "47°12′43″N 26°22′44″E",
+      "latitude": "47.212",
+      "longitude": "26.379"
+    },
+    {
+      "number": "139",
+      "station": "Târgu Ocna",
+      "station_code": "15194",
+      "altitude_m": "242",
+      "coordinates_dms": "46°16′23″N 26°38′28″E",
+      "latitude": "46.273",
+      "longitude": "26.641"
+    },
+    {
+      "number": "140",
+      "station": "Târgu Secuiesc",
+      "station_code": "15217",
+      "altitude_m": "568",
+      "coordinates_dms": "45°59′35″N 26°06′54″E",
+      "latitude": "45.993",
+      "longitude": "26.115"
+    },
+    {
+      "number": "141",
+      "station": "Târgu Jiu",
+      "station_code": "15340",
+      "altitude_m": "204",
+      "coordinates_dms": "45°02′28″N 23°15′36″E",
+      "latitude": "45.041",
+      "longitude": "23.26"
+    },
+    {
+      "number": "142",
+      "station": "Târgu Mureș",
+      "station_code": "15145",
+      "altitude_m": "310",
+      "coordinates_dms": "46°31′41″N 24°31′19″E",
+      "latitude": "46.528",
+      "longitude": "24.522"
+    },
+    {
+      "number": "143",
+      "station": "Târnăveni",
+      "station_code": "15165",
+      "altitude_m": "523",
+      "coordinates_dms": "46°21′36″N 24°13′34″E",
+      "latitude": "46.36",
+      "longitude": "24.226"
+    },
+    {
+      "number": "144",
+      "station": "Țebea",
+      "station_code": "15206",
+      "altitude_m": "273",
+      "coordinates_dms": "46°10′08″N 22°43′34″E",
+      "latitude": "46.169",
+      "longitude": "22.726"
+    },
+    {
+      "number": "145",
+      "station": "Tecuci",
+      "station_code": "15265",
+      "altitude_m": "60",
+      "coordinates_dms": "45°50′31″N 27°24′32″E",
+      "latitude": "45.842",
+      "longitude": "27.409"
+    },
+    {
+      "number": "146",
+      "station": "Timișoara",
+      "station_code": "15247",
+      "altitude_m": "86",
+      "coordinates_dms": "45°46′16″N 21°15′29″E",
+      "latitude": "45.771",
+      "longitude": "21.258"
+    },
+    {
+      "number": "147",
+      "station": "Titu",
+      "station_code": "15419",
+      "altitude_m": "159",
+      "coordinates_dms": "44°39′11″N 25°34′44″E",
+      "latitude": "44.653",
+      "longitude": "25.579"
+    },
+    {
+      "number": "148",
+      "station": "Toplița",
+      "station_code": "15107",
+      "altitude_m": "687",
+      "coordinates_dms": "46°55′34″N 25°21′36″E",
+      "latitude": "46.926",
+      "longitude": "25.36"
+    },
+    {
+      "number": "149",
+      "station": "Tulcea",
+      "station_code": "15335",
+      "altitude_m": "4",
+      "coordinates_dms": "45°11′28″N 28°49′26″E",
+      "latitude": "45.191",
+      "longitude": "28.824"
+    },
+    {
+      "number": "150",
+      "station": "Turda",
+      "station_code": "15143",
+      "altitude_m": "427",
+      "coordinates_dms": "46°34′59″N 23°47′28″E",
+      "latitude": "46.583",
+      "longitude": "23.791"
+    },
+    {
+      "number": "151",
+      "station": "Turnu Măgurele",
+      "station_code": "15490",
+      "altitude_m": "31",
+      "coordinates_dms": "43°45′36″N 24°52′41″E",
+      "latitude": "43.76",
+      "longitude": "24.878"
+    },
+    {
+      "number": "152",
+      "station": "Urziceni",
+      "station_code": "15402",
+      "altitude_m": "60",
+      "coordinates_dms": "44°43′19″N 26°39′25″E",
+      "latitude": "44.722",
+      "longitude": "26.657"
+    },
+    {
+      "number": "153",
+      "station": "Vărădia de Mureș",
+      "station_code": "15204",
+      "altitude_m": "156",
+      "coordinates_dms": "46°01′08″N 22°09′04″E",
+      "latitude": "46.019",
+      "longitude": "22.151"
+    },
+    {
+      "number": "154",
+      "station": "Vârful Omu",
+      "station_code": "15280",
+      "altitude_m": "2504",
+      "coordinates_dms": "45°26′46″N 25°27′25″E",
+      "latitude": "45.446",
+      "longitude": "25.457"
+    },
+    {
+      "number": "155",
+      "station": "Vaslui",
+      "station_code": "15154",
+      "altitude_m": "116",
+      "coordinates_dms": "46°38′46″N 27°42′50″E",
+      "latitude": "46.646",
+      "longitude": "27.714"
+    },
+    {
+      "number": "156",
+      "station": "Videle",
+      "station_code": "15455",
+      "altitude_m": "106",
+      "coordinates_dms": "44°16′59″N 25°32′13″E",
+      "latitude": "44.283",
+      "longitude": "25.537"
+    },
+    {
+      "number": "157",
+      "station": "Vlădeasa 1800",
+      "station_code": "15119",
+      "altitude_m": "1836",
+      "coordinates_dms": "46°45′32″N 22°47′38″E",
+      "latitude": "46.759",
+      "longitude": "22.794"
+    },
+    {
+      "number": "158",
+      "station": "Voineasa",
+      "station_code": "15319",
+      "altitude_m": "573",
+      "coordinates_dms": "45°24′40″N 23°58′01″E",
+      "latitude": "45.411",
+      "longitude": "23.967"
+    },
+    {
+      "number": "159",
+      "station": "Zalău",
+      "station_code": "15063",
+      "altitude_m": "295",
+      "coordinates_dms": "47°11′42″N 23°02′49″E",
+      "latitude": "47.195",
+      "longitude": "23.047"
+    },
+    {
+      "number": "160",
+      "station": "Zimnicea",
+      "station_code": "15498",
+      "altitude_m": "34",
+      "coordinates_dms": "43°39′43″N 25°21′14″E",
+      "latitude": "43.662",
+      "longitude": "25.354"
+    }
+  ],
+  "meta": {
+    "title": "Stații meteorologice din România - Free Download",
+    "description": "Lista stațiilor meteorologice din România cu codul stației, altitudinea și coordonatele geografice. Contains 160 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Stații meteorologice din România | ListBase",
+    "seo_description": "Download Stații meteorologice din România — 160 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 160 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ro.wikipedia.org/wiki/Listă_de_stații_meteorologice_din_România"
+    ]
+  }
+}
