@@ -1,0 +1,436 @@
+{
+  "id": "ro-televiziune-digitala-terestra-alocari",
+  "name": "Televiziunea digitală terestră în România: alocări de canale pe multiplexuri",
+  "title": "Televiziunea digitală terestră în România: alocări de canale pe multiplexuri",
+  "description": "Alocările de canale TV (canal și frecvență) pentru multiplexurile MUX 1–MUX 5 ale televiziunii digitale terestre, pe coduri de alocare și localități din România, conform Wikipedia în limba română.",
+  "category": "tech",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 37,
+  "columns": [
+    {
+      "key": "cod",
+      "label": "Cod",
+      "type": "string"
+    },
+    {
+      "key": "nume",
+      "label": "Nume",
+      "type": "string"
+    },
+    {
+      "key": "mux_1",
+      "label": "Mux 1",
+      "type": "string"
+    },
+    {
+      "key": "mux_2",
+      "label": "Mux 2",
+      "type": "string"
+    },
+    {
+      "key": "mux_3",
+      "label": "Mux 3",
+      "type": "string"
+    },
+    {
+      "key": "mux_4",
+      "label": "Mux 4",
+      "type": "string"
+    },
+    {
+      "key": "mux_5",
+      "label": "Mux 5",
+      "type": "string"
+    },
+    {
+      "key": "canale_provizorii",
+      "label": "Canale Provizorii",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "cod": "ROU001",
+      "nume": "Constanța",
+      "mux_1": "C30 546 MHz",
+      "mux_2": "C44 658 MHz",
+      "mux_3": "C48 690 MHz",
+      "mux_4": "C21 474 MHz",
+      "mux_5": "E10 212,5 MHz",
+      "canale_provizorii": "-"
+    },
+    {
+      "cod": "ROU002",
+      "nume": "Călărași",
+      "mux_1": "C36 594 MHz",
+      "mux_2": "C46 674 MHz",
+      "mux_3": "C47 682 MHz",
+      "mux_4": "C31 554 MHz",
+      "mux_5": "E7 191,5 MHz",
+      "canale_provizorii": "-"
+    },
+    {
+      "cod": "ROU003",
+      "nume": "București",
+      "mux_1": "C30 546 MHz",
+      "mux_2": "C37 602 MHz",
+      "mux_3": "C32 562 MHz",
+      "mux_4": "C34 578 MHz",
+      "mux_5": "E8 198,5 MHz",
+      "canale_provizorii": "-"
+    },
+    {
+      "cod": "ROU004",
+      "nume": "Alexandria",
+      "mux_1": "C42 642 MHz",
+      "mux_2": "C33 570 MHz",
+      "mux_3": "C35 586 MHz",
+      "mux_4": "C31 554 MHz",
+      "mux_5": "E6 184,5 MHz",
+      "canale_provizorii": "-"
+    },
+    {
+      "cod": "ROU005",
+      "nume": "București (capitală)*",
+      "mux_1": "—",
+      "mux_2": "—",
+      "mux_3": "—",
+      "mux_4": "—",
+      "mux_5": "—",
+      "canale_provizorii": "-"
+    },
+    {
+      "cod": "ROU006",
+      "nume": "Craiova",
+      "mux_1": "C28 530 MHz",
+      "mux_2": "C37 602 MHz",
+      "mux_3": "C39 618 MHz",
+      "mux_4": "C34 578 MHz",
+      "mux_5": "E8 198,5 MHz",
+      "canale_provizorii": "-"
+    },
+    {
+      "cod": "ROU007",
+      "nume": "Calafat",
+      "mux_1": "C21 474 MHz",
+      "mux_2": "C33 570 MHz",
+      "mux_3": "C35 586 MHz",
+      "mux_4": "C31 554 MHz",
+      "mux_5": "E6 184,5 MHz",
+      "canale_provizorii": "-"
+    },
+    {
+      "cod": "ROU008",
+      "nume": "Reșița",
+      "mux_1": "C44 658 MHz",
+      "mux_2": "C36 594 MHz",
+      "mux_3": "C38 610 MHz",
+      "mux_4": "C34 578 MHz",
+      "mux_5": "E9 205,5 MHz",
+      "canale_provizorii": "-"
+    },
+    {
+      "cod": "ROU009",
+      "nume": "Drobeta-Turnu Severin",
+      "mux_1": "C40 626 MHz",
+      "mux_2": "C25 506 MHz",
+      "mux_3": "C47 682 MHz",
+      "mux_4": "C31 554 MHz",
+      "mux_5": "E6 184,5 MHz",
+      "canale_provizorii": "-"
+    },
+    {
+      "cod": "ROU010",
+      "nume": "Petroșani",
+      "mux_1": "C29 538 MHz",
+      "mux_2": "C36 594 MHz",
+      "mux_3": "C38 610 MHz",
+      "mux_4": "C22 482 MHz",
+      "mux_5": "E9 205,5 MHz",
+      "canale_provizorii": "-"
+    },
+    {
+      "cod": "ROU011",
+      "nume": "Râmnicu Vâlcea",
+      "mux_1": "C27 522 MHz",
+      "mux_2": "C23 490 MHz",
+      "mux_3": "C26 514 MHz",
+      "mux_4": "C46 674 MHz",
+      "mux_5": "E5 177,5 MHz",
+      "canale_provizorii": "-"
+    },
+    {
+      "cod": "ROU012",
+      "nume": "Ploiești",
+      "mux_1": "C22 482 MHz",
+      "mux_2": "C41 634 MHz",
+      "mux_3": "C39 618 MHz",
+      "mux_4": "C21 474 MHz",
+      "mux_5": "E10 212,5 MHz",
+      "canale_provizorii": "-"
+    },
+    {
+      "cod": "ROU013",
+      "nume": "Buzău",
+      "mux_1": "C28 530 MHz",
+      "mux_2": "C44 658 MHz",
+      "mux_3": "C27 522 MHz",
+      "mux_4": "C45 666 MHz",
+      "mux_5": "E5 177,5 MHz",
+      "canale_provizorii": "-"
+    },
+    {
+      "cod": "ROU014",
+      "nume": "Galați",
+      "mux_1": "C24 498 MHz",
+      "mux_2": "C29 538 MHz",
+      "mux_3": "C26 514 MHz",
+      "mux_4": "C33 570 MHz",
+      "mux_5": "E6 184,5 MHz",
+      "canale_provizorii": "-"
+    },
+    {
+      "cod": "ROU015",
+      "nume": "Tulcea",
+      "mux_1": "C38 610 MHz",
+      "mux_2": "C41 634 MHz",
+      "mux_3": "C32 562 MHz",
+      "mux_4": "C35 586 MHz",
+      "mux_5": "E9 205,5 MHz",
+      "canale_provizorii": "-"
+    },
+    {
+      "cod": "ROU017",
+      "nume": "Brașov",
+      "mux_1": "C34 578 MHz",
+      "mux_2": "C29 538 MHz",
+      "mux_3": "C42 642 MHz",
+      "mux_4": "C35 586 MHz",
+      "mux_5": "E6 184,5 MHz",
+      "canale_provizorii": "-"
+    },
+    {
+      "cod": "ROU018",
+      "nume": "Sibiu",
+      "mux_1": "C37 602 MHz",
+      "mux_2": "C28 530 MHz",
+      "mux_3": "C47 682 MHz",
+      "mux_4": "C43 650 MHz",
+      "mux_5": "E7 191,5 MHz",
+      "canale_provizorii": "-"
+    },
+    {
+      "cod": "ROU019",
+      "nume": "Deva",
+      "mux_1": "C21 474 MHz",
+      "mux_2": "C23 490 MHz",
+      "mux_3": "C32 562 MHz",
+      "mux_4": "C45 666 MHz",
+      "mux_5": "E10 212,5 MHz",
+      "canale_provizorii": "-"
+    },
+    {
+      "cod": "ROU020",
+      "nume": "Făget",
+      "mux_1": "C28 530 MHz",
+      "mux_2": "C33 570 MHz",
+      "mux_3": "C26 514 MHz",
+      "mux_4": "C42 642 MHz",
+      "mux_5": "E5 177,5 MHz",
+      "canale_provizorii": "-"
+    },
+    {
+      "cod": "ROU021",
+      "nume": "Timișoara",
+      "mux_1": "C21 474 MHz",
+      "mux_2": "C46 674 MHz",
+      "mux_3": "C27 522 MHz",
+      "mux_4": "C47 682 MHz",
+      "mux_5": "E8 198,5 MHz",
+      "canale_provizorii": "MUX 2: C39 (până la coordonarea cu Serbia și Ungaria )"
+    },
+    {
+      "cod": "ROU022",
+      "nume": "Arad",
+      "mux_1": "C21 474 MHz",
+      "mux_2": "C39 618 MHz",
+      "mux_3": "C35 586 MHz",
+      "mux_4": "C34 578 MHz",
+      "mux_5": "E8 198,5 MHz",
+      "canale_provizorii": "MUX 4: C47 (până la coordonarea cu Serbia și Ungaria)"
+    },
+    {
+      "cod": "ROU023",
+      "nume": "Oradea",
+      "mux_1": "C44 658 MHz",
+      "mux_2": "C25 506 MHz",
+      "mux_3": "C27 522 MHz",
+      "mux_4": "C45 666 MHz",
+      "mux_5": "E5 177,5 MHz",
+      "canale_provizorii": ""
+    },
+    {
+      "cod": "ROU024",
+      "nume": "Bihor",
+      "mux_1": "C30 546 MHz",
+      "mux_2": "C36 594 MHz",
+      "mux_3": "C22 482 MHz",
+      "mux_4": "C43 650 MHz",
+      "mux_5": "E7 191,5 MHz",
+      "canale_provizorii": "MUX 3: C56 (până la coordonarea cu Ungaria)"
+    },
+    {
+      "cod": "ROU025",
+      "nume": "Cluj-Napoca",
+      "mux_1": "C26 514 MHz",
+      "mux_2": "C33 570 MHz",
+      "mux_3": "C31 554 MHz",
+      "mux_4": "C42 642 MHz",
+      "mux_5": "E9 205,5 MHz",
+      "canale_provizorii": "-"
+    },
+    {
+      "cod": "ROU026",
+      "nume": "Târgu Mureș",
+      "mux_1": "C24 498 MHz",
+      "mux_2": "C25 506 MHz",
+      "mux_3": "C27 522 MHz",
+      "mux_4": "C36 594 MHz",
+      "mux_5": "E5 177,5 MHz",
+      "canale_provizorii": "-"
+    },
+    {
+      "cod": "ROU027",
+      "nume": "Gheorgheni",
+      "mux_1": "C32 562 MHz",
+      "mux_2": "C33 570 MHz",
+      "mux_3": "C31 554 MHz",
+      "mux_4": "C39 618 MHz",
+      "mux_5": "E8 198,5 MHz",
+      "canale_provizorii": "-"
+    },
+    {
+      "cod": "ROU028",
+      "nume": "Piatra Neamț",
+      "mux_1": "C26 514 MHz",
+      "mux_2": "C30 546 MHz",
+      "mux_3": "C27 522 MHz",
+      "mux_4": "C48 690 MHz",
+      "mux_5": "E10 212,5 MHz",
+      "canale_provizorii": "-"
+    },
+    {
+      "cod": "ROU029",
+      "nume": "Bacău",
+      "mux_1": "C39 618 MHz",
+      "mux_2": "C41 634 MHz",
+      "mux_3": "C35 586 MHz",
+      "mux_4": "C45 666 MHz",
+      "mux_5": "E5 177,5 MHz",
+      "canale_provizorii": "-"
+    },
+    {
+      "cod": "ROU030",
+      "nume": "Iași",
+      "mux_1": "C43 650 MHz",
+      "mux_2": "C25 506 MHz",
+      "mux_3": "C44 658 MHz",
+      "mux_4": "C34 578 MHz",
+      "mux_5": "E9 205,5 MHz",
+      "canale_provizorii": "MUX 3: C58 (până la coordonarea cu Republica Moldova )"
+    },
+    {
+      "cod": "ROU031",
+      "nume": "Botoșani",
+      "mux_1": "C31 554 MHz",
+      "mux_2": "C28 530 MHz",
+      "mux_3": "C35 586 MHz",
+      "mux_4": "C45 666 MHz",
+      "mux_5": "E6 184,5 MHz",
+      "canale_provizorii": "MUX 2: C54 (până la coordonarea cu Republica Moldova)"
+    },
+    {
+      "cod": "ROU032",
+      "nume": "Suceava",
+      "mux_1": "C38 610 MHz",
+      "mux_2": "C41 634 MHz",
+      "mux_3": "C46 674 MHz",
+      "mux_4": "C42 642 MHz",
+      "mux_5": "E7 191,5 MHz",
+      "canale_provizorii": "-"
+    },
+    {
+      "cod": "ROU033",
+      "nume": "Bistrița",
+      "mux_1": "C40 626 MHz",
+      "mux_2": "C34 578 MHz",
+      "mux_3": "C22 482 MHz",
+      "mux_4": "C48 690 MHz",
+      "mux_5": "E6 184,5 MHz",
+      "canale_provizorii": "-"
+    },
+    {
+      "cod": "ROU034",
+      "nume": "Sighet",
+      "mux_1": "C32 562 MHz",
+      "mux_2": "C25 506 MHz",
+      "mux_3": "C26 514 MHz",
+      "mux_4": "C43 650 MHz",
+      "mux_5": "E5 177,5 MHz",
+      "canale_provizorii": "-"
+    },
+    {
+      "cod": "ROU035",
+      "nume": "Zalău",
+      "mux_1": "C30 546 MHz",
+      "mux_2": "C23 490 MHz",
+      "mux_3": "C35 586 MHz",
+      "mux_4": "C39 618 MHz",
+      "mux_5": "E8 198,5 MHz",
+      "canale_provizorii": "-"
+    },
+    {
+      "cod": "ROU036",
+      "nume": "Satu Mare",
+      "mux_1": "C21 474 MHz",
+      "mux_2": "C37 602 MHz",
+      "mux_3": "C47 682 MHz",
+      "mux_4": "C28 530 MHz",
+      "mux_5": "E8 198,5 MHz",
+      "canale_provizorii": "-"
+    },
+    {
+      "cod": "ROU039",
+      "nume": "Focșani",
+      "mux_1": "C38 610 MHz",
+      "mux_2": "C25 506 MHz",
+      "mux_3": "C32 562 MHz",
+      "mux_4": "C21 474 MHz",
+      "mux_5": "E9 205,5 MHz",
+      "canale_provizorii": "MUX 3: C50 (până la coordonarea cu Republica Moldova)"
+    },
+    {
+      "cod": "ROU040",
+      "nume": "Comănești",
+      "mux_1": "C40 626 MHz",
+      "mux_2": "C23 490 MHz",
+      "mux_3": "C37 602 MHz",
+      "mux_4": "C36 594 MHz",
+      "mux_5": "E7 191,5 MHz",
+      "canale_provizorii": ""
+    }
+  ],
+  "meta": {
+    "title": "Televiziunea digitală terestră în România: alocări de canale pe multiplexuri - Free Download",
+    "description": "Alocările de canale TV (canal și frecvență) pentru multiplexurile MUX 1–MUX 5 ale televiziunii digitale terestre, pe coduri de alocare și localități din România, conform Wikipedia în limba română. Contains 37 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Televiziunea digitală terestră în România: alocări de canale pe multiplexuri | ListBase",
+    "seo_description": "Download Televiziunea digitală terestră în România: alocări de canale pe multiplexuri — 37 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 37 records / 8 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

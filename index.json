@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-25T02:15:12.808Z",
-  "total_datasets": 614,
-  "total_records": 176523,
+  "generated": "2026-12-26T02:39:39.912Z",
+  "total_datasets": 615,
+  "total_records": 176560,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "time",
@@ -16369,6 +16369,35 @@
         "xlsx": {
           "name": "ro-specialisti-tic-angajati_RO.xlsx",
           "size": 7124
+        }
+      }
+    },
+    {
+      "id": "ro-televiziune-digitala-terestra-alocari",
+      "name": "Televiziunea digitală terestră în România: alocări de canale pe multiplexuri",
+      "category": "tech",
+      "record_count": 37,
+      "columns": [
+        "cod",
+        "nume",
+        "mux_1",
+        "mux_2",
+        "mux_3",
+        "mux_4",
+        "mux_5",
+        "canale_provizorii"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 11509,
+      "files": {
+        "csv": {
+          "name": "ro-televiziune-digitala-terestra-alocari_RO.csv",
+          "size": 3904
+        },
+        "xlsx": {
+          "name": "ro-televiziune-digitala-terestra-alocari_RO.xlsx",
+          "size": 8826
         }
       }
     },
