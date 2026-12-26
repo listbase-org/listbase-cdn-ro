@@ -1,0 +1,576 @@
+{
+  "id": "ro-dansuri-populare-romanesti",
+  "name": "Dansuri populare românești",
+  "title": "Dansuri populare românești",
+  "description": "Listă alfabetică a dansurilor populare românești (hore, sârbe, brâuri, învârtite etc.), după pagina „Listă de dansuri populare românești” de pe Wikipedia în limba română.",
+  "category": "music",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 135,
+  "columns": [
+    {
+      "key": "dans",
+      "label": "Dans",
+      "type": "string"
+    },
+    {
+      "key": "litera",
+      "label": "Litera",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "dans": "Abrudeana",
+      "litera": "A"
+    },
+    {
+      "dans": "Arcanul bătrânesc",
+      "litera": "A"
+    },
+    {
+      "dans": "Ardeleana ca pe Valea Almajului",
+      "litera": "A"
+    },
+    {
+      "dans": "Ardeleana de la Rugi",
+      "litera": "A"
+    },
+    {
+      "dans": "Ardeleana măzărica",
+      "litera": "A"
+    },
+    {
+      "dans": "Ardeleana bănățeană",
+      "litera": "A"
+    },
+    {
+      "dans": "Alunelul bătut",
+      "litera": "A"
+    },
+    {
+      "dans": "Alunelul de la Goicea",
+      "litera": "A"
+    },
+    {
+      "dans": "Alunelu de la Vladila",
+      "litera": "A"
+    },
+    {
+      "dans": "Ariciul",
+      "litera": "A"
+    },
+    {
+      "dans": "Amploaieții",
+      "litera": "A"
+    },
+    {
+      "dans": "Balta lui Barbu",
+      "litera": "B"
+    },
+    {
+      "dans": "Bărbuncul",
+      "litera": "B"
+    },
+    {
+      "dans": "Bătuta de la Tudora",
+      "litera": "B"
+    },
+    {
+      "dans": "Bătuta de la Vorona",
+      "litera": "B"
+    },
+    {
+      "dans": "Bătuta de la Enisala",
+      "litera": "B"
+    },
+    {
+      "dans": "Băițeneasca",
+      "litera": "B"
+    },
+    {
+      "dans": "Băluța",
+      "litera": "B"
+    },
+    {
+      "dans": "Bobocica",
+      "litera": "B"
+    },
+    {
+      "dans": "Boiereasca",
+      "litera": "B"
+    },
+    {
+      "dans": "Brașoveanca",
+      "litera": "B"
+    },
+    {
+      "dans": "Beștepeanca",
+      "litera": "B"
+    },
+    {
+      "dans": "Brâul almăjenilor",
+      "litera": "B"
+    },
+    {
+      "dans": "Brâul bătrân",
+      "litera": "B"
+    },
+    {
+      "dans": "Brâul borlovenilor",
+      "litera": "B"
+    },
+    {
+      "dans": "Brâul carpenilor",
+      "litera": "B"
+    },
+    {
+      "dans": "Brâul ciclovenilor",
+      "litera": "B"
+    },
+    {
+      "dans": "Brâul de la Marga",
+      "litera": "B"
+    },
+    {
+      "dans": "Brâul lui Murgu",
+      "litera": "B"
+    },
+    {
+      "dans": "Brâul lui Toma",
+      "litera": "B"
+    },
+    {
+      "dans": "Brâul de la Bran",
+      "litera": "B"
+    },
+    {
+      "dans": "Brâul lui Stan",
+      "litera": "B"
+    },
+    {
+      "dans": "Brâul pe 6",
+      "litera": "B"
+    },
+    {
+      "dans": "Brâul pe 8",
+      "litera": "B"
+    },
+    {
+      "dans": "Braul de la Tufeni",
+      "litera": "B"
+    },
+    {
+      "dans": "Breaza",
+      "litera": "B"
+    },
+    {
+      "dans": "Brauletu",
+      "litera": "B"
+    },
+    {
+      "dans": "Călușarii",
+      "litera": "C"
+    },
+    {
+      "dans": "Ciobănașul",
+      "litera": "C"
+    },
+    {
+      "dans": "Ciuleandra",
+      "litera": "C"
+    },
+    {
+      "dans": "Chindia",
+      "litera": "C"
+    },
+    {
+      "dans": "Crihalma",
+      "litera": "C"
+    },
+    {
+      "dans": "Cadaneasca",
+      "litera": "C"
+    },
+    {
+      "dans": "Carligele",
+      "litera": "C"
+    },
+    {
+      "dans": "Ceasornicul de la Însurăței(dans tradițional din zona Brăilei)",
+      "litera": "C"
+    },
+    {
+      "dans": "Ca pe baltă",
+      "litera": "C"
+    },
+    {
+      "dans": "Dans din Oaș",
+      "litera": "D"
+    },
+    {
+      "dans": "Dansul pe contra-timp din Munții Banatului",
+      "litera": "D"
+    },
+    {
+      "dans": "Daolica",
+      "litera": "D"
+    },
+    {
+      "dans": "De doi ca la Caransebeș",
+      "litera": "D"
+    },
+    {
+      "dans": "De-a lungul",
+      "litera": "D"
+    },
+    {
+      "dans": "Dianca",
+      "litera": "D"
+    },
+    {
+      "dans": "Drăgăicuța",
+      "litera": "D"
+    },
+    {
+      "dans": "Floricica",
+      "litera": "F"
+    },
+    {
+      "dans": "Fedeleșul",
+      "litera": "F"
+    },
+    {
+      "dans": "Furnica",
+      "litera": "F"
+    },
+    {
+      "dans": "Galaonul",
+      "litera": "G"
+    },
+    {
+      "dans": "Ghimpele",
+      "litera": "G"
+    },
+    {
+      "dans": "Geamparalele (de la Iaslovăț, de la Topraisar)",
+      "litera": "G"
+    },
+    {
+      "dans": "Hațegana",
+      "litera": "H"
+    },
+    {
+      "dans": "Hodoroaga",
+      "litera": "H"
+    },
+    {
+      "dans": "Hora Câmpulungului",
+      "litera": "H"
+    },
+    {
+      "dans": "Hora ceasului",
+      "litera": "H"
+    },
+    {
+      "dans": "Hora de la Munte",
+      "litera": "H"
+    },
+    {
+      "dans": "Hora de la Poiana",
+      "litera": "H"
+    },
+    {
+      "dans": "Hora Dumitrii",
+      "litera": "H"
+    },
+    {
+      "dans": "Hora fetelor",
+      "litera": "H"
+    },
+    {
+      "dans": "Hora mare",
+      "litera": "H"
+    },
+    {
+      "dans": "Hora miresei",
+      "litera": "H"
+    },
+    {
+      "dans": "Hora nunții",
+      "litera": "H"
+    },
+    {
+      "dans": "Hora stângă",
+      "litera": "H"
+    },
+    {
+      "dans": "Hora taie rața și cocoșul",
+      "litera": "H"
+    },
+    {
+      "dans": "Hora țigăncii de la Moceriș",
+      "litera": "H"
+    },
+    {
+      "dans": "Hododârla de la Mușca (sat din jud. Alba)",
+      "litera": "H"
+    },
+    {
+      "dans": "Întoarsa",
+      "litera": "Î"
+    },
+    {
+      "dans": "Învârtita",
+      "litera": "Î"
+    },
+    {
+      "dans": "Joc de leagăne",
+      "litera": "J"
+    },
+    {
+      "dans": "Joc de perechi din Negrești",
+      "litera": "J"
+    },
+    {
+      "dans": "Joc în patru",
+      "litera": "J"
+    },
+    {
+      "dans": "Jocul de doi",
+      "litera": "J"
+    },
+    {
+      "dans": "Jiana de la Tilișca",
+      "litera": "J"
+    },
+    {
+      "dans": "Lugojana",
+      "litera": "L"
+    },
+    {
+      "dans": "Leliță cârciumăreasă",
+      "litera": "L"
+    },
+    {
+      "dans": "Mărioara",
+      "litera": "M"
+    },
+    {
+      "dans": "Mândrulița",
+      "litera": "M"
+    },
+    {
+      "dans": "Mințita",
+      "litera": "M"
+    },
+    {
+      "dans": "Morișca",
+      "litera": "M"
+    },
+    {
+      "dans": "Melcul",
+      "litera": "M"
+    },
+    {
+      "dans": "Mocănească",
+      "litera": "M"
+    },
+    {
+      "dans": "Momârlănesc",
+      "litera": "M"
+    },
+    {
+      "dans": "Măzărica",
+      "litera": "M"
+    },
+    {
+      "dans": "musamaua",
+      "litera": "M"
+    },
+    {
+      "dans": "Păhărelul",
+      "litera": "P"
+    },
+    {
+      "dans": "Pe loc a lui Iefta Lupu",
+      "litera": "P"
+    },
+    {
+      "dans": "Pe loc ca la Murava",
+      "litera": "P"
+    },
+    {
+      "dans": "Pe loc din Câmpia Banatului",
+      "litera": "P"
+    },
+    {
+      "dans": "Pe picior",
+      "litera": "P"
+    },
+    {
+      "dans": "Perinița",
+      "litera": "P"
+    },
+    {
+      "dans": "Pomulețul",
+      "litera": "P"
+    },
+    {
+      "dans": "Popoveanca",
+      "litera": "P"
+    },
+    {
+      "dans": "Poșovoaica",
+      "litera": "P"
+    },
+    {
+      "dans": "Polcuta",
+      "litera": "P"
+    },
+    {
+      "dans": "Pădurețul",
+      "litera": "P"
+    },
+    {
+      "dans": "Pamporea",
+      "litera": "P"
+    },
+    {
+      "dans": "Rața",
+      "litera": "R"
+    },
+    {
+      "dans": "Roata feciorilor din Oaș",
+      "litera": "R"
+    },
+    {
+      "dans": "Rustemul ca pe Teleorman",
+      "litera": "R"
+    },
+    {
+      "dans": "Rara Retisana",
+      "litera": "R"
+    },
+    {
+      "dans": "Salta",
+      "litera": "S"
+    },
+    {
+      "dans": "Sălcioara",
+      "litera": "S"
+    },
+    {
+      "dans": "Sârba în caruță",
+      "litera": "S"
+    },
+    {
+      "dans": "Sârba călușerească",
+      "litera": "S"
+    },
+    {
+      "dans": "Sârba oltenească",
+      "litera": "S"
+    },
+    {
+      "dans": "Sârba de la Poiana Stampei",
+      "litera": "S"
+    },
+    {
+      "dans": "Sârba din cimpoi",
+      "litera": "S"
+    },
+    {
+      "dans": "Sârbă de la Fâlfani",
+      "litera": "S"
+    },
+    {
+      "dans": "Sârbă dogarilor",
+      "litera": "S"
+    },
+    {
+      "dans": "Sârbă lui 22",
+      "litera": "S"
+    },
+    {
+      "dans": "Someșana",
+      "litera": "S"
+    },
+    {
+      "dans": "Sorocul de la Beregsăul Mare",
+      "litera": "S"
+    },
+    {
+      "dans": "Sorocul de la Jebel",
+      "litera": "S"
+    },
+    {
+      "dans": "Sorocul de la Seceani",
+      "litera": "S"
+    },
+    {
+      "dans": "Spoitoreasca",
+      "litera": "S"
+    },
+    {
+      "dans": "Sârba de la Pucheni (AG)",
+      "litera": "S"
+    },
+    {
+      "dans": "Sucitoarele",
+      "litera": "S"
+    },
+    {
+      "dans": "Șchioapa",
+      "litera": "Ș"
+    },
+    {
+      "dans": "Trei păzește de la Bistreț",
+      "litera": "T"
+    },
+    {
+      "dans": "Trei păzește de la Dolj",
+      "litera": "T"
+    },
+    {
+      "dans": "Tiocul de la Goicea",
+      "litera": "T"
+    },
+    {
+      "dans": "Trilișești",
+      "litera": "T"
+    },
+    {
+      "dans": "Tarele",
+      "litera": "T"
+    },
+    {
+      "dans": "Tarapana",
+      "litera": "T"
+    },
+    {
+      "dans": "Tiocul",
+      "litera": "T"
+    },
+    {
+      "dans": "Țarina de la Abrud",
+      "litera": "Ț"
+    },
+    {
+      "dans": "Țigăneasca",
+      "litera": "Ț"
+    }
+  ],
+  "meta": {
+    "title": "Dansuri populare românești - Free Download",
+    "description": "Listă alfabetică a dansurilor populare românești (hore, sârbe, brâuri, învârtite etc.), după pagina „Listă de dansuri populare românești” de pe Wikipedia în limba română. Contains 135 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Dansuri populare românești | ListBase",
+    "seo_description": "Download Dansuri populare românești — 135 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 135 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

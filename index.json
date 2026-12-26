@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-26T02:39:49.409Z",
-  "total_datasets": 616,
-  "total_records": 176741,
+  "generated": "2026-12-26T02:39:59.112Z",
+  "total_datasets": 617,
+  "total_records": 176876,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "politics",
@@ -8110,6 +8110,29 @@
         "xlsx": {
           "name": "ro-compozitori-muzica-usoara_RO.xlsx",
           "size": 14097
+        }
+      }
+    },
+    {
+      "id": "ro-dansuri-populare-romanesti",
+      "name": "Dansuri populare românești",
+      "category": "music",
+      "record_count": 135,
+      "columns": [
+        "dans",
+        "litera"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 10307,
+      "files": {
+        "csv": {
+          "name": "ro-dansuri-populare-romanesti_RO.csv",
+          "size": 3039
+        },
+        "xlsx": {
+          "name": "ro-dansuri-populare-romanesti_RO.xlsx",
+          "size": 9464
         }
       }
     },
