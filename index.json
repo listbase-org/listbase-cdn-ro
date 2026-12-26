@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-26T02:39:39.912Z",
-  "total_datasets": 615,
-  "total_records": 176560,
+  "generated": "2026-12-26T02:39:49.409Z",
+  "total_datasets": 616,
+  "total_records": 176741,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "law",
@@ -7498,6 +7498,30 @@
         "xlsx": {
           "name": "ro-denumiri-dacice-plante-medicinale_RO.xlsx",
           "size": 12905
+        }
+      }
+    },
+    {
+      "id": "ro-exonime-romanesti-localitati-straine",
+      "name": "Nume românești (exonime) ale unor localități din străinătate",
+      "category": "language",
+      "record_count": 181,
+      "columns": [
+        "limba_sau_tara",
+        "nume_nativ",
+        "exonim_romanesc"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 25022,
+      "files": {
+        "csv": {
+          "name": "ro-exonime-romanesti-localitati-straine_RO.csv",
+          "size": 8233
+        },
+        "xlsx": {
+          "name": "ro-exonime-romanesti-localitati-straine_RO.xlsx",
+          "size": 12628
         }
       }
     },

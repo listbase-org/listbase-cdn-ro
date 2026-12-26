@@ -1,0 +1,946 @@
+{
+  "id": "ro-exonime-romanesti-localitati-straine",
+  "name": "Nume românești (exonime) ale unor localități din străinătate",
+  "title": "Nume românești (exonime) ale unor localități din străinătate",
+  "description": "Exonime românești pentru localități, orașe și țări din străinătate, cu limba și numele nativ corespunzător, după lista de pe Wikipedia în limba română.",
+  "category": "language",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 181,
+  "columns": [
+    {
+      "key": "limba_sau_tara",
+      "label": "Limba Sau Tara",
+      "type": "string"
+    },
+    {
+      "key": "nume_nativ",
+      "label": "Nume Nativ",
+      "type": "string"
+    },
+    {
+      "key": "exonim_romanesc",
+      "label": "Exonim Romanesc",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "limba_sau_tara": "Albania",
+      "nume_nativ": "Albania",
+      "exonim_romanesc": "Albania"
+    },
+    {
+      "limba_sau_tara": "albaneză",
+      "nume_nativ": "Durrës",
+      "exonim_romanesc": "Durațiu (învechit)"
+    },
+    {
+      "limba_sau_tara": "albaneză",
+      "nume_nativ": "Korçë",
+      "exonim_romanesc": "Corcea, Corița"
+    },
+    {
+      "limba_sau_tara": "albaneză",
+      "nume_nativ": "Sarandë",
+      "exonim_romanesc": "Saranda"
+    },
+    {
+      "limba_sau_tara": "albaneză",
+      "nume_nativ": "Shkodër",
+      "exonim_romanesc": "Scutari"
+    },
+    {
+      "limba_sau_tara": "albaneză",
+      "nume_nativ": "Tiranë",
+      "exonim_romanesc": "Tirana"
+    },
+    {
+      "limba_sau_tara": "albaneză",
+      "nume_nativ": "Vlorë",
+      "exonim_romanesc": "Avlona (învechit), Vlora"
+    },
+    {
+      "limba_sau_tara": "albaneză",
+      "nume_nativ": "Voskopojë",
+      "exonim_romanesc": "Moscopole"
+    },
+    {
+      "limba_sau_tara": "Austria",
+      "nume_nativ": "Austria",
+      "exonim_romanesc": "Austria"
+    },
+    {
+      "limba_sau_tara": "germană",
+      "nume_nativ": "Wien",
+      "exonim_romanesc": "Viena , Beciu (învechit)"
+    },
+    {
+      "limba_sau_tara": "Belarus",
+      "nume_nativ": "Belarus",
+      "exonim_romanesc": "Belarus"
+    },
+    {
+      "limba_sau_tara": "bielorusă",
+      "nume_nativ": "Магілёў / Mahiliou",
+      "exonim_romanesc": "Moghilău"
+    },
+    {
+      "limba_sau_tara": "Belgia",
+      "nume_nativ": "Belgia",
+      "exonim_romanesc": "Belgia"
+    },
+    {
+      "limba_sau_tara": "franceză",
+      "nume_nativ": "Bruxelles",
+      "exonim_romanesc": "Bruxela (istoric, rar și învechit)"
+    },
+    {
+      "limba_sau_tara": "Bulgaria",
+      "nume_nativ": "Bulgaria",
+      "exonim_romanesc": "Bulgaria"
+    },
+    {
+      "limba_sau_tara": "bulgară",
+      "nume_nativ": "Видин / Vidin",
+      "exonim_romanesc": "Diiu (învechit și rar), Bădin (învechit și rar), Vidin"
+    },
+    {
+      "limba_sau_tara": "bulgară",
+      "nume_nativ": "Връв / Vrăv",
+      "exonim_romanesc": "Vârf"
+    },
+    {
+      "limba_sau_tara": "bulgară",
+      "nume_nativ": "Добрич / Dobrici",
+      "exonim_romanesc": "Bazargic"
+    },
+    {
+      "limba_sau_tara": "bulgară",
+      "nume_nativ": "Никопол / Nikopol",
+      "exonim_romanesc": "Nicopole"
+    },
+    {
+      "limba_sau_tara": "bulgară",
+      "nume_nativ": "Оряхово / Oriahovo",
+      "exonim_romanesc": "Rahova"
+    },
+    {
+      "limba_sau_tara": "bulgară",
+      "nume_nativ": "Плевен / Pleven",
+      "exonim_romanesc": "Plevna"
+    },
+    {
+      "limba_sau_tara": "bulgară",
+      "nume_nativ": "Русе / Ruse",
+      "exonim_romanesc": "Ruși, Rusciuc (învechite)"
+    },
+    {
+      "limba_sau_tara": "bulgară",
+      "nume_nativ": "Свищов / Sviștov",
+      "exonim_romanesc": "Șiștova"
+    },
+    {
+      "limba_sau_tara": "bulgară",
+      "nume_nativ": "Силистра / Silistra",
+      "exonim_romanesc": "Dârstor (de asemenea se utiliza numele Silistra )"
+    },
+    {
+      "limba_sau_tara": "bulgară",
+      "nume_nativ": "Тутракан / Tutrakan",
+      "exonim_romanesc": "Turtucaia"
+    },
+    {
+      "limba_sau_tara": "bulgară",
+      "nume_nativ": "Търговище / Tărgoviște",
+      "exonim_romanesc": "Târgoviște"
+    },
+    {
+      "limba_sau_tara": "Canada",
+      "nume_nativ": "Canada",
+      "exonim_romanesc": "Canada"
+    },
+    {
+      "limba_sau_tara": "engleză",
+      "nume_nativ": "London, Ontario",
+      "exonim_romanesc": "Londra, Ontario"
+    },
+    {
+      "limba_sau_tara": "Coreea de Nord",
+      "nume_nativ": "Coreea de Nord",
+      "exonim_romanesc": "Coreea de Nord"
+    },
+    {
+      "limba_sau_tara": "coreeană",
+      "nume_nativ": "평양 직할시 / Pyongyang",
+      "exonim_romanesc": "Phenian"
+    },
+    {
+      "limba_sau_tara": "Coreea de Sud",
+      "nume_nativ": "Coreea de Sud",
+      "exonim_romanesc": "Coreea de Sud"
+    },
+    {
+      "limba_sau_tara": "coreeană",
+      "nume_nativ": "서울시 / Seoul",
+      "exonim_romanesc": "Seul"
+    },
+    {
+      "limba_sau_tara": "Croația",
+      "nume_nativ": "Croația",
+      "exonim_romanesc": "Croația"
+    },
+    {
+      "limba_sau_tara": "croată",
+      "nume_nativ": "Bale",
+      "exonim_romanesc": "Vale"
+    },
+    {
+      "limba_sau_tara": "croată",
+      "nume_nativ": "Beli Munastir",
+      "exonim_romanesc": "Mănăstirea Albă , Mănaștur Albă"
+    },
+    {
+      "limba_sau_tara": "croată",
+      "nume_nativ": "Brdo",
+      "exonim_romanesc": "Bârdo"
+    },
+    {
+      "limba_sau_tara": "croată",
+      "nume_nativ": "Dubrovnik",
+      "exonim_romanesc": "Raguza (învechit)"
+    },
+    {
+      "limba_sau_tara": "croată",
+      "nume_nativ": "Katun",
+      "exonim_romanesc": "Cătun"
+    },
+    {
+      "limba_sau_tara": "croată",
+      "nume_nativ": "Romanija",
+      "exonim_romanesc": "Romania"
+    },
+    {
+      "limba_sau_tara": "croată",
+      "nume_nativ": "Rovinj",
+      "exonim_romanesc": "Rovânci (învechit)"
+    },
+    {
+      "limba_sau_tara": "croată",
+      "nume_nativ": "Rumeni",
+      "exonim_romanesc": "Români"
+    },
+    {
+      "limba_sau_tara": "Danemarca",
+      "nume_nativ": "Danemarca",
+      "exonim_romanesc": "Danemarca"
+    },
+    {
+      "limba_sau_tara": "daneză",
+      "nume_nativ": "København",
+      "exonim_romanesc": "Copenhaga"
+    },
+    {
+      "limba_sau_tara": "Elveția",
+      "nume_nativ": "Elveția",
+      "exonim_romanesc": "Elveția"
+    },
+    {
+      "limba_sau_tara": "germană și franceză",
+      "nume_nativ": "Bern",
+      "exonim_romanesc": "Berna"
+    },
+    {
+      "limba_sau_tara": "germană și franceză",
+      "nume_nativ": "Luzern",
+      "exonim_romanesc": "Lucerna"
+    },
+    {
+      "limba_sau_tara": "germană și franceză",
+      "nume_nativ": "Genève",
+      "exonim_romanesc": "Geneva"
+    },
+    {
+      "limba_sau_tara": "Franța",
+      "nume_nativ": "Franța",
+      "exonim_romanesc": "Franța"
+    },
+    {
+      "limba_sau_tara": "franceză",
+      "nume_nativ": "Marseille",
+      "exonim_romanesc": "Marsilia"
+    },
+    {
+      "limba_sau_tara": "franceză",
+      "nume_nativ": "Nice",
+      "exonim_romanesc": "Nisa"
+    },
+    {
+      "limba_sau_tara": "franceză",
+      "nume_nativ": "Strasbourg",
+      "exonim_romanesc": "Strasburg (învechit și rar)"
+    },
+    {
+      "limba_sau_tara": "franceză",
+      "nume_nativ": "Toulouse",
+      "exonim_romanesc": "Tuluza (învechit și rar)"
+    },
+    {
+      "limba_sau_tara": "Germania",
+      "nume_nativ": "Germania",
+      "exonim_romanesc": "Germania"
+    },
+    {
+      "limba_sau_tara": "germană",
+      "nume_nativ": "Bremen",
+      "exonim_romanesc": "Brema (învechit)"
+    },
+    {
+      "limba_sau_tara": "germană",
+      "nume_nativ": "Dresden",
+      "exonim_romanesc": "Dresda"
+    },
+    {
+      "limba_sau_tara": "germană",
+      "nume_nativ": "Hannover",
+      "exonim_romanesc": "Hanovra"
+    },
+    {
+      "limba_sau_tara": "germană",
+      "nume_nativ": "Koblenz",
+      "exonim_romanesc": "Coblența (învechit)"
+    },
+    {
+      "limba_sau_tara": "germană",
+      "nume_nativ": "Köln",
+      "exonim_romanesc": "Colonia (învechit)"
+    },
+    {
+      "limba_sau_tara": "germană",
+      "nume_nativ": "Leipzig",
+      "exonim_romanesc": "Lipsca (învechit)"
+    },
+    {
+      "limba_sau_tara": "germană",
+      "nume_nativ": "Mainz",
+      "exonim_romanesc": "Maiența (învechit)"
+    },
+    {
+      "limba_sau_tara": "germană",
+      "nume_nativ": "Regensburg",
+      "exonim_romanesc": "Ratisbona (învechit)"
+    },
+    {
+      "limba_sau_tara": "Grecia",
+      "nume_nativ": "Grecia",
+      "exonim_romanesc": "Grecia"
+    },
+    {
+      "limba_sau_tara": "greacă",
+      "nume_nativ": "Αθήνα / Athína",
+      "exonim_romanesc": "Atena"
+    },
+    {
+      "limba_sau_tara": "greacă",
+      "nume_nativ": "Κέρκυρας / Kérkyras",
+      "exonim_romanesc": "Corfu"
+    },
+    {
+      "limba_sau_tara": "greacă",
+      "nume_nativ": "Ιωάννινα / Ioánnina",
+      "exonim_romanesc": "Ianina"
+    },
+    {
+      "limba_sau_tara": "greacă",
+      "nume_nativ": "Μέτσοβο / Métsovo",
+      "exonim_romanesc": "Aminciu (rar)"
+    },
+    {
+      "limba_sau_tara": "greacă",
+      "nume_nativ": "Πειραιάς / Peiraiás",
+      "exonim_romanesc": "Pireu"
+    },
+    {
+      "limba_sau_tara": "greacă",
+      "nume_nativ": "Θεσσαλονίκη / Thessaloníki",
+      "exonim_romanesc": "Salonic , Săruna (învechit)"
+    },
+    {
+      "limba_sau_tara": "Israel",
+      "nume_nativ": "Israel",
+      "exonim_romanesc": "Israel"
+    },
+    {
+      "limba_sau_tara": "ebraică",
+      "nume_nativ": "בית לחם / Beyt Lehem",
+      "exonim_romanesc": "Bethleem"
+    },
+    {
+      "limba_sau_tara": "ebraică",
+      "nume_nativ": "ירושלים / Ierușalaim",
+      "exonim_romanesc": "Ierusalim"
+    },
+    {
+      "limba_sau_tara": "ebraică",
+      "nume_nativ": "נָצְרַת / Natzrat",
+      "exonim_romanesc": "Nazaret"
+    },
+    {
+      "limba_sau_tara": "Italia",
+      "nume_nativ": "Italia",
+      "exonim_romanesc": "Italia"
+    },
+    {
+      "limba_sau_tara": "italiană",
+      "nume_nativ": "Crotone",
+      "exonim_romanesc": "Crotona (istoric)"
+    },
+    {
+      "limba_sau_tara": "italiană",
+      "nume_nativ": "Firenze",
+      "exonim_romanesc": "Florența"
+    },
+    {
+      "limba_sau_tara": "italiană",
+      "nume_nativ": "Milano",
+      "exonim_romanesc": "Milan (învechit și rar), Mediolan (istoric)"
+    },
+    {
+      "limba_sau_tara": "italiană",
+      "nume_nativ": "Napoli",
+      "exonim_romanesc": "Neapole"
+    },
+    {
+      "limba_sau_tara": "italiană",
+      "nume_nativ": "Taranto",
+      "exonim_romanesc": "Tarent (învechit și istoric)"
+    },
+    {
+      "limba_sau_tara": "italiană",
+      "nume_nativ": "Trieste",
+      "exonim_romanesc": "Triest (învechit)"
+    },
+    {
+      "limba_sau_tara": "italiană",
+      "nume_nativ": "Venezia",
+      "exonim_romanesc": "Veneția"
+    },
+    {
+      "limba_sau_tara": "Muntenegru",
+      "nume_nativ": "Muntenegru",
+      "exonim_romanesc": "Muntenegru"
+    },
+    {
+      "limba_sau_tara": "muntenegreană",
+      "nume_nativ": "Podgorica",
+      "exonim_romanesc": "Podgorița"
+    },
+    {
+      "limba_sau_tara": "Polonia",
+      "nume_nativ": "Polonia",
+      "exonim_romanesc": "Polonia"
+    },
+    {
+      "limba_sau_tara": "poloneză",
+      "nume_nativ": "Gdańsk",
+      "exonim_romanesc": "Danțig (învechit)"
+    },
+    {
+      "limba_sau_tara": "poloneză",
+      "nume_nativ": "Kraków",
+      "exonim_romanesc": "Cracovia"
+    },
+    {
+      "limba_sau_tara": "poloneză",
+      "nume_nativ": "Warszawa",
+      "exonim_romanesc": "Varșovia"
+    },
+    {
+      "limba_sau_tara": "poloneză",
+      "nume_nativ": "Wrocław",
+      "exonim_romanesc": "Breslava , Breslavia (învechite și rare)"
+    },
+    {
+      "limba_sau_tara": "Portugalia",
+      "nume_nativ": "Portugalia",
+      "exonim_romanesc": "Portugalia"
+    },
+    {
+      "limba_sau_tara": "portugheză",
+      "nume_nativ": "Lisboa",
+      "exonim_romanesc": "Lisabona"
+    },
+    {
+      "limba_sau_tara": "Regatul Unit",
+      "nume_nativ": "Regatul Unit",
+      "exonim_romanesc": "Regatul Unit"
+    },
+    {
+      "limba_sau_tara": "engleză",
+      "nume_nativ": "London",
+      "exonim_romanesc": "Londra"
+    },
+    {
+      "limba_sau_tara": "Republica Cehă",
+      "nume_nativ": "Republica Cehă",
+      "exonim_romanesc": "Republica Cehă"
+    },
+    {
+      "limba_sau_tara": "cehă",
+      "nume_nativ": "Praha",
+      "exonim_romanesc": "Praga"
+    },
+    {
+      "limba_sau_tara": "Republica Populară Chineză",
+      "nume_nativ": "Republica Populară Chineză",
+      "exonim_romanesc": "Republica Populară Chineză"
+    },
+    {
+      "limba_sau_tara": "mandarină",
+      "nume_nativ": "北京 / Běijīng",
+      "exonim_romanesc": "Pekin (rar)"
+    },
+    {
+      "limba_sau_tara": "Rusia",
+      "nume_nativ": "Rusia",
+      "exonim_romanesc": "Rusia"
+    },
+    {
+      "limba_sau_tara": "rusă",
+      "nume_nativ": "Москва / Moskva",
+      "exonim_romanesc": "Moscova"
+    },
+    {
+      "limba_sau_tara": "Serbia",
+      "nume_nativ": "Serbia",
+      "exonim_romanesc": "Serbia"
+    },
+    {
+      "limba_sau_tara": "sârbă",
+      "nume_nativ": "Bela Crkva",
+      "exonim_romanesc": "Biserica Albă"
+    },
+    {
+      "limba_sau_tara": "sârbă",
+      "nume_nativ": "Beograd",
+      "exonim_romanesc": "Belgrad"
+    },
+    {
+      "limba_sau_tara": "sârbă",
+      "nume_nativ": "Kladovo",
+      "exonim_romanesc": "Cladova , Claudia"
+    },
+    {
+      "limba_sau_tara": "sârbă",
+      "nume_nativ": "Kostolac",
+      "exonim_romanesc": "Caștelu"
+    },
+    {
+      "limba_sau_tara": "sârbă",
+      "nume_nativ": "Kovačica",
+      "exonim_romanesc": "Covăcița"
+    },
+    {
+      "limba_sau_tara": "sârbă",
+      "nume_nativ": "Pančevo",
+      "exonim_romanesc": "Panciova"
+    },
+    {
+      "limba_sau_tara": "sârbă",
+      "nume_nativ": "Požarevac",
+      "exonim_romanesc": "Pojarevăț Podu Lung"
+    },
+    {
+      "limba_sau_tara": "sârbă",
+      "nume_nativ": "Ram, Veliko Gradište",
+      "exonim_romanesc": "Rama"
+    },
+    {
+      "limba_sau_tara": "sârbă",
+      "nume_nativ": "Smederevo",
+      "exonim_romanesc": "Semendria"
+    },
+    {
+      "limba_sau_tara": "sârbă",
+      "nume_nativ": "Vršac",
+      "exonim_romanesc": "Vârșeț"
+    },
+    {
+      "limba_sau_tara": "sârbă",
+      "nume_nativ": "Kikinda",
+      "exonim_romanesc": "Chichinda Mare"
+    },
+    {
+      "limba_sau_tara": "sârbă",
+      "nume_nativ": "Зајечар / Zaječar / Zaicear",
+      "exonim_romanesc": "Zăiceari"
+    },
+    {
+      "limba_sau_tara": "sârbă",
+      "nume_nativ": "Zrenjanin",
+      "exonim_romanesc": "Becicherecu Mare"
+    },
+    {
+      "limba_sau_tara": "Slovacia",
+      "nume_nativ": "Slovacia",
+      "exonim_romanesc": "Slovacia"
+    },
+    {
+      "limba_sau_tara": "slovacă",
+      "nume_nativ": "Bratislava",
+      "exonim_romanesc": "Pojon (învechit)"
+    },
+    {
+      "limba_sau_tara": "slovacă",
+      "nume_nativ": "Košice",
+      "exonim_romanesc": "Cașovia, Cașău (învechite)"
+    },
+    {
+      "limba_sau_tara": "slovacă",
+      "nume_nativ": "Kráľovský Chlmec",
+      "exonim_romanesc": "Helmegiu (învechit)"
+    },
+    {
+      "limba_sau_tara": "slovacă",
+      "nume_nativ": "Trnava",
+      "exonim_romanesc": "Târnavia, Sâmbăta Mare (învechite)"
+    },
+    {
+      "limba_sau_tara": "Slovenia",
+      "nume_nativ": "Slovenia",
+      "exonim_romanesc": "Slovenia"
+    },
+    {
+      "limba_sau_tara": "slovenă",
+      "nume_nativ": "Ljubljana",
+      "exonim_romanesc": "Lubliana (învechit)"
+    },
+    {
+      "limba_sau_tara": "Spania",
+      "nume_nativ": "Spania",
+      "exonim_romanesc": "Spania"
+    },
+    {
+      "limba_sau_tara": "spaniolă",
+      "nume_nativ": "Cartagena",
+      "exonim_romanesc": "Cartagina Nouă (învechit și rar)"
+    },
+    {
+      "limba_sau_tara": "spaniolă",
+      "nume_nativ": "Córdoba",
+      "exonim_romanesc": "Cordova (învechit)"
+    },
+    {
+      "limba_sau_tara": "spaniolă",
+      "nume_nativ": "Madrid",
+      "exonim_romanesc": "Madrida (învechit și rar)"
+    },
+    {
+      "limba_sau_tara": "spaniolă",
+      "nume_nativ": "Sevilla",
+      "exonim_romanesc": "Sevilia (învechit)"
+    },
+    {
+      "limba_sau_tara": "spaniolă",
+      "nume_nativ": "Valencia",
+      "exonim_romanesc": "Valența (învechit)"
+    },
+    {
+      "limba_sau_tara": "Țările de Jos",
+      "nume_nativ": "Țările de Jos",
+      "exonim_romanesc": "Țările de Jos"
+    },
+    {
+      "limba_sau_tara": "neerlandeză",
+      "nume_nativ": "Den Haag",
+      "exonim_romanesc": "Haga"
+    },
+    {
+      "limba_sau_tara": "Turcia",
+      "nume_nativ": "Turcia",
+      "exonim_romanesc": "Turcia"
+    },
+    {
+      "limba_sau_tara": "turcă",
+      "nume_nativ": "Edirne",
+      "exonim_romanesc": "Adrianopol (istoric)"
+    },
+    {
+      "limba_sau_tara": "turcă",
+      "nume_nativ": "Hatay",
+      "exonim_romanesc": "Antiohia (istoric)"
+    },
+    {
+      "limba_sau_tara": "turcă",
+      "nume_nativ": "İstanbul",
+      "exonim_romanesc": "Istanbul , Constantinopol (istoric), Țarigrad (învechit)"
+    },
+    {
+      "limba_sau_tara": "turcă",
+      "nume_nativ": "Kayseri",
+      "exonim_romanesc": "Cezareea Capadociei (istoric)"
+    },
+    {
+      "limba_sau_tara": "Ungaria",
+      "nume_nativ": "Ungaria",
+      "exonim_romanesc": "Ungaria"
+    },
+    {
+      "limba_sau_tara": "maghiară",
+      "nume_nativ": "Alsószentmárton",
+      "exonim_romanesc": "Sânmarta de Jos"
+    },
+    {
+      "limba_sau_tara": "maghiară",
+      "nume_nativ": "Bedő",
+      "exonim_romanesc": "Bedeu"
+    },
+    {
+      "limba_sau_tara": "maghiară",
+      "nume_nativ": "Békéscsaba",
+      "exonim_romanesc": "Bichișciaba"
+    },
+    {
+      "limba_sau_tara": "maghiară",
+      "nume_nativ": "Battonya",
+      "exonim_romanesc": "Bătania"
+    },
+    {
+      "limba_sau_tara": "maghiară",
+      "nume_nativ": "Budapest",
+      "exonim_romanesc": "Budapesta"
+    },
+    {
+      "limba_sau_tara": "maghiară",
+      "nume_nativ": "Debrecen",
+      "exonim_romanesc": "Debrețin , Dobrițân"
+    },
+    {
+      "limba_sau_tara": "maghiară",
+      "nume_nativ": "Elek",
+      "exonim_romanesc": "Aletea"
+    },
+    {
+      "limba_sau_tara": "maghiară",
+      "nume_nativ": "Esztergom",
+      "exonim_romanesc": "Strigoniu"
+    },
+    {
+      "limba_sau_tara": "maghiară",
+      "nume_nativ": "Gyula",
+      "exonim_romanesc": "Giula , Jula"
+    },
+    {
+      "limba_sau_tara": "maghiară",
+      "nume_nativ": "Kétegyháza",
+      "exonim_romanesc": "Chitighaz , Sfânta Ana"
+    },
+    {
+      "limba_sau_tara": "maghiară",
+      "nume_nativ": "Kisújszállás",
+      "exonim_romanesc": "Sălașu Mic"
+    },
+    {
+      "limba_sau_tara": "maghiară",
+      "nume_nativ": "Körösszakál",
+      "exonim_romanesc": "Săcal"
+    },
+    {
+      "limba_sau_tara": "maghiară",
+      "nume_nativ": "Körösszegapáti",
+      "exonim_romanesc": "Apateu"
+    },
+    {
+      "limba_sau_tara": "maghiară",
+      "nume_nativ": "Létavértes",
+      "exonim_romanesc": "Leta Mare"
+    },
+    {
+      "limba_sau_tara": "maghiară",
+      "nume_nativ": "Makó",
+      "exonim_romanesc": "Macău , Macovia"
+    },
+    {
+      "limba_sau_tara": "maghiară",
+      "nume_nativ": "Máriapócs",
+      "exonim_romanesc": "Pociu"
+    },
+    {
+      "limba_sau_tara": "maghiară",
+      "nume_nativ": "Méhkerék",
+      "exonim_romanesc": "Micherechi"
+    },
+    {
+      "limba_sau_tara": "maghiară",
+      "nume_nativ": "Miskolc",
+      "exonim_romanesc": "Mișcolț"
+    },
+    {
+      "limba_sau_tara": "maghiară",
+      "nume_nativ": "Nyíregyháza",
+      "exonim_romanesc": "Mestecănești"
+    },
+    {
+      "limba_sau_tara": "maghiară",
+      "nume_nativ": "Pusztaottlaka",
+      "exonim_romanesc": "Otlaca-Pustă"
+    },
+    {
+      "limba_sau_tara": "maghiară",
+      "nume_nativ": "Pocsaj",
+      "exonim_romanesc": "Pocei"
+    },
+    {
+      "limba_sau_tara": "maghiară",
+      "nume_nativ": "Sarkad",
+      "exonim_romanesc": "Șărcad"
+    },
+    {
+      "limba_sau_tara": "maghiară",
+      "nume_nativ": "Sarkadkeresztúr",
+      "exonim_romanesc": "Crâstor"
+    },
+    {
+      "limba_sau_tara": "maghiară",
+      "nume_nativ": "Szeged",
+      "exonim_romanesc": "Seghedin"
+    },
+    {
+      "limba_sau_tara": "maghiară",
+      "nume_nativ": "Szentes",
+      "exonim_romanesc": "Sântamăria"
+    },
+    {
+      "limba_sau_tara": "maghiară",
+      "nume_nativ": "Székesfehérvár",
+      "exonim_romanesc": "Alba Regală"
+    },
+    {
+      "limba_sau_tara": "maghiară",
+      "nume_nativ": "Szolnok",
+      "exonim_romanesc": "Solnoca"
+    },
+    {
+      "limba_sau_tara": "Ucraina",
+      "nume_nativ": "Ucraina",
+      "exonim_romanesc": "Ucraina"
+    },
+    {
+      "limba_sau_tara": "ucraineană",
+      "nume_nativ": "Берегове / Berehove",
+      "exonim_romanesc": "Bereg"
+    },
+    {
+      "limba_sau_tara": "ucraineană",
+      "nume_nativ": "Біла Криниця / Bila Kriniția",
+      "exonim_romanesc": "Fântâna Albă"
+    },
+    {
+      "limba_sau_tara": "ucraineană",
+      "nume_nativ": "Білгород-Дністровський / Bilihorod Dnistrovschii",
+      "exonim_romanesc": "Cetatea Albă"
+    },
+    {
+      "limba_sau_tara": "ucraineană",
+      "nume_nativ": "Дiброва / Dibrova",
+      "exonim_romanesc": "Apșa de Jos"
+    },
+    {
+      "limba_sau_tara": "ucraineană",
+      "nume_nativ": "Подільськ / Podilsk",
+      "exonim_romanesc": "Bârzula"
+    },
+    {
+      "limba_sau_tara": "ucraineană",
+      "nume_nativ": "Середнє Водяне / Seredne Vodiane",
+      "exonim_romanesc": "Apșa de Mijloc"
+    },
+    {
+      "limba_sau_tara": "ucraineană",
+      "nume_nativ": "Солотвино / Solotvîno",
+      "exonim_romanesc": "Slatina"
+    },
+    {
+      "limba_sau_tara": "ucraineană",
+      "nume_nativ": "Затока / Zatoka",
+      "exonim_romanesc": "Bugaz"
+    },
+    {
+      "limba_sau_tara": "ucraineană",
+      "nume_nativ": "Кам'янець-Подільський / Kamiianeț Podilschii",
+      "exonim_romanesc": "Camenița"
+    },
+    {
+      "limba_sau_tara": "ucraineană",
+      "nume_nativ": "Київ / Kiiv",
+      "exonim_romanesc": "Kiev , Chiev (învechit)"
+    },
+    {
+      "limba_sau_tara": "ucraineană",
+      "nume_nativ": "Львів / Lviv",
+      "exonim_romanesc": "Liov , Leopol(e) (istoric, învechit și rar)"
+    },
+    {
+      "limba_sau_tara": "ucraineană",
+      "nume_nativ": "Новоселиця / Novoseliția",
+      "exonim_romanesc": "Noua Suliță , Sulița-Târg , Sulița"
+    },
+    {
+      "limba_sau_tara": "ucraineană",
+      "nume_nativ": "Могилів-Подільський / Moghiliv Podilschii",
+      "exonim_romanesc": "Moghilău"
+    },
+    {
+      "limba_sau_tara": "ucraineană",
+      "nume_nativ": "Мукачеве / Mukaceve",
+      "exonim_romanesc": "Muncaci , Muncaciu (învechit)"
+    },
+    {
+      "limba_sau_tara": "ucraineană",
+      "nume_nativ": "Сторожинець / Storojineț",
+      "exonim_romanesc": "Storojineț"
+    },
+    {
+      "limba_sau_tara": "ucraineană",
+      "nume_nativ": "Цекинівка / Țekînivka",
+      "exonim_romanesc": "Țigănauca (învechit), Țechinovca"
+    },
+    {
+      "limba_sau_tara": "ucraineană",
+      "nume_nativ": "Чернівці / Cerniviți",
+      "exonim_romanesc": "Cernăuți"
+    },
+    {
+      "limba_sau_tara": "ucraineană",
+      "nume_nativ": "Очаків / Oceakiv",
+      "exonim_romanesc": "Oceac / Vozia (învechit)"
+    },
+    {
+      "limba_sau_tara": "ucraineană",
+      "nume_nativ": "Березівка / Berezivka",
+      "exonim_romanesc": "Berezovca"
+    },
+    {
+      "limba_sau_tara": "Vietnam",
+      "nume_nativ": "Vietnam",
+      "exonim_romanesc": "Vietnam"
+    },
+    {
+      "limba_sau_tara": "vietnameză",
+      "nume_nativ": "Thành phố Hồ Chí Minh",
+      "exonim_romanesc": "Ho Și Min (oraș)"
+    }
+  ],
+  "meta": {
+    "title": "Nume românești (exonime) ale unor localități din străinătate - Free Download",
+    "description": "Exonime românești pentru localități, orașe și țări din străinătate, cu limba și numele nativ corespunzător, după lista de pe Wikipedia în limba română. Contains 181 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Nume românești (exonime) ale unor localități din străinătate | ListBase",
+    "seo_description": "Download Nume românești (exonime) ale unor localități din străinătate — 181 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 181 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
