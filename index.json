@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-27T02:25:08.415Z",
-  "total_datasets": 619,
-  "total_records": 177162,
+  "generated": "2026-12-27T02:25:16.740Z",
+  "total_datasets": 620,
+  "total_records": 177175,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "time",
@@ -16308,6 +16308,28 @@
         "xlsx": {
           "name": "ro-cele-mai-inalte-structuri_RO.xlsx",
           "size": 13583
+        }
+      }
+    },
+    {
+      "id": "ro-fabrici-din-romania",
+      "name": "Fabrici din România",
+      "category": "tech",
+      "record_count": 13,
+      "columns": [
+        "fabrica"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 1818,
+      "files": {
+        "csv": {
+          "name": "ro-fabrici-din-romania_RO.csv",
+          "size": 418
+        },
+        "xlsx": {
+          "name": "ro-fabrici-din-romania_RO.xlsx",
+          "size": 6914
         }
       }
     },

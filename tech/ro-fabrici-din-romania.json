@@ -1,0 +1,70 @@
+{
+  "id": "ro-fabrici-din-romania",
+  "name": "Fabrici din România",
+  "title": "Fabrici din România",
+  "description": "Fabrici din România, inclusiv fabrici de bere, de țigarete și alte unități industriale.",
+  "category": "tech",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 13,
+  "columns": [
+    {
+      "key": "fabrica",
+      "label": "Fabrica",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "fabrica": "Fabrica de avioane ASTRA"
+    },
+    {
+      "fabrica": "Fabrica de cărămizi din Ciurea"
+    },
+    {
+      "fabrica": "Fabrica de Pulberi Făgăraș"
+    },
+    {
+      "fabrica": "Fabrica de Țigarete din Iași"
+    },
+    {
+      "fabrica": "Fabrica de Țigarete din Sfântu-Gheorghe"
+    },
+    {
+      "fabrica": "Fabrica de Țigarete din Timișoara"
+    },
+    {
+      "fabrica": "Fabrica Schiell"
+    },
+    {
+      "fabrica": "Fabrica P&G din Urlați, Prahova"
+    },
+    {
+      "fabrica": "Fabrica de bere Grivița"
+    },
+    {
+      "fabrica": "Fabrica de Bere Timișoara"
+    },
+    {
+      "fabrica": "Fabrica de Bere din Turda"
+    },
+    {
+      "fabrica": "Fabrica de Bere din Galați"
+    },
+    {
+      "fabrica": "Fabrica de Bere din Suceava"
+    }
+  ],
+  "meta": {
+    "title": "Fabrici din România - Free Download",
+    "description": "Fabrici din România, inclusiv fabrici de bere, de țigarete și alte unități industriale. Contains 13 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Fabrici din România | ListBase",
+    "seo_description": "Download Fabrici din România — 13 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 13 records / 1 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
