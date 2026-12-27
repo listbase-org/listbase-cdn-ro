@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-27T02:24:59.712Z",
-  "total_datasets": 618,
-  "total_records": 176884,
+  "generated": "2026-12-27T02:25:08.415Z",
+  "total_datasets": 619,
+  "total_records": 177162,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "finance",
@@ -3007,6 +3007,29 @@
         "xlsx": {
           "name": "ro-lacuri_RO.xlsx",
           "size": 14109
+        }
+      }
+    },
+    {
+      "id": "ro-lacuri-de-acumulare-si-baraje",
+      "name": "Lacuri de acumulare și baraje din România",
+      "category": "environment",
+      "record_count": 278,
+      "columns": [
+        "lac_de_acumulare",
+        "litera"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 21260,
+      "files": {
+        "csv": {
+          "name": "ro-lacuri-de-acumulare-si-baraje_RO.csv",
+          "size": 4506
+        },
+        "xlsx": {
+          "name": "ro-lacuri-de-acumulare-si-baraje_RO.xlsx",
+          "size": 11572
         }
       }
     },
