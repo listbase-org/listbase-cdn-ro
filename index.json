@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-26T02:39:59.112Z",
-  "total_datasets": 617,
-  "total_records": 176876,
+  "generated": "2026-12-27T02:24:59.712Z",
+  "total_datasets": 618,
+  "total_records": 176884,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 10
+      "dataset_count": 11
     },
     {
       "id": "geography",
@@ -3688,6 +3688,28 @@
         "xlsx": {
           "name": "ro-branzeturi-romanesti_RO.xlsx",
           "size": 7451
+        }
+      }
+    },
+    {
+      "id": "ro-ciorbe",
+      "name": "Ciorbe românești",
+      "category": "food",
+      "record_count": 8,
+      "columns": [
+        "ciorba"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 1439,
+      "files": {
+        "csv": {
+          "name": "ro-ciorbe_RO.csv",
+          "size": 177
+        },
+        "xlsx": {
+          "name": "ro-ciorbe_RO.xlsx",
+          "size": 6770
         }
       }
     },

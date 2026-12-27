@@ -1,0 +1,55 @@
+{
+  "id": "ro-ciorbe",
+  "name": "Ciorbe românești",
+  "title": "Ciorbe românești",
+  "description": "Ciorbele din bucătăria românească, conform paginilor din categoria „Ciorbe” a Wikipediei în limba română.",
+  "category": "food",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 8,
+  "columns": [
+    {
+      "key": "ciorba",
+      "label": "Ciorba",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "ciorba": "Ciorbă de burtă"
+    },
+    {
+      "ciorba": "Ciorbă de fasole boabe"
+    },
+    {
+      "ciorba": "Ciorbă de miel"
+    },
+    {
+      "ciorba": "Ciorbă de perișoare"
+    },
+    {
+      "ciorba": "Ciorbă de pește"
+    },
+    {
+      "ciorba": "Ciorbă de potroace"
+    },
+    {
+      "ciorba": "Ciorbă rădăuțeană"
+    },
+    {
+      "ciorba": "Storceag"
+    }
+  ],
+  "meta": {
+    "title": "Ciorbe românești - Free Download",
+    "description": "Ciorbele din bucătăria românească, conform paginilor din categoria „Ciorbe” a Wikipediei în limba română. Contains 8 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Ciorbe românești | ListBase",
+    "seo_description": "Download Ciorbe românești — 8 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 8 records / 1 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
