@@ -1,0 +1,100 @@
+{
+  "id": "ro-sali-de-concerte",
+  "name": "Săli de concerte din România",
+  "title": "Săli de concerte din România",
+  "description": "Săli de concerte din România: localitate, denumire, capacitate, anul inaugurării și renovării.",
+  "category": "music",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 7,
+  "columns": [
+    {
+      "key": "localitate",
+      "label": "Localitate",
+      "type": "string"
+    },
+    {
+      "key": "denumire",
+      "label": "Denumire",
+      "type": "string"
+    },
+    {
+      "key": "capacitate",
+      "label": "Capacitate",
+      "type": "number"
+    },
+    {
+      "key": "inaugurata",
+      "label": "Inaugurata",
+      "type": "number"
+    },
+    {
+      "key": "renovata",
+      "label": "Renovata",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "localitate": "București",
+      "denumire": "Sala Palatului",
+      "capacitate": "4.060",
+      "inaugurata": "1960",
+      "renovata": "1982"
+    },
+    {
+      "localitate": "Cluj-Napoca",
+      "denumire": "Sala Héritage",
+      "capacitate": "1.031",
+      "inaugurata": "2025",
+      "renovata": ""
+    },
+    {
+      "localitate": "București",
+      "denumire": "Opera Națională București",
+      "capacitate": "952",
+      "inaugurata": "1954",
+      "renovata": "2014,2021"
+    },
+    {
+      "localitate": "București",
+      "denumire": "Sala Radio",
+      "capacitate": "941",
+      "inaugurata": "1961",
+      "renovata": "2009"
+    },
+    {
+      "localitate": "București",
+      "denumire": "Sala Ion Caramitru - Teatrul Național „Ion Luca Caragiale”",
+      "capacitate": "940",
+      "inaugurata": "1973",
+      "renovata": "2014"
+    },
+    {
+      "localitate": "Cluj-Napoca",
+      "denumire": "Teatrul Național „Lucian Blaga” / Opera Națională Română",
+      "capacitate": "928",
+      "inaugurata": "1906",
+      "renovata": "2011"
+    },
+    {
+      "localitate": "Cluj-Napoca",
+      "denumire": "Teatrul Maghiar de Stat / Opera Maghiară din Cluj",
+      "capacitate": "862",
+      "inaugurata": "1912",
+      "renovata": "2008"
+    }
+  ],
+  "meta": {
+    "title": "Săli de concerte din România - Free Download",
+    "description": "Săli de concerte din România: localitate, denumire, capacitate, anul inaugurării și renovării. Contains 7 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Săli de concerte din România | ListBase",
+    "seo_description": "Download Săli de concerte din România — 7 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 7 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}

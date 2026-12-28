@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-28T02:19:15.999Z",
-  "total_datasets": 621,
-  "total_records": 177234,
+  "generated": "2026-12-28T02:19:25.056Z",
+  "total_datasets": 622,
+  "total_records": 177241,
   "categories": [
     {
       "id": "agriculture",
@@ -58,7 +58,7 @@
     },
     {
       "id": "music",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "politics",
@@ -8335,6 +8335,32 @@
         "xlsx": {
           "name": "ro-premiile-muzicale-radio-romania_RO.xlsx",
           "size": 7478
+        }
+      }
+    },
+    {
+      "id": "ro-sali-de-concerte",
+      "name": "Săli de concerte din România",
+      "category": "music",
+      "record_count": 7,
+      "columns": [
+        "localitate",
+        "denumire",
+        "capacitate",
+        "inaugurata",
+        "renovata"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 2741,
+      "files": {
+        "csv": {
+          "name": "ro-sali-de-concerte_RO.csv",
+          "size": 567
+        },
+        "xlsx": {
+          "name": "ro-sali-de-concerte_RO.xlsx",
+          "size": 7155
         }
       }
     },
