@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-27T02:25:16.740Z",
-  "total_datasets": 620,
-  "total_records": 177175,
+  "generated": "2026-12-28T02:19:15.999Z",
+  "total_datasets": 621,
+  "total_records": 177234,
   "categories": [
     {
       "id": "agriculture",
@@ -46,7 +46,7 @@
     },
     {
       "id": "history",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "language",
@@ -7368,6 +7368,31 @@
         "xlsx": {
           "name": "ro-regii-romaniei_RO.xlsx",
           "size": 7681
+        }
+      }
+    },
+    {
+      "id": "ro-villae-rusticae",
+      "name": "Villae rusticae din România",
+      "category": "history",
+      "record_count": 59,
+      "columns": [
+        "villa_rustica",
+        "provincie_romana",
+        "provincie_moderna",
+        "judet"
+      ],
+      "source": "",
+      "updated": "2026-12",
+      "size": 11532,
+      "files": {
+        "csv": {
+          "name": "ro-villae-rusticae_RO.csv",
+          "size": 3819
+        },
+        "xlsx": {
+          "name": "ro-villae-rusticae_RO.xlsx",
+          "size": 8418
         }
       }
     },

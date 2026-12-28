@@ -1,0 +1,400 @@
+{
+  "id": "ro-villae-rusticae",
+  "name": "Villae rusticae din România",
+  "title": "Villae rusticae din România",
+  "description": "Lista așezărilor rurale romane de tip villa rustica descoperite pe teritoriul României, provincia romană, provincia modernă și județul.",
+  "category": "history",
+  "source": "",
+  "source_url": "",
+  "updated": "2026-12",
+  "record_count": 59,
+  "columns": [
+    {
+      "key": "villa_rustica",
+      "label": "Villa Rustica",
+      "type": "string"
+    },
+    {
+      "key": "provincie_romana",
+      "label": "Provincie Romana",
+      "type": "string"
+    },
+    {
+      "key": "provincie_moderna",
+      "label": "Provincie Moderna",
+      "type": "string"
+    },
+    {
+      "key": "judet",
+      "label": "Judet",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "villa_rustica": "Agighiol",
+      "provincie_romana": "Moesia Inferior",
+      "provincie_moderna": "Dobrogea",
+      "judet": "Județul Tulcea"
+    },
+    {
+      "villa_rustica": "Albești",
+      "provincie_romana": "Moesia Inferior",
+      "provincie_moderna": "Dobrogea",
+      "judet": "Județul Constanța"
+    },
+    {
+      "villa_rustica": "Apoldu de Sus",
+      "provincie_romana": "Dacia Apulensis",
+      "provincie_moderna": "Transilvania",
+      "judet": "Județul Sibiu"
+    },
+    {
+      "villa_rustica": "Batiz",
+      "provincie_romana": "Dacia Apulensis",
+      "provincie_moderna": "Transilvania",
+      "judet": "Județul Hunedoara"
+    },
+    {
+      "villa_rustica": "Beriu",
+      "provincie_romana": "Dacia Apulensis",
+      "provincie_moderna": "Transilvania",
+      "judet": "Județul Hunedoara"
+    },
+    {
+      "villa_rustica": "Bobâlna",
+      "provincie_romana": "Dacia Apulensis",
+      "provincie_moderna": "Transilvania",
+      "judet": "Județul Hunedoara"
+    },
+    {
+      "villa_rustica": "Boholt",
+      "provincie_romana": "Dacia Apulensis",
+      "provincie_moderna": "Transilvania",
+      "judet": "Județul Hunedoara"
+    },
+    {
+      "villa_rustica": "Breazova",
+      "provincie_romana": "Dacia Apulensis",
+      "provincie_moderna": "Transilvania",
+      "judet": "Județul Hunedoara"
+    },
+    {
+      "villa_rustica": "Bucium-Orlea",
+      "provincie_romana": "Dacia Apulensis",
+      "provincie_moderna": "Transilvania",
+      "judet": "Județul Hunedoara"
+    },
+    {
+      "villa_rustica": "Bârla",
+      "provincie_romana": "Dacia Porolissensis",
+      "provincie_moderna": "Transilvania",
+      "judet": "Județul Bistrița-Năsăud"
+    },
+    {
+      "villa_rustica": "Băcăinți",
+      "provincie_romana": "Dacia Apulensis",
+      "provincie_moderna": "Transilvania",
+      "judet": "Județul Alba"
+    },
+    {
+      "villa_rustica": "Bățălar",
+      "provincie_romana": "Dacia Apulensis",
+      "provincie_moderna": "Transilvania",
+      "judet": "Județul Hunedoara"
+    },
+    {
+      "villa_rustica": "Capidava",
+      "provincie_romana": "Moesia Inferior",
+      "provincie_moderna": "Dobrogea",
+      "judet": "Județul Constanța"
+    },
+    {
+      "villa_rustica": "Caransebeș",
+      "provincie_romana": "Dacia Apulensis",
+      "provincie_moderna": "Transilvania",
+      "judet": "Județul Caraș-Severin"
+    },
+    {
+      "villa_rustica": "Casimcea",
+      "provincie_romana": "Moesia Inferior",
+      "provincie_moderna": "Dobrogea",
+      "judet": "Județul Tulcea"
+    },
+    {
+      "villa_rustica": "Cataloi 1",
+      "provincie_romana": "Moesia Inferior",
+      "provincie_moderna": "Dobrogea",
+      "judet": "Județul Tulcea"
+    },
+    {
+      "villa_rustica": "Cataloi 2",
+      "provincie_romana": "Moesia Inferior",
+      "provincie_moderna": "Dobrogea",
+      "judet": "Județul Tulcea"
+    },
+    {
+      "villa_rustica": "Chinteni",
+      "provincie_romana": "Dacia Porolissensis",
+      "provincie_moderna": "Transilvania",
+      "judet": "Județul Cluj"
+    },
+    {
+      "villa_rustica": "Chitid",
+      "provincie_romana": "Dacia Porolissensis",
+      "provincie_moderna": "Transilvania",
+      "judet": "Județul Cluj"
+    },
+    {
+      "villa_rustica": "Cinciș-Cerna",
+      "provincie_romana": "Dacia Apulensis",
+      "provincie_moderna": "Transilvania",
+      "judet": "Județul Hunedoara"
+    },
+    {
+      "villa_rustica": "Ciocadia",
+      "provincie_romana": "Dacia Malvensis",
+      "provincie_moderna": "Oltenia",
+      "judet": "Județul Gorj"
+    },
+    {
+      "villa_rustica": "Clopotiva",
+      "provincie_romana": "Dacia Porolissensis",
+      "provincie_moderna": "Transilvania",
+      "judet": "Județul Cluj"
+    },
+    {
+      "villa_rustica": "Cluj-Napoca",
+      "provincie_romana": "Dacia Porolissensis",
+      "provincie_moderna": "Transilvania",
+      "judet": "Județul Cluj"
+    },
+    {
+      "villa_rustica": "Cârnești",
+      "provincie_romana": "Dacia Apulensis",
+      "provincie_moderna": "Transilvania",
+      "judet": "Județul Hunedoara"
+    },
+    {
+      "villa_rustica": "Căbești",
+      "provincie_romana": "Dacia Apulensis",
+      "provincie_moderna": "Transilvania",
+      "judet": "Județul Hunedoara"
+    },
+    {
+      "villa_rustica": "Cărbunari",
+      "provincie_romana": "Dacia Apulensis",
+      "provincie_moderna": "Banat",
+      "judet": "Județul Caraș-Severin"
+    },
+    {
+      "villa_rustica": "Dalboșeț",
+      "provincie_romana": "Dacia Apulensis",
+      "provincie_moderna": "Banat",
+      "judet": "Județul Caraș-Severin"
+    },
+    {
+      "villa_rustica": "Densuș 1",
+      "provincie_romana": "Dacia Apulensis",
+      "provincie_moderna": "Transilvania",
+      "judet": "Județul Hunedoara"
+    },
+    {
+      "villa_rustica": "Densuș 2",
+      "provincie_romana": "Dacia Apulensis",
+      "provincie_moderna": "Transilvania",
+      "judet": "Județul Hunedoara"
+    },
+    {
+      "villa_rustica": "Densuș 3",
+      "provincie_romana": "Dacia Apulensis",
+      "provincie_moderna": "Transilvania",
+      "judet": "Județul Hunedoara"
+    },
+    {
+      "villa_rustica": "Dârjiu",
+      "provincie_romana": "Dacia Apulensis",
+      "provincie_moderna": "Transilvania",
+      "judet": "Județul Harghita"
+    },
+    {
+      "villa_rustica": "Galicea Mare",
+      "provincie_romana": "Dacia Malvensis",
+      "provincie_moderna": "Oltenia",
+      "judet": "Județul Dolj"
+    },
+    {
+      "villa_rustica": "Gârbou",
+      "provincie_romana": "Dacia Porolissensis",
+      "provincie_moderna": "Transilvania",
+      "judet": "Județul Sălaj"
+    },
+    {
+      "villa_rustica": "Gârla Mare",
+      "provincie_romana": "Dacia Malvensis",
+      "provincie_moderna": "Oltenia",
+      "judet": "Județul Mehedinți"
+    },
+    {
+      "villa_rustica": "Inlăceni",
+      "provincie_romana": "Dacia Apulensis",
+      "provincie_moderna": "Transilvania",
+      "judet": "Județul Harghita"
+    },
+    {
+      "villa_rustica": "Jucu de Sus",
+      "provincie_romana": "Dacia Porolissensis",
+      "provincie_moderna": "Transilvania",
+      "judet": "Județul Cluj"
+    },
+    {
+      "villa_rustica": "Miercurea Sibiului 1",
+      "provincie_romana": "Dacia Apulensis",
+      "provincie_moderna": "Transilvania",
+      "judet": "Județul Sibiu"
+    },
+    {
+      "villa_rustica": "Miercurea Sibiului 2",
+      "provincie_romana": "Dacia Apulensis",
+      "provincie_moderna": "Transilvania",
+      "judet": "Județul Sibiu"
+    },
+    {
+      "villa_rustica": "Miercurea Sibiului 3",
+      "provincie_romana": "Dacia Apulensis",
+      "provincie_moderna": "Transilvania",
+      "judet": "Județul Sibiu"
+    },
+    {
+      "villa_rustica": "Mihăești",
+      "provincie_romana": "Dacia Malvensis",
+      "provincie_moderna": "Oltenia",
+      "judet": "Județul Olt"
+    },
+    {
+      "villa_rustica": "Niculițel 1",
+      "provincie_romana": "Moesia Inferior",
+      "provincie_moderna": "Dobrogea",
+      "judet": "Județul Tulcea"
+    },
+    {
+      "villa_rustica": "Niculițel 2",
+      "provincie_romana": "Moesia Inferior",
+      "provincie_moderna": "Dobrogea",
+      "judet": "Județul Tulcea"
+    },
+    {
+      "villa_rustica": "Poșta 1",
+      "provincie_romana": "Moesia Inferior",
+      "provincie_moderna": "Dobrogea",
+      "judet": "Județul Tulcea"
+    },
+    {
+      "villa_rustica": "Poșta 2",
+      "provincie_romana": "Moesia Inferior",
+      "provincie_moderna": "Dobrogea",
+      "judet": "Județul Tulcea"
+    },
+    {
+      "villa_rustica": "Sarighiol de Deal",
+      "provincie_romana": "Moesia Inferior",
+      "provincie_moderna": "Dobrogea",
+      "judet": "Județul Tulcea"
+    },
+    {
+      "villa_rustica": "Strei",
+      "provincie_romana": "Dacia Apulensis",
+      "provincie_moderna": "Transilvania",
+      "judet": "Județul Hunedoara"
+    },
+    {
+      "villa_rustica": "Suceagu",
+      "provincie_romana": "Dacia Porolissensis",
+      "provincie_moderna": "Transilvania",
+      "judet": "Județul Cluj"
+    },
+    {
+      "villa_rustica": "Sângătin",
+      "provincie_romana": "Dacia Apulensis",
+      "provincie_moderna": "Transilvania",
+      "judet": "Județul Sibiu"
+    },
+    {
+      "villa_rustica": "Săcelu",
+      "provincie_romana": "Dacia Malvensis",
+      "provincie_moderna": "Oltenia",
+      "judet": "Județul Gorj"
+    },
+    {
+      "villa_rustica": "Tibru",
+      "provincie_romana": "Dacia Apulensis",
+      "provincie_moderna": "Transilvania",
+      "judet": "Județul Alba"
+    },
+    {
+      "villa_rustica": "Topolog 1",
+      "provincie_romana": "Dacia Apulensis",
+      "provincie_moderna": "Transilvania",
+      "judet": "Județul Hunedoara"
+    },
+    {
+      "villa_rustica": "Topolog 2",
+      "provincie_romana": "Moesia Inferior",
+      "provincie_moderna": "Dobrogea",
+      "judet": "Județul Tulcea"
+    },
+    {
+      "villa_rustica": "Turda",
+      "provincie_romana": "Dacia Porolissensis",
+      "provincie_moderna": "Transilvania",
+      "judet": "Județul Cluj"
+    },
+    {
+      "villa_rustica": "Uroi",
+      "provincie_romana": "Dacia Apulensis",
+      "provincie_moderna": "Transilvania",
+      "judet": "Județul Hunedoara"
+    },
+    {
+      "villa_rustica": "Valea Lupului",
+      "provincie_romana": "Dacia Apulensis",
+      "provincie_moderna": "Transilvania",
+      "judet": "Județul Hunedoara"
+    },
+    {
+      "villa_rustica": "Vințu de Jos",
+      "provincie_romana": "Dacia Apulensis",
+      "provincie_moderna": "Transilvania",
+      "judet": "Județul Alba"
+    },
+    {
+      "villa_rustica": "Vlădila 1",
+      "provincie_romana": "Dacia Malvensis",
+      "provincie_moderna": "Oltenia",
+      "judet": "Județul Olt"
+    },
+    {
+      "villa_rustica": "Vlădila 2",
+      "provincie_romana": "Dacia Malvensis",
+      "provincie_moderna": "Oltenia",
+      "judet": "Județul Olt"
+    },
+    {
+      "villa_rustica": "Văleni",
+      "provincie_romana": "Dacia Apulensis",
+      "provincie_moderna": "Transilvania",
+      "judet": "Județul Harghita"
+    }
+  ],
+  "meta": {
+    "title": "Villae rusticae din România - Free Download",
+    "description": "Lista așezărilor rurale romane de tip villa rustica descoperite pe teritoriul României, provincia romană, provincia modernă și județul. Contains 59 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Villae rusticae din România | ListBase",
+    "seo_description": "Download Villae rusticae din România — 59 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 59 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: open data"
+    ]
+  }
+}
