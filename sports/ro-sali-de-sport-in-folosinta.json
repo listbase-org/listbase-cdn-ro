@@ -1,0 +1,480 @@
+{
+  "id": "ro-sali-de-sport-in-folosinta",
+  "name": "Săli de sport în folosință din România",
+  "title": "Săli de sport în folosință din România",
+  "description": "Sălile de sport aflate în folosință din România, cu localitatea, capacitatea, anul inaugurării, renovările și echipele care le folosesc.",
+  "category": "sports",
+  "source": "https://ro.wikipedia.org/wiki/List%C4%83_de_s%C4%83li_de_sport_din_Rom%C3%A2nia",
+  "source_url": "https://ro.wikipedia.org/wiki/List%C4%83_de_s%C4%83li_de_sport_din_Rom%C3%A2nia",
+  "updated": "2026-12",
+  "record_count": 53,
+  "columns": [
+    {
+      "key": "city",
+      "label": "City",
+      "type": "string"
+    },
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "capacity",
+      "label": "Capacity",
+      "type": "number"
+    },
+    {
+      "key": "opened",
+      "label": "Opened",
+      "type": "number"
+    },
+    {
+      "key": "renovated",
+      "label": "Renovated",
+      "type": "string"
+    },
+    {
+      "key": "home_teams",
+      "label": "Home Teams",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "city": "Cluj-Napoca",
+      "name": "BTarena",
+      "capacity": "10.000",
+      "opened": "2014",
+      "renovated": "",
+      "home_teams": "U Alexandrion Cluj, U-BT Cluj-Napoca"
+    },
+    {
+      "city": "București",
+      "name": "Sala Polivalentă din București",
+      "capacity": "5.300",
+      "opened": "1974",
+      "renovated": "2008, 2011",
+      "home_teams": "Steaua CSM București, CSA Steaua București, Volei Steaua București, CSM București"
+    },
+    {
+      "city": "Oradea",
+      "name": "Sala Polivalentă Oradea",
+      "capacity": "5.300",
+      "opened": "2022",
+      "renovated": "",
+      "home_teams": "CSM Oradea"
+    },
+    {
+      "city": "Pitești",
+      "name": "Pitești Arena",
+      "capacity": "4.900",
+      "opened": "2022",
+      "renovated": "",
+      "home_teams": "BCM U Pitești, FC Argeș Volei"
+    },
+    {
+      "city": "Tulcea",
+      "name": "Sala Polivalentă Tulcea",
+      "capacity": "4.670",
+      "opened": "2026",
+      "renovated": "",
+      "home_teams": "CSS Tulcea"
+    },
+    {
+      "city": "Craiova",
+      "name": "Sala Polivalentă din Craiova",
+      "capacity": "4.215",
+      "opened": "2012",
+      "renovated": "",
+      "home_teams": "SCM Universitatea Craiova"
+    },
+    {
+      "city": "Piatra Neamț",
+      "name": "Sala Polivalentă din Piatra Neamț",
+      "capacity": "4.000",
+      "opened": "2010",
+      "renovated": "",
+      "home_teams": "Volei Club Unic Piatra Neamț"
+    },
+    {
+      "city": "Ploiești",
+      "name": "Sala Sporturilor Olimpia",
+      "capacity": "3.500",
+      "opened": "1972",
+      "renovated": "2010-2013",
+      "home_teams": "CSM Ploiești"
+    },
+    {
+      "city": "Miercurea Ciuc",
+      "name": "Patinoarul Lajos Vakár",
+      "capacity": "3.500",
+      "opened": "1971",
+      "renovated": "",
+      "home_teams": "HSC Csíkszereda"
+    },
+    {
+      "city": "Galați",
+      "name": "Patinoarul Galați",
+      "capacity": "3.500",
+      "opened": "1968",
+      "renovated": "",
+      "home_teams": "CSM Dunărea Galați"
+    },
+    {
+      "city": "Turda",
+      "name": "Turda Arena",
+      "capacity": "3.183",
+      "opened": "2024",
+      "renovated": "",
+      "home_teams": "Potaissa Turda"
+    },
+    {
+      "city": "Râmnicu Vâlcea",
+      "name": "Sala Sporturilor \"Traian\"",
+      "capacity": "3.126",
+      "opened": "1982",
+      "renovated": "2011",
+      "home_teams": "CS Vâlcea 1924"
+    },
+    {
+      "city": "Bistrița",
+      "name": "TeraPlast Arena",
+      "capacity": "3.007",
+      "opened": "2022",
+      "renovated": "",
+      "home_teams": "CS Gloria 2018 Bistrița-Năsăud"
+    },
+    {
+      "city": "Sfântu Gheorghe",
+      "name": "Arena Sepsi",
+      "capacity": "3.000",
+      "opened": "2017",
+      "renovated": "",
+      "home_teams": "Sepsi SIC Sfântu Gheorghe, Háromszéki Ágyúsok"
+    },
+    {
+      "city": "Cluj-Napoca",
+      "name": "Sala Sporturilor \"Horia Demian\"",
+      "capacity": "3.000",
+      "opened": "1970",
+      "renovated": "2010",
+      "home_teams": "CSU Transilvania Cluj Napoca"
+    },
+    {
+      "city": "Otopeni",
+      "name": "Complexul Olimpic de Natație Otopeni",
+      "capacity": "2.797",
+      "opened": "2021",
+      "renovated": "",
+      "home_teams": ""
+    },
+    {
+      "city": "București",
+      "name": "Sala Polivalentă Dinamo",
+      "capacity": "2,538",
+      "opened": "2013",
+      "renovated": "",
+      "home_teams": "Dinamo (volei feminin) HC Dinamo (masculin) HC Dinamo (feminin)"
+    },
+    {
+      "city": "Oradea",
+      "name": "Arena „Antonio Alexe”",
+      "capacity": "2.500",
+      "opened": "1979",
+      "renovated": "2009-2012",
+      "home_teams": "CSM Oradea"
+    },
+    {
+      "city": "Mioveni",
+      "name": "Sala Sporturilor Mioveni",
+      "capacity": "2.500",
+      "opened": "2021",
+      "renovated": "",
+      "home_teams": "CS Dacia Mioveni 2012"
+    },
+    {
+      "city": "Baia Mare",
+      "name": "Sala Sporturilor „Lascăr Pană”",
+      "capacity": "2.218",
+      "opened": "1975",
+      "renovated": "2007",
+      "home_teams": "CS Minaur Baia Mare h. feminin, CS Minaur Baia Mare h. masculin"
+    },
+    {
+      "city": "Gheorgheni",
+      "name": "Remetea Ice Arena",
+      "capacity": "2.200",
+      "opened": "2025",
+      "renovated": "",
+      "home_teams": "ACSH Gheorgheni"
+    },
+    {
+      "city": "Constanța",
+      "name": "Sala Sporturilor Constanța",
+      "capacity": "2.100",
+      "opened": "1998",
+      "renovated": "",
+      "home_teams": "CSM Constanța"
+    },
+    {
+      "city": "Târgu Mureș",
+      "name": "Sala Sporturilor Târgu Mureș",
+      "capacity": "2.000",
+      "opened": "1978",
+      "renovated": "",
+      "home_teams": "CSM Târgu Mureș"
+    },
+    {
+      "city": "Brașov",
+      "name": "Patinoarul Olimpic Brașov",
+      "capacity": "2.000",
+      "opened": "2010",
+      "renovated": "",
+      "home_teams": "Corona Brașov"
+    },
+    {
+      "city": "Blaj",
+      "name": "Sala Polivalentă Blaj",
+      "capacity": "2.000",
+      "opened": "2023",
+      "renovated": "",
+      "home_teams": "Volei Alba Blaj"
+    },
+    {
+      "city": "Bacău",
+      "name": "Sala Sporturilor „Narcisa Lecușanu”",
+      "capacity": "2.000",
+      "opened": "1975",
+      "renovated": "2010",
+      "home_teams": "CSM Bacău"
+    },
+    {
+      "city": "Brăila",
+      "name": "Sala Polivalentă Danubius",
+      "capacity": "2.000",
+      "opened": "1979",
+      "renovated": "2011",
+      "home_teams": "HC Dunărea Brăila"
+    },
+    {
+      "city": "Târgoviște",
+      "name": "Sala Sporturilor din Târgoviște",
+      "capacity": "2.000",
+      "opened": "1979",
+      "renovated": "",
+      "home_teams": "CSM Târgoviște"
+    },
+    {
+      "city": "Pitești",
+      "name": "Sala Sporturilor Trivale",
+      "capacity": "2.000",
+      "opened": "1970",
+      "renovated": "",
+      "home_teams": ""
+    },
+    {
+      "city": "Iași",
+      "name": "Sala Polivalentă Dan-Constantin Irimiciuc",
+      "capacity": "2.000",
+      "opened": "1972",
+      "renovated": "2007",
+      "home_teams": "CS Politehnica Iași"
+    },
+    {
+      "city": "Sibiu",
+      "name": "Sala „Transilvania”",
+      "capacity": "1.812",
+      "opened": "1998",
+      "renovated": "",
+      "home_teams": "CSU Sibiu Volei Alba Blaj Măgura Cisnădie"
+    },
+    {
+      "city": "Buzău",
+      "name": "Sala Sporturilor „Romeo Iamandi”",
+      "capacity": "1.800",
+      "opened": "1982",
+      "renovated": "2010–2011",
+      "home_teams": "HC Buzău 2012, SCM Gloria Buzău"
+    },
+    {
+      "city": "Drobeta-Turnu Severin",
+      "name": "Sala Polivalentă Drobeta-Turnu Severin",
+      "capacity": "1.800",
+      "opened": "1978",
+      "renovated": "",
+      "home_teams": "CSM Drobeta"
+    },
+    {
+      "city": "Botoșani",
+      "name": "Sala Polivalentă Elisabeta Lipă",
+      "capacity": "1.700",
+      "opened": "2008",
+      "renovated": "",
+      "home_teams": "CSM Botoșani"
+    },
+    {
+      "city": "Reșița",
+      "name": "Sala Polivalentă Reșița",
+      "capacity": "1.670",
+      "opened": "1978",
+      "renovated": "",
+      "home_teams": ""
+    },
+    {
+      "city": "Brașov",
+      "name": "Sala Sporturilor „Dumitru Popescu Colibași”",
+      "capacity": "1.570",
+      "opened": "1975",
+      "renovated": "2011–2013",
+      "home_teams": "Corona Brașov, CSU Brașov"
+    },
+    {
+      "city": "București",
+      "name": "Sala Polivalentă „Rapid”",
+      "capacity": "1.500",
+      "opened": "1975",
+      "renovated": "2024",
+      "home_teams": "CS Rapid București"
+    },
+    {
+      "city": "Vaslui",
+      "name": "Sala Sporturilor Vaslui",
+      "capacity": "1.500",
+      "opened": "",
+      "renovated": "",
+      "home_teams": "CSM Vaslui"
+    },
+    {
+      "city": "Călărași",
+      "name": "Sala Polivalentă Călărași",
+      "capacity": "1.500",
+      "opened": "1978",
+      "renovated": "",
+      "home_teams": "AHC Dunărea Călărași"
+    },
+    {
+      "city": "Alexandria",
+      "name": "Sala Polivalentă Alexandria",
+      "capacity": "1.456",
+      "opened": "2017",
+      "renovated": "",
+      "home_teams": "CSM Alexandria"
+    },
+    {
+      "city": "Timișoara",
+      "name": "Sala Sporturilor „Constantin Jude”",
+      "capacity": "1.400",
+      "opened": "1968",
+      "renovated": "2011-2012",
+      "home_teams": "BC Timișoara, BC Timba Timișoara, HCM Politehnica Timișoara, CSU Timișoara"
+    },
+    {
+      "city": "Focșani",
+      "name": "S.P. „Vrancea”",
+      "capacity": "1.400",
+      "opened": "1975",
+      "renovated": "",
+      "home_teams": "CSM Focșani (handbal)"
+    },
+    {
+      "city": "Odorheiu Secuiesc",
+      "name": "Sala Sporturilor Odorheiu Secuiesc",
+      "capacity": "1.300",
+      "opened": "2010",
+      "renovated": "",
+      "home_teams": "CSM Odorheiu Secuiesc"
+    },
+    {
+      "city": "Târgu Jiu",
+      "name": "Sala Sporturilor Târgu Jiu",
+      "capacity": "1.223",
+      "opened": "",
+      "renovated": "",
+      "home_teams": "CSM Târgu Jiu"
+    },
+    {
+      "city": "Arad",
+      "name": "Sala Polivalentă Arad",
+      "capacity": "1.200",
+      "opened": "1978",
+      "renovated": "",
+      "home_teams": "CSM Arad"
+    },
+    {
+      "city": "Miercurea Ciuc",
+      "name": "Erőss Zsolt Arena",
+      "capacity": "1.200",
+      "opened": "2013",
+      "renovated": "",
+      "home_teams": "CSM Miercurea Ciuc (baschet), FK Csíkszereda (futsal)"
+    },
+    {
+      "city": "Târgu Secuiesc",
+      "name": "Sala Polivalentă Kicsid Gábor",
+      "capacity": "1.200",
+      "opened": "2019",
+      "renovated": "",
+      "home_teams": ""
+    },
+    {
+      "city": "Voluntari",
+      "name": "Sala de Sport \"Gabriela Szabo\"",
+      "capacity": "1.174",
+      "opened": "",
+      "renovated": "",
+      "home_teams": "CSO Voluntari"
+    },
+    {
+      "city": "Sighișoara",
+      "name": "Sala \"Radu Voina\"",
+      "capacity": "1.100",
+      "opened": "",
+      "renovated": "",
+      "home_teams": "CSM Sighișoara"
+    },
+    {
+      "city": "Sfântu Gheorghe",
+      "name": "Sala Sporturilor Szabó Kati",
+      "capacity": "1.050",
+      "opened": "1978",
+      "renovated": "2010",
+      "home_teams": "ACS Sepsi-SIC (baschet), FC Sepsi (futsal), CSM Sfântu Gheorghe"
+    },
+    {
+      "city": "Galați",
+      "name": "Sala Sporturilor Galați",
+      "capacity": "1.000",
+      "opened": "",
+      "renovated": "",
+      "home_teams": "CSM Galați"
+    },
+    {
+      "city": "Deva",
+      "name": "Sala Sporturilor Deva",
+      "capacity": "1.000",
+      "opened": "1979",
+      "renovated": "",
+      "home_teams": "CSM Deva"
+    },
+    {
+      "city": "Zalău",
+      "name": "Sala Sporturilor Gheorghe Tadici",
+      "capacity": "1.000",
+      "opened": "1978",
+      "renovated": "",
+      "home_teams": "HC Zalău, SCM Zalău"
+    }
+  ],
+  "meta": {
+    "title": "Săli de sport în folosință din România - Free Download",
+    "description": "Sălile de sport aflate în folosință din România, cu localitatea, capacitatea, anul inaugurării, renovările și echipele care le folosesc. Contains 53 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Săli de sport în folosință din România | ListBase",
+    "seo_description": "Download Săli de sport în folosință din România — 53 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 53 records / 6 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ro.wikipedia.org/wiki/List%C4%83_de_s%C4%83li_de_sport_din_Rom%C3%A2nia"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-28T02:19:33.786Z",
-  "total_datasets": 623,
-  "total_records": 177275,
+  "generated": "2026-12-29T02:20:29.121Z",
+  "total_datasets": 624,
+  "total_records": 177328,
   "categories": [
     {
       "id": "agriculture",
@@ -78,7 +78,7 @@
     },
     {
       "id": "sports",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "tech",
@@ -16260,6 +16260,33 @@
         "xlsx": {
           "name": "ro-federatii-sportive_RO.xlsx",
           "size": 10190
+        }
+      }
+    },
+    {
+      "id": "ro-sali-de-sport-in-folosinta",
+      "name": "Săli de sport în folosință din România",
+      "category": "sports",
+      "record_count": 53,
+      "columns": [
+        "city",
+        "name",
+        "capacity",
+        "opened",
+        "renovated",
+        "home_teams"
+      ],
+      "source": "https://ro.wikipedia.org/wiki/List%C4%83_de_s%C4%83li_de_sport_din_Rom%C3%A2nia",
+      "updated": "2026-12",
+      "size": 12862,
+      "files": {
+        "csv": {
+          "name": "ro-sali-de-sport-in-folosinta_RO.csv",
+          "size": 4710
+        },
+        "xlsx": {
+          "name": "ro-sali-de-sport-in-folosinta_RO.xlsx",
+          "size": 9806
         }
       }
     },
