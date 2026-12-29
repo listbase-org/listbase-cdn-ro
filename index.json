@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-29T02:20:29.121Z",
-  "total_datasets": 624,
-  "total_records": 177328,
+  "generated": "2026-12-29T02:20:41.979Z",
+  "total_datasets": 625,
+  "total_records": 177337,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "economy",
@@ -552,6 +552,31 @@
         "xlsx": {
           "name": "ro-ocuparea-in-domeniul-culturii-pe-sexe-pe-ani_RO.xlsx",
           "size": 7368
+        }
+      }
+    },
+    {
+      "id": "ro-patrimoniu-cultural-imaterial-unesco",
+      "name": "Patrimoniul cultural imaterial al României recunoscut de UNESCO",
+      "category": "culture",
+      "record_count": 9,
+      "columns": [
+        "name",
+        "year",
+        "ethnographic_area",
+        "notes"
+      ],
+      "source": "https://ro.wikipedia.org/wiki/Patrimoniul_mondial_UNESCO_din_Rom%C3%A2nia",
+      "updated": "2026-12",
+      "size": 3333,
+      "files": {
+        "csv": {
+          "name": "ro-patrimoniu-cultural-imaterial-unesco_RO.csv",
+          "size": 817
+        },
+        "xlsx": {
+          "name": "ro-patrimoniu-cultural-imaterial-unesco_RO.xlsx",
+          "size": 7270
         }
       }
     },

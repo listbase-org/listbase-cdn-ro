@@ -1,0 +1,100 @@
+{
+  "id": "ro-patrimoniu-cultural-imaterial-unesco",
+  "name": "Patrimoniul cultural imaterial al României recunoscut de UNESCO",
+  "title": "Patrimoniul cultural imaterial al României recunoscut de UNESCO",
+  "description": "Elementele patrimoniului cultural imaterial din România înscrise de UNESCO, cu anul înscrierii și zona etnografică.",
+  "category": "culture",
+  "source": "https://ro.wikipedia.org/wiki/Patrimoniul_mondial_UNESCO_din_Rom%C3%A2nia",
+  "source_url": "https://ro.wikipedia.org/wiki/Patrimoniul_mondial_UNESCO_din_Rom%C3%A2nia",
+  "updated": "2026-12",
+  "record_count": 9,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "year",
+      "label": "Year",
+      "type": "number"
+    },
+    {
+      "key": "ethnographic_area",
+      "label": "Ethnographic Area",
+      "type": "string"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Ritualul Călușului",
+      "year": "2008",
+      "ethnographic_area": "Olt",
+      "notes": ""
+    },
+    {
+      "name": "Doina",
+      "year": "2009",
+      "ethnographic_area": "",
+      "notes": ""
+    },
+    {
+      "name": "Tehnici de prelucrare a ceramicii de Horezu",
+      "year": "2012",
+      "ethnographic_area": "Horezu",
+      "notes": ""
+    },
+    {
+      "name": "Colindatul de ceată bărbătească *",
+      "year": "2013",
+      "ethnographic_area": "",
+      "notes": "Element comun cu Republica Moldova"
+    },
+    {
+      "name": "Jocul fecioresc",
+      "year": "2015",
+      "ethnographic_area": "Transilvania",
+      "notes": ""
+    },
+    {
+      "name": "Tehnici tradiționale de realizare a scoarței în România și Republica Moldova*",
+      "year": "2016",
+      "ethnographic_area": "",
+      "notes": "Element comun cu Republica Moldova"
+    },
+    {
+      "name": "Mărțișorul – practici tradiționale asociate zilei de 1 Martie *",
+      "year": "2017",
+      "ethnographic_area": "",
+      "notes": "Element comun cu Bulgaria, Macedonia de Nord și Republica Moldova"
+    },
+    {
+      "name": "Arta cămășii cu altiță",
+      "year": "2022",
+      "ethnographic_area": "",
+      "notes": "Element comun cu Republica Moldova"
+    },
+    {
+      "name": "Tradițiile de creștere a cailor lipițani",
+      "year": "2022",
+      "ethnographic_area": "",
+      "notes": "Element comun cu Austria, Bosnia și Herțegovina, Croația, Italia, Slovacia, Slovenia și Ungaria"
+    }
+  ],
+  "meta": {
+    "title": "Patrimoniul cultural imaterial al României recunoscut de UNESCO - Free Download",
+    "description": "Elementele patrimoniului cultural imaterial din România înscrise de UNESCO, cu anul înscrierii și zona etnografică. Contains 9 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Patrimoniul cultural imaterial al României recunoscut de UNESCO | ListBase",
+    "seo_description": "Download Patrimoniul cultural imaterial al României recunoscut de UNESCO — 9 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 9 records / 4 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ro.wikipedia.org/wiki/Patrimoniul_mondial_UNESCO_din_Rom%C3%A2nia"
+    ]
+  }
+}
