@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-29T02:20:41.979Z",
-  "total_datasets": 625,
-  "total_records": 177337,
+  "generated": "2026-12-29T02:20:53.858Z",
+  "total_datasets": 626,
+  "total_records": 177346,
   "categories": [
     {
       "id": "agriculture",
@@ -54,7 +54,7 @@
     },
     {
       "id": "law",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "music",
@@ -7921,6 +7921,29 @@
         "xlsx": {
           "name": "ro-infractiuni-inregistrate-pe-tipuri_RO.xlsx",
           "size": 7735
+        }
+      }
+    },
+    {
+      "id": "ro-institutii-subordonate-ministerului-justitiei",
+      "name": "Instituții subordonate Ministerului Justiției din România",
+      "category": "law",
+      "record_count": 9,
+      "columns": [
+        "name",
+        "address"
+      ],
+      "source": "https://ro.wikipedia.org/wiki/Ministerul_Justi%C8%9Biei_%28Rom%C3%A2nia%29",
+      "updated": "2026-12",
+      "size": 2726,
+      "files": {
+        "csv": {
+          "name": "ro-institutii-subordonate-ministerului-justitiei_RO.csv",
+          "size": 818
+        },
+        "xlsx": {
+          "name": "ro-institutii-subordonate-ministerului-justitiei_RO.xlsx",
+          "size": 7165
         }
       }
     },

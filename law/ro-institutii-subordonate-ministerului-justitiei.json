@@ -1,0 +1,72 @@
+{
+  "id": "ro-institutii-subordonate-ministerului-justitiei",
+  "name": "Instituții subordonate Ministerului Justiției din România",
+  "title": "Instituții subordonate Ministerului Justiției din România",
+  "description": "Instituțiile subordonate Ministerului Justiției din România și adresele acestora.",
+  "category": "law",
+  "source": "https://ro.wikipedia.org/wiki/Ministerul_Justi%C8%9Biei_%28Rom%C3%A2nia%29",
+  "source_url": "https://ro.wikipedia.org/wiki/Ministerul_Justi%C8%9Biei_%28Rom%C3%A2nia%29",
+  "updated": "2026-12",
+  "record_count": 9,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "address",
+      "label": "Address",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Institutul Național de Expertize Criminalistice",
+      "address": "Blvd. Regina Elisabeta nr. 53, Sector 5"
+    },
+    {
+      "name": "Administrația Națională a Penitenciarelor",
+      "address": "Str. Maria Ghiculeasa nr. 47, Sector 2"
+    },
+    {
+      "name": "Spitalul Clinic „Prof. Dr. Constantin Angelescu”",
+      "address": "Aleea Cauzasi, nr. 49 - 51, Sector 3"
+    },
+    {
+      "name": "Agenția Națională de Administrare a Bunurilor Indisponibilizate",
+      "address": "Blvd. Regina Elisabeta nr. 3, Sector 3"
+    },
+    {
+      "name": "Centrul Medical de Diagnostic și Tratament Ambulatoriu",
+      "address": "Str. Nerva Traian, nr. 6, Bl. M39, Sector 3"
+    },
+    {
+      "name": "Oficiul Național al Registrului Comerțului",
+      "address": "Blvd. Unirii nr. 74, Bl. J3b, Sector 3"
+    },
+    {
+      "name": "Autoritatea Națională pentru Cetățenie",
+      "address": "Str. Smârdan nr. 3, Sector 3"
+    },
+    {
+      "name": "Direcția Națională de Probațiune",
+      "address": "Str. Apolodor nr. 17, Sector 5"
+    },
+    {
+      "name": "Institutul Național de Criminologie",
+      "address": "Str. Apolodor, nr. 17, Sector 5"
+    }
+  ],
+  "meta": {
+    "title": "Instituții subordonate Ministerului Justiției din România - Free Download",
+    "description": "Instituțiile subordonate Ministerului Justiției din România și adresele acestora. Contains 9 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Instituții subordonate Ministerului Justiției din România | ListBase",
+    "seo_description": "Download Instituții subordonate Ministerului Justiției din România — 9 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 9 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ro.wikipedia.org/wiki/Ministerul_Justi%C8%9Biei_%28Rom%C3%A2nia%29"
+    ]
+  }
+}
