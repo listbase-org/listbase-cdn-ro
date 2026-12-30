@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-30T02:32:50.313Z",
-  "total_datasets": 628,
-  "total_records": 177372,
+  "generated": "2026-12-30T02:33:09.773Z",
+  "total_datasets": 629,
+  "total_records": 177404,
   "categories": [
     {
       "id": "agriculture",
@@ -14,7 +14,7 @@
     },
     {
       "id": "economy",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "education",
@@ -955,6 +955,29 @@
         "xlsx": {
           "name": "ro-inflatia-ipca-pe-grupe-de-bunuri-si-servicii_RO.xlsx",
           "size": 8449
+        }
+      }
+    },
+    {
+      "id": "ro-institutii-si-concepte-economice",
+      "name": "Instituții, evenimente și concepte ale economiei României",
+      "category": "economy",
+      "record_count": 32,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://ro.wikipedia.org/wiki/Categorie:Economia_României",
+      "updated": "2026-12",
+      "size": 10650,
+      "files": {
+        "csv": {
+          "name": "ro-institutii-si-concepte-economice_RO.csv",
+          "size": 7598
+        },
+        "xlsx": {
+          "name": "ro-institutii-si-concepte-economice_RO.xlsx",
+          "size": 10150
         }
       }
     },
