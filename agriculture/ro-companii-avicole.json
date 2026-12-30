@@ -1,0 +1,96 @@
+{
+  "id": "ro-companii-avicole",
+  "name": "Companii avicole din România",
+  "title": "Companii avicole din România",
+  "description": "Companii din industria avicolă a României, cu descrierea activității și istoricului lor.",
+  "category": "agriculture",
+  "source": "https://ro.wikipedia.org/wiki/Categorie:Companii_avicole_din_România",
+  "source_url": "https://ro.wikipedia.org/wiki/Categorie:Companii_avicole_din_România",
+  "updated": "2026-12",
+  "record_count": 15,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Agricola Bacău",
+      "description": "Agricola Bacău este un grup de companii din industria alimentară din România, cu sediul în municipiul Bacău."
+    },
+    {
+      "name": "Agricola Internațional Bacău",
+      "description": "Agricola Internațional SA este o companie românească din industria alimentară, cu sediul în municipiul Bacău, specializată în producția și procesarea cărnii de pasăre."
+    },
+    {
+      "name": "Agrisol Internațional",
+      "description": "Agrisol Internațional este o companie producătoare de carne de pasăre din România."
+    },
+    {
+      "name": "Agroli",
+      "description": "Agroli Group este un integrator din România, specializat în domeniul agricol, în special în industria cărnii de pasăre, fondat în anul 2006."
+    },
+    {
+      "name": "Ave Impex",
+      "description": "Ave Impex este o companie producătoare de carne de pasăre din Satu Mare."
+    },
+    {
+      "name": "Avicola Brașov",
+      "description": "Avicola Brașov este o companie procesatoare de carne de pasăre din România."
+    },
+    {
+      "name": "Avicola Buftea",
+      "description": "Avicola Buftea este o companie crescătoare de păsări din România."
+    },
+    {
+      "name": "Avicola Buzău",
+      "description": "Avicola Buzău este o companie producatoare de carne de pasăre din România."
+    },
+    {
+      "name": "Avicola Crevedia",
+      "description": "Avicola Crevedia este o companie producătoare de carne de pasăre din România."
+    },
+    {
+      "name": "Avicola Călărași",
+      "description": "Avicola Călărași este o companie producătoare de carne de pasăre din România."
+    },
+    {
+      "name": "Avicola Iași",
+      "description": "Avicola Iași este o companie din România care are ca obiect de activitate creșterea păsărilor pentru carne și ouă, industrializarea cărnii de pasăre, producerea de nutrețuri combinate și prelucrarea cărnii de pasare."
+    },
+    {
+      "name": "Avicola Slobozia",
+      "description": "Avicola Slobozia este o companie procesatoare de carne de pasăre din România."
+    },
+    {
+      "name": "Oncos",
+      "description": "Oncos este un grup de firme din Cluj Napoca al căror acționar unic este omul de afaceri Vasile Onaca."
+    },
+    {
+      "name": "Toneli",
+      "description": "Toneli este o companie producătoare de ouă pentru consum din România."
+    },
+    {
+      "name": "Transavia",
+      "description": "TRANSAVIA S.A. este o companie românească din industria alimentară, activă în producția și procesarea cărnii de pasăre."
+    }
+  ],
+  "meta": {
+    "title": "Companii avicole din România - Free Download",
+    "description": "Companii din industria avicolă a României, cu descrierea activității și istoricului lor. Contains 15 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Companii avicole din România | ListBase",
+    "seo_description": "Download Companii avicole din România — 15 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 15 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ro.wikipedia.org/wiki/Categorie:Companii_avicole_din_România"
+    ]
+  }
+}
