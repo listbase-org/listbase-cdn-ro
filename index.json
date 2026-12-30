@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-30T02:32:38.146Z",
-  "total_datasets": 627,
-  "total_records": 177361,
+  "generated": "2026-12-30T02:32:50.313Z",
+  "total_datasets": 628,
+  "total_records": 177372,
   "categories": [
     {
       "id": "agriculture",
@@ -34,7 +34,7 @@
     },
     {
       "id": "food",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "geography",
@@ -3869,6 +3869,29 @@
         "xlsx": {
           "name": "ro-mancaruri-romanesti_RO.xlsx",
           "size": 14600
+        }
+      }
+    },
+    {
+      "id": "ro-producatori-dulciuri",
+      "name": "Producători de dulciuri din România",
+      "category": "food",
+      "record_count": 11,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://ro.wikipedia.org/wiki/Categorie:Companii_producătoare_de_dulciuri_din_România",
+      "updated": "2026-12",
+      "size": 3480,
+      "files": {
+        "csv": {
+          "name": "ro-producatori-dulciuri_RO.csv",
+          "size": 1538
+        },
+        "xlsx": {
+          "name": "ro-producatori-dulciuri_RO.xlsx",
+          "size": 7360
         }
       }
     },

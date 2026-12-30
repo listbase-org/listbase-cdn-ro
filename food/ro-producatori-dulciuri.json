@@ -1,0 +1,80 @@
+{
+  "id": "ro-producatori-dulciuri",
+  "name": "Producători de dulciuri din România",
+  "title": "Producători de dulciuri din România",
+  "description": "Companii producătoare de ciocolată și alte produse de cofetărie din România.",
+  "category": "food",
+  "source": "https://ro.wikipedia.org/wiki/Categorie:Companii_producătoare_de_dulciuri_din_România",
+  "source_url": "https://ro.wikipedia.org/wiki/Categorie:Companii_producătoare_de_dulciuri_din_România",
+  "updated": "2026-12",
+  "record_count": 11,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Alka Grup",
+      "description": "Alka Grup este un grup de companii producătoare de alimente din România, înființat în anul 1994."
+    },
+    {
+      "name": "Apis Prod",
+      "description": "Apis Prod este o companie producătoare de miere din Blaj, România, înființată în anul 1991 de Victor Mateș."
+    },
+    {
+      "name": "Arslan Prodimpex",
+      "description": "Arslan Prodimpex este o companie producătoare de biscuiți și napolitane din România, înființată în anul 1993."
+    },
+    {
+      "name": "European Food",
+      "description": "European Food este o companie producătoare de alimente din România, parte a grupului European Drinks & Foods, din care mai fac parte firmele European Drinks și Scandic Distilleries."
+    },
+    {
+      "name": "Feleacul",
+      "description": "Feleacul Cluj este o companie producătoare de dulciuri din România."
+    },
+    {
+      "name": "Heidi Chocolats Suisse",
+      "description": "Heidi Chocolats Suisse este o companie producătoare de ciocolată din România, aceasta își are sediul în România și este deținută de compania Confiseur Läderach din Elveția."
+    },
+    {
+      "name": "Kandia",
+      "description": "Kandia (sau Kandia-Excelent) este o fabrică de ciocolată și produse zaharoase cu origini în Timișoara."
+    },
+    {
+      "name": "Poiana Produse Zaharoase",
+      "description": "Poiana Produse Zaharoase, continuatoarea fabricilor de ciocolată și bomboane Hess și Stollwerk din Brașov, a fost o companie producătoare de ciocolată din Brașov."
+    },
+    {
+      "name": "Romdil",
+      "description": "Romdil este o companie producătoare de dulciuri din România, parte a grupului A.A.& K. din Turcia."
+    },
+    {
+      "name": "RoStar",
+      "description": "RoStar este o companie producătoare de biscuiți din România."
+    },
+    {
+      "name": "Supreme Chocolat",
+      "description": "Supreme Chocolat este o companie producătoare de ciocolată din România, parte a grupului Supreme Group."
+    }
+  ],
+  "meta": {
+    "title": "Producători de dulciuri din România - Free Download",
+    "description": "Companii producătoare de ciocolată și alte produse de cofetărie din România. Contains 11 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Producători de dulciuri din România | ListBase",
+    "seo_description": "Download Producători de dulciuri din România — 11 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 11 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ro.wikipedia.org/wiki/Categorie:Companii_producătoare_de_dulciuri_din_România"
+    ]
+  }
+}
