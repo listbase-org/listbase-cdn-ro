@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-31T02:19:43.695Z",
-  "total_datasets": 630,
-  "total_records": 177435,
+  "generated": "2026-12-31T02:19:55.551Z",
+  "total_datasets": 631,
+  "total_records": 177474,
   "categories": [
     {
       "id": "agriculture",
@@ -74,7 +74,7 @@
     },
     {
       "id": "society",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "sports",
@@ -15977,6 +15977,29 @@
         "xlsx": {
           "name": "ro-judete-populatie-recensaminte_RO.xlsx",
           "size": 10085
+        }
+      }
+    },
+    {
+      "id": "ro-organizatii-neguvernamentale",
+      "name": "Organizații neguvernamentale din România",
+      "category": "society",
+      "record_count": 39,
+      "columns": [
+        "name",
+        "description"
+      ],
+      "source": "https://ro.wikipedia.org/wiki/Categorie:Organizații_neguvernamentale_din_România",
+      "updated": "2026-12",
+      "size": 13281,
+      "files": {
+        "csv": {
+          "name": "ro-organizatii-neguvernamentale_RO.csv",
+          "size": 9856
+        },
+        "xlsx": {
+          "name": "ro-organizatii-neguvernamentale_RO.xlsx",
+          "size": 10408
         }
       }
     },

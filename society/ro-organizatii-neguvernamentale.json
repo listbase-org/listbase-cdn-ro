@@ -1,0 +1,192 @@
+{
+  "id": "ro-organizatii-neguvernamentale",
+  "name": "Organizații neguvernamentale din România",
+  "title": "Organizații neguvernamentale din România",
+  "description": "Selecție de asociații, fundații și alte organizații ale societății civile din România, însoțite de scurte descrieri.",
+  "category": "society",
+  "source": "https://ro.wikipedia.org/wiki/Categorie:Organizații_neguvernamentale_din_România",
+  "source_url": "https://ro.wikipedia.org/wiki/Categorie:Organizații_neguvernamentale_din_România",
+  "updated": "2026-12",
+  "record_count": 39,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "description",
+      "label": "Description",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Academia Civică",
+      "description": "Fundația Academia Civică a fost înființată la 21 aprilie 1994."
+    },
+    {
+      "name": "Academia Oamenilor de Știință din România",
+      "description": "Academia Oamenilor de Știință din România (AOȘR) este o organizație din România, înființată ca for național de consacrare științifică."
+    },
+    {
+      "name": "Active Watch",
+      "description": "Active Watch este o asociație din România care are ca scop să protejeze și să promoveze dreptul la liberă exprimare și libertatea presei."
+    },
+    {
+      "name": "Agenția pentru Dezvoltare Regională",
+      "description": "Agenția pentru Dezvoltare Regională (ADR) este un organism neguvernamental, nonprofit, de utilitate publică, cu personalitate juridică, care acționează în domeniul specific dezvoltării regionale."
+    },
+    {
+      "name": "Agenția pentru Dezvoltare Regională Nord-Est",
+      "description": "Agenția pentru Dezvoltare Regională Nord-Est este o organizație non-guvernamentală non-profit, de utilitate publică, cu personalitate juridică, înființată la 1 aprilie 1999 în baza legii dezvoltării regionale nr."
+    },
+    {
+      "name": "Alianța Civică",
+      "description": "Alianța Civică este o organizație neguvernamentală din România, cu caracter politic, cu sediul la București, creată în anul 1990, în scopul consolidării democrației și a dezvoltării societății civile din România."
+    },
+    {
+      "name": "Alianța Națională pentru Restaurarea Monarhiei",
+      "description": "Alianța Națională pentru Restaurarea Monarhiei (ANRM) este o organizație neguvernamentală (asociație) din România care militează pentru revenirea la forma de guvernământ a monarhiei constituționale în țară și sprijină activitatea publică de reprezentare națională desfășurată de Familia Regală a României."
+    },
+    {
+      "name": "ARCA Space Corporation",
+      "description": "ARCA Space este o companie aerospațială situată în Râmnicu Vâlcea, România care construiește rachete spațiale și aeronave cu sau fără pilot, în vederea explorării spațiului."
+    },
+    {
+      "name": "Asociația Foștilor Deținuți Politici din România",
+      "description": "Asociația Foștilor Deținuți Politici din România (prescurtat AFDPR) este asociația foștilor deținuți politic, a anticomuniștilor, deportaților, prizonierilor și urmașilor acestora."
+    },
+    {
+      "name": "Asociația Front",
+      "description": "Asociația Front este o organizație non-profit înființată în aprilie 2011, care militează pentru respectarea, protejarea și promovarea drepturilor femeilor din România."
+    },
+    {
+      "name": "Asociația Națională a Cadrelor Militare în Rezervă și în Retragere din M.A.I.",
+      "description": "Asociația Națională a Cadrelor Militare în Rezervă și în Retragere din MAI (acronim: ANCMRR din MAI) este o organizație neguvernamentală a cadrelor militare în rezervă și retragere din M.A.I. din România, a fost înființată la 5 iunie 1991 prin Decizia nr."
+    },
+    {
+      "name": "Asociația Națională a Surzilor din România",
+      "description": "Asociația Națională a Surzilor din România (ANSR) este o organizație nonguvernamentală, independentă, non-profit, necondiționată politic și religios, cu personalitate juridică, de utilitate publica, care apară și promovează drepturile persoanelor cu deficiență de auz (surzi, surdo-muți, hipoacuzici) pentru incluziunea socială și egalizarea șanselor."
+    },
+    {
+      "name": "Asociația Nevăzătorilor din România",
+      "description": "Asociația Nevăzătorilor din România (ANR) este o organizație nonguvernamentală din România, cu o structură de 35 de filiale, recunoscută de utilitate publică prin H.G. 1033/03.09.2008, care funcționează în baza Ordonanței Guvernului nr."
+    },
+    {
+      "name": "Asociația Pentru Apărarea Drepturilor Omului în România – Comitetul Helsinki",
+      "description": "Asociația pentru Apărarea Drepturilor Omului în România – Comitetul Helsinki (prescurtare APADOR-CH) este o organizație neguvernamentală, non-profit, înființată în 1990 în România, care acționează pentru protecția drepturilor omului și pentru stabilirea echilibrului atunci când acestea sunt în pericol sau sunt încălcate."
+    },
+    {
+      "name": "Asociația pentru Dezvoltarea Antreprenoriatului Feminin",
+      "description": "Asociația pentru Dezvoltarea Antreprenoriatului Feminin este o organizație nonguvernamentală din România, înființată în anul 2001."
+    },
+    {
+      "name": "Asociația pentru Tehnologie și Internet",
+      "description": "Asociația pentru Tehnologie și Internet (ApTI) este o organizație neguvernamentală din România care militează pentru apărarea libertății de exprimare, a vieții private (intimității online - împotriva supravegherii în masă) și a altor drepturi individuale în mediul digital."
+    },
+    {
+      "name": "Asociația Pro Democrația",
+      "description": "Asociația Pro Democrația (APD) este o organizație neguvernamentală, non-profit și nepartizană, înființată în anul 1990."
+    },
+    {
+      "name": "Asociația Română de Hemofilie",
+      "description": "Asociația Română de Hemofilie (ARH) este o organizație neguvernamentală creată în 1992, cu scopul de a oferi bolnavilor de hemofilie posibilitatea de a se organiza în mod corespunzător, pentru a le fi reprezentate interesele și nevoile."
+    },
+    {
+      "name": "Asociația Salvați Bucureștiul",
+      "description": "Asociația Salvați Bucureștiul este o organizație nonguvernamentală fondată în 2008, al cărei obiect de activitate îl constituie conservarea arhitecturii capitalei României și protejarea spațiilor verzi."
+    },
+    {
+      "name": "Asociația Secular-Umanistă din România",
+      "description": "Asociația Secular-Umanistă din România (ASUR) este o organizație neguvernamentală, al cărei scop declarat este de a promova valorile umanismului secular."
+    },
+    {
+      "name": "Asociația Studenților Creștini Ortodocși din România",
+      "description": "Asociația Studenților Creștini Ortodocși din România (acronim ASCOR) este o organizație având drept scop promovarea credenței creștine și a spiritualității ortodoxe în mediile universitar și preuniversitar."
+    },
+    {
+      "name": "Asociația Youth Hostel România",
+      "description": "Asociația Youth Hostel România (YHR) este o organzație non-guvernamentală înființată în 1999 la inițiativa câtorva manageri de hoteluri de tineret deja existente în țară."
+    },
+    {
+      "name": "Aspire Academy",
+      "description": "Aspire Academy, numită și Aspire România sau, pe scurt, Aspire, este o organizație neguvernamentală care organizează din 2011 școli de vară de leadership și antreprenoriat pentru tineri."
+    },
+    {
+      "name": "Bikers for Humanity",
+      "description": "Bikers for Humanity (abreviat BFH) este o organizație neguvernamentală nonprofit din România, care se implică în proiecte umanitare și de voluntariat cu participarea membrilor comunității de motocicliști și a altor voluntari, cu sediul în Focșani."
+    },
+    {
+      "name": "Camera de Comerț și Industrie a României",
+      "description": "Camera de Comerț și Industrie a României (CCIR) este organismul național de reprezentare a 41 de camere de comerț acreditate din România."
+    },
+    {
+      "name": "Centrul de Investigare a Crimelor Comunismului",
+      "description": "Centrul de Investigare a Crimelor Comunismului (CICC) este un institut de cercetare aflat sub egida Asociației pentru Memoria Victimelor Comunismului, înființat în aprilie 2010 și condus de istoricul Marius Oprea."
+    },
+    {
+      "name": "Centrul de Resurse Juridice",
+      "description": "Centrul de Resurse Juridice (CRJ) este o organizație non-guvernamentală din România, înființată în anul 1998 de către Fundația pentru o Societate Deschisă (actuala Fundație Soros), care acționează pentru crearea și funcționarea unui cadru legal și instituțional care să asigure respectarea drepturilor omului și a egalității de șanse și pentru accesul liber la un act de justiție echitabil."
+    },
+    {
+      "name": "Clubul de turism Concordia din Lugoj",
+      "description": "Clubul de Turism \"Concordia\" din Lugoj este o asociație non-profit (ONG), înființată încă din anul 1979."
+    },
+    {
+      "name": "Code for Romania",
+      "description": "Code for Romania este o organizație non-guvernamentală fondată în 2016, cu misiunea de a rezolva probleme sociale prin soluții digitale open source."
+    },
+    {
+      "name": "Comitetul Olimpic și Sportiv Român",
+      "description": "Comitetul Olimpic și Sportiv Român (denumit inițial Comitetul Olimpic Român) este o unitate autonomă, nonprofit, cu personalitate juridică, care își desfășoară activitatea în baza prevederilor Chartei Olimpice și ale statutului propriu."
+    },
+    {
+      "name": "Consiliul de Mediere",
+      "description": "Consiliul de Mediere este un organism autonom cu personalitate juridică, de interes public, care reglementează și organizează profesia de mediator și promovează activitatea de mediere."
+    },
+    {
+      "name": "Consiliul Investitorilor Străini",
+      "description": "Consiliul Investitorilor Străini (CIS), în engleză Foreign Investors Council (FIC) este o asociație non-profit din România."
+    },
+    {
+      "name": "Consiliul Național Român pentru Refugiați",
+      "description": "Consiliul Național Român pentru Refugiați este o organizație neguvernamentală înființată în anul 1998, și are statut de utilitate publică din anul 2003."
+    },
+    {
+      "name": "Consiliul Român pentru Clădiri Verzi",
+      "description": "Consiliul Român pentru Clădiri Verzi este o asociație non-profit ce are ca scop încurajarea condițiilor de piață, educaționale și legislative necesare pentru promovarea construcțiilor performante care sunt atât sustenabile, cât și profitabile."
+    },
+    {
+      "name": "ARPCC",
+      "description": "Asociația Română pentru Custodia Comună (prescurtat ARPCC) este o organizație neguvernamentală care militează pentru introducerea și explicarea prevederilor custodiei comune în România."
+    },
+    {
+      "name": "Fundația „Dan Voiculescu” pentru Dezvoltarea României",
+      "description": "Fundația Dan Voiculescu pentru Dezvoltarea României este o organizație neguvernamentală, non-profit, înființată în anul 1990, de către profesorul Dan Voiculescu, dedicată susținerii excelenței, educației și inovației în societatea românească."
+    },
+    {
+      "name": "Fundația Dinu Patriciu",
+      "description": "Fundația Dinu Patriciu este o organizație non-guvernamentală, al cărei fondator și președinte este omul de afaceri român Dinu Patriciu."
+    },
+    {
+      "name": "Fundația ERSTE",
+      "description": "Fundația ERSTE (în limba germană DIE ERSTE österreichische Spar-Casse Privatstiftung sau pe scurt: ERSTE Stiftung) este cea mai mare fundație a unei case de economii austriece."
+    },
+    {
+      "name": "Fundația Inovații Sociale Regina Maria",
+      "description": "Fundația Inovații Sociale Regina Maria este o organizație non-guvernamentală independentă cu sediul în București, România, activă în domeniile sănătății, educației și asistenței sociale pentru persoanele vulnerabile."
+    }
+  ],
+  "meta": {
+    "title": "Organizații neguvernamentale din România - Free Download",
+    "description": "Selecție de asociații, fundații și alte organizații ale societății civile din România, însoțite de scurte descrieri. Contains 39 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Organizații neguvernamentale din România | ListBase",
+    "seo_description": "Download Organizații neguvernamentale din România — 39 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 39 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ro.wikipedia.org/wiki/Categorie:Organizații_neguvernamentale_din_România"
+    ]
+  }
+}
