@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-30T02:33:09.773Z",
-  "total_datasets": 629,
-  "total_records": 177404,
+  "generated": "2026-12-31T02:19:43.695Z",
+  "total_datasets": 630,
+  "total_records": 177435,
   "categories": [
     {
       "id": "agriculture",
@@ -42,7 +42,7 @@
     },
     {
       "id": "health",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "history",
@@ -7098,6 +7098,29 @@
         "xlsx": {
           "name": "ro-paturi-spital-si-medici-pe-regiuni_RO.xlsx",
           "size": 8007
+        }
+      }
+    },
+    {
+      "id": "ro-presedinti-casa-nationala-asigurari-sanatate",
+      "name": "Președinții Casei Naționale de Asigurări de Sănătate",
+      "category": "health",
+      "record_count": 31,
+      "columns": [
+        "name",
+        "term"
+      ],
+      "source": "https://ro.wikipedia.org/wiki/Casa_Națională_de_Asigurări_de_Sănătate",
+      "updated": "2026-12",
+      "size": 4396,
+      "files": {
+        "csv": {
+          "name": "ro-presedinti-casa-nationala-asigurari-sanatate_RO.csv",
+          "size": 1514
+        },
+        "xlsx": {
+          "name": "ro-presedinti-casa-nationala-asigurari-sanatate_RO.xlsx",
+          "size": 7700
         }
       }
     },
