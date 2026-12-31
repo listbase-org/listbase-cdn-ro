@@ -1,0 +1,541 @@
+{
+  "id": "ro-biserici-de-lemn-suceava",
+  "name": "Biserici de lemn din județul Suceava",
+  "title": "Biserici de lemn din județul Suceava",
+  "description": "Biserici de lemn din județul Suceava, cu hramul, localitatea, datarea și codul din Lista monumentelor istorice.",
+  "category": "tourism",
+  "source": "https://ro.wikipedia.org/wiki/Biserici_de_lemn_din_județul_Suceava",
+  "source_url": "https://ro.wikipedia.org/wiki/Biserici_de_lemn_din_județul_Suceava",
+  "updated": "2026-12",
+  "record_count": 70,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "patronal_feast",
+      "label": "Patronal Feast",
+      "type": "string"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    },
+    {
+      "key": "dating",
+      "label": "Dating",
+      "type": "string"
+    },
+    {
+      "key": "monument_code",
+      "label": "Monument Code",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Biserica de lemn din Adâncata",
+      "patronal_feast": "Sfântul Dumitru",
+      "location": "sat Adâncata, comuna Adâncata",
+      "dating": "1794–1796",
+      "monument_code": "SV-II-m-A-05486"
+    },
+    {
+      "name": "Biserica de lemn din Băișești",
+      "patronal_feast": "Sfinții Arhangheli Mihail și Gavriil",
+      "location": "sat Băișești, comuna Cornu Luncii",
+      "dating": "1778",
+      "monument_code": "SV-II-m-B-05492"
+    },
+    {
+      "name": "Biserica de lemn din Bănești",
+      "patronal_feast": "Sfântul Nicolae",
+      "location": "sat Bănești, comuna Fântânele",
+      "dating": "1706",
+      "monument_code": "SV-II-m-B-05494"
+    },
+    {
+      "name": "Biserica de lemn din Bilca",
+      "patronal_feast": "Adormirea Maicii Domnului",
+      "location": "sat Bilca, comuna Bilca / Amplasament inițial: Vicovu de Jos",
+      "dating": "1743–1744",
+      "monument_code": "SV-II-m-B-05495"
+    },
+    {
+      "name": "Biserica de lemn din Bivolărie",
+      "patronal_feast": "Sfântul Nicolae",
+      "location": "sat Bivolărie, oraș Vicovu de Sus / Amplasament inițial: Poiana Teiului",
+      "dating": "1861",
+      "monument_code": "Monument neclasificat"
+    },
+    {
+      "name": "Biserica de lemn din Bogdănești I",
+      "patronal_feast": "Pogorârea Sfântului Duh",
+      "location": "sat Bogdănești, comuna Bogdănești",
+      "dating": "1937–1955",
+      "monument_code": "Monument neclasificat"
+    },
+    {
+      "name": "Biserica de lemn din Bogdănești II",
+      "patronal_feast": "Sfinții Arhangheli Mihail și Gavriil",
+      "location": "sat Bogdănești, comuna Bogdănești",
+      "dating": "1779",
+      "monument_code": "SV-II-a-B-05498"
+    },
+    {
+      "name": "Biserica de lemn din Boroaia",
+      "patronal_feast": "Adormirea Maicii Domnului / Sfinții Apostoli Petru și Pavel",
+      "location": "sat Boroaia, comuna Boroaia",
+      "dating": "1808",
+      "monument_code": "SV-II-m-B-05499"
+    },
+    {
+      "name": "Biserica de lemn din Botoșana",
+      "patronal_feast": "Sfântul Dumitru",
+      "location": "sat Botoșana, comuna Botoșana",
+      "dating": "1810",
+      "monument_code": "SV-II-m-B-05500"
+    },
+    {
+      "name": "Biserica de lemn din Botoșanița Mare",
+      "patronal_feast": "",
+      "location": "sat Botoșanița Mare, comuna Calafindești",
+      "dating": "1763–1783",
+      "monument_code": "Monument neclasificat"
+    },
+    {
+      "name": "Biserica de lemn din Brașca",
+      "patronal_feast": "Sfinții Arhangheli Mihail și Gavriil",
+      "location": "sat Brașca, comuna Ilișești / Amplasament inițial: Stroiești",
+      "dating": "1808",
+      "monument_code": "Monument neclasificat"
+    },
+    {
+      "name": "Biserica de lemn din Breaza",
+      "patronal_feast": "Soborul Sfinților Apostoli",
+      "location": "sat Breaza, comuna Breaza",
+      "dating": "1913",
+      "monument_code": "Monument neclasificat"
+    },
+    {
+      "name": "Biserica de lemn din Broșteni",
+      "patronal_feast": "Sfântul Nicolae",
+      "location": "oraș Broșteni",
+      "dating": "1760 sau 1779",
+      "monument_code": "SV-II-a-B-05502"
+    },
+    {
+      "name": "Biserica de lemn din Calafindești",
+      "patronal_feast": "Nașterea Maicii Domnului",
+      "location": "sat Calafindești, comuna Calafindești / Strămutată în județul Neamț",
+      "dating": "1775",
+      "monument_code": "Monument neclasificat"
+    },
+    {
+      "name": "Biserica de lemn din Călinești-Enache",
+      "patronal_feast": "Sfântul Dumitru",
+      "location": "sat Călinești-Enache, comuna Dărmănești / Amplasament inițial: Frătăuții Vechi",
+      "dating": "1794",
+      "monument_code": "SV-II-m-B-05507"
+    },
+    {
+      "name": "Biserica de lemn din Câmpulung Moldovenesc",
+      "patronal_feast": "Nașterea Maicii Domnului",
+      "location": "municipiul Câmpulung Moldovenesc",
+      "dating": "1855–1858",
+      "monument_code": "Monument neclasificat"
+    },
+    {
+      "name": "Biserica de lemn din Cârlibaba",
+      "patronal_feast": "Sfinții Apostoli Petru și Pavel",
+      "location": "sat Cârlibaba, comuna Cârlibaba",
+      "dating": "1927",
+      "monument_code": "Monument neclasificat"
+    },
+    {
+      "name": "Biserica de lemn din Ciomârtan",
+      "patronal_feast": "Sfinții Arhangheli Mihail și Gavriil",
+      "location": "sat Ciomârtan, comuna Zamostea / Amplasament inițial: Tureatca sau Hilișeu",
+      "dating": "1780, 1800 sau 1806",
+      "monument_code": "Monument neclasificat"
+    },
+    {
+      "name": "Biserica de lemn din Ciumârna",
+      "patronal_feast": "Sfântul Nicolae",
+      "location": "sat Ciumârna, comuna Vatra Moldoviței / Amplasament inițial: Câmpulung Moldovenesc",
+      "dating": "1698",
+      "monument_code": "Monument neclasificat"
+    },
+    {
+      "name": "Biserica de lemn din Colacu",
+      "patronal_feast": "Sfântul Nicolae",
+      "location": "sat Colacu, comuna Fundu Moldovei",
+      "dating": "1800",
+      "monument_code": "SV-II-a-A-05522"
+    },
+    {
+      "name": "Biserica de lemn de la Mănăstirea Corlățeni",
+      "patronal_feast": "",
+      "location": "sat Pojorâta, comuna Pojorâta",
+      "dating": "1927–1934",
+      "monument_code": "Monument neclasificat"
+    },
+    {
+      "name": "Biserica de lemn din Cornu Luncii",
+      "patronal_feast": "Sfântul Dumitru",
+      "location": "sat Cornu Luncii, comuna Cornu Luncii",
+      "dating": "",
+      "monument_code": "Monument neclasificat"
+    },
+    {
+      "name": "Biserica de lemn din Costișa",
+      "patronal_feast": "Nașterea Maicii Domnului",
+      "location": "sat Costișa, comuna Frătăuții Noi",
+      "dating": "1877",
+      "monument_code": "Monument neclasificat"
+    },
+    {
+      "name": "Biserica de lemn din Cumpărătura",
+      "patronal_feast": "Cuvioasa Parascheva",
+      "location": "sat Cumpărătura, comuna Bosanci / Amplasament inițial: Poiana (Brusturi)",
+      "dating": "1792",
+      "monument_code": "SV-II-m-B-05525"
+    },
+    {
+      "name": "Biserica de lemn din Dănila",
+      "patronal_feast": "Sfinții Cosma și Damian",
+      "location": "sat Dănila, comuna Dărmănești / Amplasament inițial: Costâna",
+      "dating": "1786",
+      "monument_code": "Monument neclasificat"
+    },
+    {
+      "name": "Biserica de lemn din Dărmănești",
+      "patronal_feast": "Înălțarea Domnului",
+      "location": "sat Dărmănești, comuna Dărmănești",
+      "dating": "Sfârșitul sec. XVIII",
+      "monument_code": "SV-II-m-B-05526"
+    },
+    {
+      "name": "Biserica de lemn din Dornișoara",
+      "patronal_feast": "Sfinții Împărați Constantin și Elena",
+      "location": "sat Dornișoara, comuna Poiana Stampei",
+      "dating": "1936–1944",
+      "monument_code": "Monument neclasificat"
+    },
+    {
+      "name": "Biserica de lemn din Drăgoiești",
+      "patronal_feast": "Nașterea Maicii Domnului",
+      "location": "sat Drăgoiești, comuna Drăgoiești",
+      "dating": "1816–1819",
+      "monument_code": "Monument neclasificat"
+    },
+    {
+      "name": "Biserica de lemn din Drăgușeni",
+      "patronal_feast": "Adormirea Maicii Domnului / Sfântul Spiridon",
+      "location": "sat Drăgușeni, comuna Drăgușeni",
+      "dating": "1780",
+      "monument_code": "SV-II-m-B-05532"
+    },
+    {
+      "name": "Biserica de lemn din Dumbrava",
+      "patronal_feast": "Sfântul Dumitru / Buna Vestire",
+      "location": "sat Dumbrava, comuna Grănicești",
+      "dating": "1742, 1749 sau 1872",
+      "monument_code": "Monument neclasificat"
+    },
+    {
+      "name": "Biserica de lemn din Fălticeni",
+      "patronal_feast": "Sfântul Gheorghe",
+      "location": "municipiul Fălticeni",
+      "dating": "1765",
+      "monument_code": "SV-II-m-B-05535"
+    },
+    {
+      "name": "Biserica de lemn din Forăști",
+      "patronal_feast": "Sfântul Nicolae",
+      "location": "sat Forăști, comuna Forăști",
+      "dating": "1766",
+      "monument_code": "SV-II-m-A-05549"
+    },
+    {
+      "name": "Biserica de lemn din Frătăuții Noi",
+      "patronal_feast": "Adormirea Maicii Domnului",
+      "location": "sat Frătăuții Noi, comuna Frătăuții Noi",
+      "dating": "1744",
+      "monument_code": "Monument neclasificat"
+    },
+    {
+      "name": "Biserica de lemn din Grănicești",
+      "patronal_feast": "Sfinții Arhangheli Mihail și Gavriil",
+      "location": "sat Grănicești, comuna Grănicești",
+      "dating": "1758",
+      "monument_code": "Monument neclasificat"
+    },
+    {
+      "name": "Biserica de lemn din Horodnic de Jos",
+      "patronal_feast": "Înălțarea Sfintei Cruci",
+      "location": "sat Horodnic de Jos, comuna Horodnic de Jos",
+      "dating": "1717",
+      "monument_code": "SV-II-m-B-05556"
+    },
+    {
+      "name": "Biserica de lemn din Horodnic de Sus",
+      "patronal_feast": "Sfântul Dumitru",
+      "location": "sat Horodnic de Sus, comuna Horodnic de Sus",
+      "dating": "1790–1791",
+      "monument_code": "SV-II-m-B-05557"
+    },
+    {
+      "name": "Biserica de lemn din Humoreni",
+      "patronal_feast": "Sfinții Arhangheli Mihail și Gavriil",
+      "location": "sat Humoreni, comuna Comănești / Amplasament inițial: Pârteștii de Jos",
+      "dating": "Mijlocul sec. XVIII",
+      "monument_code": "SV-II-m-B-05559"
+    },
+    {
+      "name": "Biserica de lemn din Iacobeni",
+      "patronal_feast": "Sfântul Gheorghe",
+      "location": "sat Iacobeni, comuna Iacobeni",
+      "dating": "1817–1818",
+      "monument_code": "Monument neclasificat"
+    },
+    {
+      "name": "Biserica de lemn din Iacobești",
+      "patronal_feast": "Nașterea Maicii Domnului",
+      "location": "sat Iacobești, comuna Grănicești / Amplasament inițial: Capu Câmpului",
+      "dating": "1782",
+      "monument_code": "SV-II-m-B-05561"
+    },
+    {
+      "name": "Biserica de lemn din Lămășeni",
+      "patronal_feast": "Sfântul Nicolae",
+      "location": "sat Lămășeni, comuna Rădășeni",
+      "dating": "1760–1762",
+      "monument_code": "SV-II-m-B-05564"
+    },
+    {
+      "name": "Biserica de lemn din Lucăcești",
+      "patronal_feast": "Sfântul Dumitru",
+      "location": "sat Lucăcești, comuna Drăgoiești",
+      "dating": "1890–1891",
+      "monument_code": "Monument neclasificat"
+    },
+    {
+      "name": "Biserica de lemn din Mănăstioara (Siret)",
+      "patronal_feast": "Sfântul Dumitru",
+      "location": "sat Mănăstioara, oraș Siret / Amplasament inițial: Țibeni",
+      "dating": "1730",
+      "monument_code": "Monument neclasificat"
+    },
+    {
+      "name": "Biserica de lemn din Mănăstioara (Udești)",
+      "patronal_feast": "Intrarea Maicii Domnului în Biserică",
+      "location": "sat Mănăstioara, comuna Udești",
+      "dating": "1700 sau 1760",
+      "monument_code": "SV-II-m-B-05567"
+    },
+    {
+      "name": "Biserica de lemn din Măriței",
+      "patronal_feast": "Adormirea Maicii Domnului",
+      "location": "sat Măriței, comuna Dărmănești",
+      "dating": "1897–1900",
+      "monument_code": "Monument neclasificat"
+    },
+    {
+      "name": "Biserica de lemn din Măzănăești",
+      "patronal_feast": "Adormirea Maicii Domnului",
+      "location": "sat Măzănăești, comuna Drăgoiești",
+      "dating": "1925–1928",
+      "monument_code": "Monument neclasificat"
+    },
+    {
+      "name": "Biserica de lemn din Milișăuți",
+      "patronal_feast": "",
+      "location": "oraș Milișăuți",
+      "dating": "1919",
+      "monument_code": "Monument neclasificat"
+    },
+    {
+      "name": "Biserica de lemn din Mitocași",
+      "patronal_feast": "Cuvioasa Parascheva",
+      "location": "sat Mitocași, comuna Mitocu Dragomirnei",
+      "dating": "1792–1794",
+      "monument_code": "SV-II-a-B-05575"
+    },
+    {
+      "name": "Biserica de lemn din Moara Nica",
+      "patronal_feast": "Sfinții Arhangheli Mihail și Gavriil",
+      "location": "sat Moara Nica, comuna Moara / Amplasament inițial: Bosanci",
+      "dating": "1774",
+      "monument_code": "SV-II-m-B-05578"
+    },
+    {
+      "name": "Biserica de lemn din Moroșeni",
+      "patronal_feast": "Pogorârea Sfântului Duh",
+      "location": "sat Șaru Bucovinei, comuna Șaru Dornei / Amplasament inițial: Vatra Dornei",
+      "dating": "1749",
+      "monument_code": "Monument neclasificat"
+    },
+    {
+      "name": "Biserica de lemn din Mușenița",
+      "patronal_feast": "",
+      "location": "sat Mușenița, comuna Mușenița",
+      "dating": "1790",
+      "monument_code": "Monument neclasificat"
+    },
+    {
+      "name": "Biserica de lemn din Pârteștii de Sus",
+      "patronal_feast": "Sfinții Arhangheli Mihail și Gavriil",
+      "location": "sat Pârteștii de Sus, comuna Cacica",
+      "dating": "1779–1780",
+      "monument_code": "SV-II-a-B-05582"
+    },
+    {
+      "name": "Biserica de lemn din Poiana Stampei",
+      "patronal_feast": "Sfinții Arhangheli Mihail și Gavriil",
+      "location": "sat Poiana Stampei, comuna Poiana Stampei",
+      "dating": "1883–1885",
+      "monument_code": "SV-II-m-B-05588"
+    },
+    {
+      "name": "Biserica de lemn din Poiana (Zvoriștea)",
+      "patronal_feast": "Sfinții Arhangheli Mihail și Gavriil",
+      "location": "sat Poiana, comuna Zvoriștea",
+      "dating": "1744",
+      "monument_code": "Monument neclasificat"
+    },
+    {
+      "name": "Biserica de lemn din Poieni-Suceava",
+      "patronal_feast": "Sfântul Gheorghe",
+      "location": "sat Poieni-Suceava, comuna Udești",
+      "dating": "1904",
+      "monument_code": "Monument neclasificat"
+    },
+    {
+      "name": "Biserica de lemn din Praxia",
+      "patronal_feast": "Sfinții Arhangheli Mihail și Gavriil / Sfântul Gheorghe",
+      "location": "sat Praxia, comuna Fântâna Mare / Amplasament inițial: Râșca",
+      "dating": "1797",
+      "monument_code": "SV-II-m-B-05590"
+    },
+    {
+      "name": "Biserica de lemn din Putna",
+      "patronal_feast": "Intrarea Maicii Domnului în Biserică",
+      "location": "sat Putna, comuna Putna / Amplasament inițial: Volovăț",
+      "dating": "1346 sau 1353",
+      "monument_code": "SV-II-m-A-05594"
+    },
+    {
+      "name": "Biserica de lemn de la Mănăstirea Rarău",
+      "patronal_feast": "",
+      "location": "sat Chiril, comuna Crucea",
+      "dating": "",
+      "monument_code": "Monument neclasificat"
+    },
+    {
+      "name": "Biserica de lemn din Rădășeni",
+      "patronal_feast": "Sfântul Mercurie și Sfânta Ecaterina",
+      "location": "sat Rădășeni, comuna Rădășeni",
+      "dating": "1611",
+      "monument_code": "SV-II-m-A-05597"
+    },
+    {
+      "name": "Biserica de lemn din Românești",
+      "patronal_feast": "Sfântul Nicolae",
+      "location": "sat Românești, comuna Grănicești",
+      "dating": "1759",
+      "monument_code": "Monument neclasificat"
+    },
+    {
+      "name": "Biserica de lemn din Rudești I",
+      "patronal_feast": "Adormirea Maicii Domnului",
+      "location": "sat Rudești, comuna Grămești",
+      "dating": "Sec. XVIII",
+      "monument_code": "SV-II-m-A-05636"
+    },
+    {
+      "name": "Biserica de lemn din Rudești II",
+      "patronal_feast": "Sfântul Dumitru",
+      "location": "sat Rudești, comuna Grămești",
+      "dating": "1792",
+      "monument_code": "SV-II-m-B-05635"
+    },
+    {
+      "name": "Biserica de lemn din Sadău",
+      "patronal_feast": "Sfinții Arhangheli Mihail și Gavriil",
+      "location": "sat Sadău, comuna Brodina",
+      "dating": "1878",
+      "monument_code": "Monument neclasificat"
+    },
+    {
+      "name": "Biserica de lemn din Slătioara",
+      "patronal_feast": "Sfinții Arhangheli Mihail și Gavriil",
+      "location": "sat Slătioara, comuna Râșca",
+      "dating": "1797",
+      "monument_code": "Monument neclasificat"
+    },
+    {
+      "name": "Biserica de lemn din Soloneț",
+      "patronal_feast": "Sfântul Nicolae",
+      "location": "sat Soloneț, comuna Todirești",
+      "dating": "1781",
+      "monument_code": "SV-II-m-B-05648"
+    },
+    {
+      "name": "Biserica de lemn din Șerbănești",
+      "patronal_feast": "Sfinții Arhangheli Mihail și Gavriil",
+      "location": "sat Șerbănești, comuna Zvoriștea",
+      "dating": "1778",
+      "monument_code": "SV-II-m-B-05652"
+    },
+    {
+      "name": "Biserica de lemn din Todirești",
+      "patronal_feast": "Sfinții Arhangheli Mihail și Gavriil / Înălțarea Sfintei Cruci",
+      "location": "sat Todirești, comuna Todirești",
+      "dating": "1782",
+      "monument_code": "SV-II-m-B-05653"
+    },
+    {
+      "name": "Biserica de lemn din Vama I",
+      "patronal_feast": "Înălțarea Domnului",
+      "location": "municipiul Suceava (în incinta Muzeului Satului Bucovinean ) / Amplasament inițial: Vama",
+      "dating": "1783",
+      "monument_code": "SV-II-a-B-05654"
+    },
+    {
+      "name": "Biserica de lemn din Vama II",
+      "patronal_feast": "Sfântul Nicolae",
+      "location": "sat Vama, comuna Vama",
+      "dating": "1796",
+      "monument_code": "SV-II-m-B-05655"
+    },
+    {
+      "name": "Biserica de lemn din Zamostea",
+      "patronal_feast": "Sfântul Dumitru",
+      "location": "sat Zamostea, comuna Zamostea",
+      "dating": "1925",
+      "monument_code": "Monument neclasificat"
+    },
+    {
+      "name": "Biserica de lemn din Zvoriștea",
+      "patronal_feast": "",
+      "location": "sat Zvoriștea, comuna Zvoriștea",
+      "dating": "Începutul sec. XX",
+      "monument_code": "Monument neclasificat"
+    }
+  ],
+  "meta": {
+    "title": "Biserici de lemn din județul Suceava - Free Download",
+    "description": "Biserici de lemn din județul Suceava, cu hramul, localitatea, datarea și codul din Lista monumentelor istorice. Contains 70 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Biserici de lemn din județul Suceava | ListBase",
+    "seo_description": "Download Biserici de lemn din județul Suceava — 70 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 70 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ro.wikipedia.org/wiki/Biserici_de_lemn_din_județul_Suceava"
+    ]
+  }
+}

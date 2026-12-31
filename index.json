@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-31T02:19:55.551Z",
-  "total_datasets": 631,
-  "total_records": 177474,
+  "generated": "2026-12-31T02:20:07.008Z",
+  "total_datasets": 632,
+  "total_records": 177544,
   "categories": [
     {
       "id": "agriculture",
@@ -90,7 +90,7 @@
     },
     {
       "id": "tourism",
-      "dataset_count": 11
+      "dataset_count": 12
     },
     {
       "id": "transport",
@@ -17178,6 +17178,32 @@
         "xlsx": {
           "name": "ro-atractii-turistice_RO.xlsx",
           "size": 43160
+        }
+      }
+    },
+    {
+      "id": "ro-biserici-de-lemn-suceava",
+      "name": "Biserici de lemn din județul Suceava",
+      "category": "tourism",
+      "record_count": 70,
+      "columns": [
+        "name",
+        "patronal_feast",
+        "location",
+        "dating",
+        "monument_code"
+      ],
+      "source": "https://ro.wikipedia.org/wiki/Biserici_de_lemn_din_județul_Suceava",
+      "updated": "2026-12",
+      "size": 19371,
+      "files": {
+        "csv": {
+          "name": "ro-biserici-de-lemn-suceava_RO.csv",
+          "size": 9880
+        },
+        "xlsx": {
+          "name": "ro-biserici-de-lemn-suceava_RO.xlsx",
+          "size": 10611
         }
       }
     },
