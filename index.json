@@ -1,12 +1,12 @@
 {
   "lang": "ro",
-  "generated": "2027-01-01T02:22:56.474Z",
-  "total_datasets": 634,
-  "total_records": 177563,
+  "generated": "2027-01-01T02:23:07.636Z",
+  "total_datasets": 635,
+  "total_records": 177580,
   "categories": [
     {
       "id": "agriculture",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "culture",
@@ -182,6 +182,30 @@
         "xlsx": {
           "name": "ro-efective-animale-2013-2024_RO.xlsx",
           "size": 7630
+        }
+      }
+    },
+    {
+      "id": "ro-fonduri-europene-interventii-agricole",
+      "name": "Fonduri europene pentru intervenții agricole în România",
+      "category": "agriculture",
+      "record_count": 17,
+      "columns": [
+        "intervention_code",
+        "intervention",
+        "public_allocation_eur"
+      ],
+      "source": "https://ro.wikipedia.org/wiki/Agricultura_României",
+      "updated": "2027-01",
+      "size": 4938,
+      "files": {
+        "csv": {
+          "name": "ro-fonduri-europene-interventii-agricole_RO.csv",
+          "size": 1745
+        },
+        "xlsx": {
+          "name": "ro-fonduri-europene-interventii-agricole_RO.xlsx",
+          "size": 7791
         }
       }
     },

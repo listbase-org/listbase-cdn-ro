@@ -1,0 +1,126 @@
+{
+  "id": "ro-fonduri-europene-interventii-agricole",
+  "name": "Fonduri europene pentru intervenții agricole în România",
+  "title": "Fonduri europene pentru intervenții agricole în România",
+  "description": "Intervenții finanțate din fonduri europene pentru agricultura României și alocările publice în euro.",
+  "category": "agriculture",
+  "source": "https://ro.wikipedia.org/wiki/Agricultura_României",
+  "source_url": "https://ro.wikipedia.org/wiki/Agricultura_României",
+  "updated": "2027-01",
+  "record_count": 17,
+  "columns": [
+    {
+      "key": "intervention_code",
+      "label": "Intervention Code",
+      "type": "string"
+    },
+    {
+      "key": "intervention",
+      "label": "Intervention",
+      "type": "string"
+    },
+    {
+      "key": "public_allocation_eur",
+      "label": "Public Allocation Eur",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "intervention_code": "DR – 25",
+      "intervention": "Modernizarea infrastructurii de irigații",
+      "public_allocation_eur": "400.000.000"
+    },
+    {
+      "intervention_code": "DR – 33",
+      "intervention": "Înființarea grupurilor de producători în sectorul agricol/pomicol",
+      "public_allocation_eur": "11.744.706"
+    },
+    {
+      "intervention_code": "DR – 16",
+      "intervention": "Investiții în sectorul legume și/sau cartofi",
+      "public_allocation_eur": "151.383.529"
+    },
+    {
+      "intervention_code": "DR – 21",
+      "intervention": "Investiții pentru prevenirea răspândirii pestei porcine africane (PPA)",
+      "public_allocation_eur": "10.000.000"
+    },
+    {
+      "intervention_code": "DR – 19",
+      "intervention": "Investiții neproductive la nivel de fermă",
+      "public_allocation_eur": "11.764.706"
+    },
+    {
+      "intervention_code": "DR – 23",
+      "intervention": "Investiții pentru procesarea și marketingul produselor agricole în vederea obținerii unor produse alimentare și produse transformate, altele decât cele prevăzute în Anexa 1 a Tratatului de Funcționare a Uniunii Europene",
+      "public_allocation_eur": "150.000.000"
+    },
+    {
+      "intervention_code": "DR – 37",
+      "intervention": "Transfer de cunoștințe",
+      "public_allocation_eur": "2.000.000"
+    },
+    {
+      "intervention_code": "DR – 29",
+      "intervention": "Investiții în crearea și dezvoltarea de activități neagricole",
+      "public_allocation_eur": "150.000.000"
+    },
+    {
+      "intervention_code": "DR – 24",
+      "intervention": "Investiții în tehnologii forestiere care îmbunătățesc reziliența și valoarea de mediu a ecosistemelor forestiere",
+      "public_allocation_eur": "40.000.000"
+    },
+    {
+      "intervention_code": "DR – 35",
+      "intervention": "Dezvoltarea cooperării în cadrul lanțului valoric",
+      "public_allocation_eur": "20.177.882"
+    },
+    {
+      "intervention_code": "DR – 34",
+      "intervention": "Cooperare și inovare în agricultură prin intermediul grupurilor operaționale PEI",
+      "public_allocation_eur": "20.041.176"
+    },
+    {
+      "intervention_code": "DR – 38",
+      "intervention": "Consiliere în afaceri agricole",
+      "public_allocation_eur": "2.000.000"
+    },
+    {
+      "intervention_code": "DR – 14",
+      "intervention": "Investiții în fermele de mici dimensiuni",
+      "public_allocation_eur": "108.000.000"
+    },
+    {
+      "intervention_code": "DR – 17",
+      "intervention": "Investiții în sectoarele hamei și/sau struguri de masă",
+      "public_allocation_eur": "45.000.000"
+    },
+    {
+      "intervention_code": "DR – 18",
+      "intervention": "Investiții în floricultură, plante medicinale și aromatice",
+      "public_allocation_eur": "5.000.000"
+    },
+    {
+      "intervention_code": "DR – 13",
+      "intervention": "Achiziții de utilaje agricole pentru sectorul vegetal",
+      "public_allocation_eur": "100.000.000"
+    },
+    {
+      "intervention_code": "DR – 12",
+      "intervention": "Investiții în consolidarea exploatațiilor tinerilor fermieri instalați și a fermierilor recent instalați",
+      "public_allocation_eur": "169.589.647"
+    }
+  ],
+  "meta": {
+    "title": "Fonduri europene pentru intervenții agricole în România - Free Download",
+    "description": "Intervenții finanțate din fonduri europene pentru agricultura României și alocările publice în euro. Contains 17 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Fonduri europene pentru intervenții agricole în România | ListBase",
+    "seo_description": "Download Fonduri europene pentru intervenții agricole în România — 17 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 17 records / 3 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ro.wikipedia.org/wiki/Agricultura_României"
+    ]
+  }
+}
