@@ -1,0 +1,160 @@
+{
+  "id": "ro-misiuni-arca-space",
+  "name": "Misiunile companiei românești ARCA Space",
+  "title": "Misiunile companiei românești ARCA Space",
+  "description": "Lista zborurilor și misiunilor ARCA Space Corporation, cu altitudinea, configurația și stadiul fiecăruia.",
+  "category": "tech",
+  "source": "https://ro.wikipedia.org/wiki/ARCA_Space_Corporation",
+  "source_url": "https://ro.wikipedia.org/wiki/ARCA_Space_Corporation",
+  "updated": "2027-01",
+  "record_count": 11,
+  "columns": [
+    {
+      "key": "flight",
+      "label": "Flight",
+      "type": "string"
+    },
+    {
+      "key": "program",
+      "label": "Program",
+      "type": "string"
+    },
+    {
+      "key": "category",
+      "label": "Category",
+      "type": "string"
+    },
+    {
+      "key": "altitude",
+      "label": "Altitude",
+      "type": "string"
+    },
+    {
+      "key": "configuration",
+      "label": "Configuration",
+      "type": "string"
+    },
+    {
+      "key": "engine_ignition",
+      "label": "Engine Ignition",
+      "type": "string"
+    },
+    {
+      "key": "status",
+      "label": "Status",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "flight": "Demonstrator 2B",
+      "program": "Demonstrator 2B",
+      "category": "Fără echipaj",
+      "altitude": "1.000 m",
+      "configuration": "Racheta lansată de la sol",
+      "engine_ignition": "Da",
+      "status": "Complet"
+    },
+    {
+      "flight": "Misiunea 1",
+      "program": "Stabilo",
+      "category": "Fără echipaj",
+      "altitude": "14.700 m",
+      "configuration": "Balon purtător + capsulă echipaj",
+      "engine_ignition": "Nu",
+      "status": "Complet"
+    },
+    {
+      "flight": "Misiunea 2",
+      "program": "Stabilo",
+      "category": "Fără echipaj",
+      "altitude": "12.000 m",
+      "configuration": "Balon purtător + rachetă intreaga",
+      "engine_ignition": "Nu",
+      "status": "Complet"
+    },
+    {
+      "flight": "Misiunea 3",
+      "program": "Proiect lunar (Helen)",
+      "category": "Fără echipaj",
+      "altitude": "100.000 m",
+      "configuration": "Balon purtător + Helen (3 trepte)",
+      "engine_ignition": "Da",
+      "status": "Nereușit"
+    },
+    {
+      "flight": "Misiunea 4",
+      "program": "Proiect lunar (Helen 2)",
+      "category": "Fără echipaj",
+      "altitude": "80.000 m",
+      "configuration": "Balon purtător + Helen 2 (2 trepte)",
+      "engine_ignition": "Da",
+      "status": "Nereușit"
+    },
+    {
+      "flight": "Misiunea 4b",
+      "program": "Proiect lunar (Helen 2 - treapta a doua)",
+      "category": "Fără echipaj",
+      "altitude": "40.000 m",
+      "configuration": "Balon purtător + Helen 2 (treapta a doua)",
+      "engine_ignition": "Da",
+      "status": "Complet"
+    },
+    {
+      "flight": "Misiunea 5",
+      "program": "test de avionica și transmisiune TV",
+      "category": "Cu echipaj",
+      "altitude": "5.000 m",
+      "configuration": "Balon purtător + treapta 1 (Helen 2) + ELL",
+      "engine_ignition": "Nu",
+      "status": "Complet"
+    },
+    {
+      "flight": "Misiunea 6",
+      "program": "Test de siguranță a capsulei",
+      "category": "Fără echipaj",
+      "altitude": "700 m",
+      "configuration": "Capsula IAR-111 (parașutată din elicopter)",
+      "engine_ignition": "Nu",
+      "status": "Complet"
+    },
+    {
+      "flight": "Misiunea 8",
+      "program": "Test de echipamente (Propulsie și transmisiuni de date)",
+      "category": "Fără echipaj",
+      "altitude": "Stratosferic",
+      "configuration": "Sarcina utilă cu rachetă nedeclarată",
+      "engine_ignition": "Da",
+      "status": "Complet"
+    },
+    {
+      "flight": "WP3",
+      "program": "Testul de calificare a avionicii ExoMars HADT",
+      "category": "Fără echipaj",
+      "altitude": "24,000 m",
+      "configuration": "Gondola presurizată",
+      "engine_ignition": "Nu",
+      "status": "Complet"
+    },
+    {
+      "flight": "Misiunea 7",
+      "program": "Zbor suborbital",
+      "category": "Cu echipaj",
+      "altitude": "16.000 m (?)",
+      "configuration": "IAR-111",
+      "engine_ignition": "Da",
+      "status": "TBL"
+    }
+  ],
+  "meta": {
+    "title": "Misiunile companiei românești ARCA Space - Free Download",
+    "description": "Lista zborurilor și misiunilor ARCA Space Corporation, cu altitudinea, configurația și stadiul fiecăruia. Contains 11 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Misiunile companiei românești ARCA Space | ListBase",
+    "seo_description": "Download Misiunile companiei românești ARCA Space — 11 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 11 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ro.wikipedia.org/wiki/ARCA_Space_Corporation"
+    ]
+  }
+}

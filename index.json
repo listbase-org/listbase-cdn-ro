@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2027-01-01T02:22:45.030Z",
-  "total_datasets": 633,
-  "total_records": 177552,
+  "generated": "2027-01-01T02:22:56.474Z",
+  "total_datasets": 634,
+  "total_records": 177563,
   "categories": [
     {
       "id": "agriculture",
@@ -82,7 +82,7 @@
     },
     {
       "id": "tech",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "time",
@@ -16717,6 +16717,34 @@
         "xlsx": {
           "name": "ro-licitatie-spectru-5g-2022_RO.xlsx",
           "size": 7319
+        }
+      }
+    },
+    {
+      "id": "ro-misiuni-arca-space",
+      "name": "Misiunile companiei românești ARCA Space",
+      "category": "tech",
+      "record_count": 11,
+      "columns": [
+        "flight",
+        "program",
+        "category",
+        "altitude",
+        "configuration",
+        "engine_ignition",
+        "status"
+      ],
+      "source": "https://ro.wikipedia.org/wiki/ARCA_Space_Corporation",
+      "updated": "2027-01",
+      "size": 4860,
+      "files": {
+        "csv": {
+          "name": "ro-misiuni-arca-space_RO.csv",
+          "size": 1418
+        },
+        "xlsx": {
+          "name": "ro-misiuni-arca-space_RO.xlsx",
+          "size": 7594
         }
       }
     },
