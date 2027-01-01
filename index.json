@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2026-12-31T02:20:07.008Z",
-  "total_datasets": 632,
-  "total_records": 177544,
+  "generated": "2027-01-01T02:22:45.030Z",
+  "total_datasets": 633,
+  "total_records": 177552,
   "categories": [
     {
       "id": "agriculture",
@@ -50,7 +50,7 @@
     },
     {
       "id": "language",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "law",
@@ -7842,6 +7842,34 @@
         "xlsx": {
           "name": "ro-lista-swadesh-meglenoromana_RO.xlsx",
           "size": 15070
+        }
+      }
+    },
+    {
+      "id": "ro-pronume-personale-aromane",
+      "name": "Pronumele personale în limba aromână",
+      "category": "language",
+      "record_count": 8,
+      "columns": [
+        "person",
+        "gender",
+        "nominative",
+        "dative_stressed",
+        "dative_unstressed",
+        "accusative_stressed",
+        "accusative_unstressed"
+      ],
+      "source": "https://ro.wikipedia.org/wiki/Limba_aromână",
+      "updated": "2027-01",
+      "size": 3928,
+      "files": {
+        "csv": {
+          "name": "ro-pronume-personale-aromane_RO.csv",
+          "size": 710
+        },
+        "xlsx": {
+          "name": "ro-pronume-personale-aromane_RO.xlsx",
+          "size": 7303
         }
       }
     },

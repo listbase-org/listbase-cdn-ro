@@ -1,0 +1,133 @@
+{
+  "id": "ro-pronume-personale-aromane",
+  "name": "Pronumele personale în limba aromână",
+  "title": "Pronumele personale în limba aromână",
+  "description": "Formele pronumelor personale din aromână la nominativ, dativ și acuzativ, pe persoane și genuri.",
+  "category": "language",
+  "source": "https://ro.wikipedia.org/wiki/Limba_aromână",
+  "source_url": "https://ro.wikipedia.org/wiki/Limba_aromână",
+  "updated": "2027-01",
+  "record_count": 8,
+  "columns": [
+    {
+      "key": "person",
+      "label": "Person",
+      "type": "string"
+    },
+    {
+      "key": "gender",
+      "label": "Gender",
+      "type": "string"
+    },
+    {
+      "key": "nominative",
+      "label": "Nominative",
+      "type": "string"
+    },
+    {
+      "key": "dative_stressed",
+      "label": "Dative Stressed",
+      "type": "string"
+    },
+    {
+      "key": "dative_unstressed",
+      "label": "Dative Unstressed",
+      "type": "string"
+    },
+    {
+      "key": "accusative_stressed",
+      "label": "Accusative Stressed",
+      "type": "string"
+    },
+    {
+      "key": "accusative_unstressed",
+      "label": "Accusative Unstressed",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "person": "I sg.",
+      "gender": "",
+      "nominative": "io, mine/mini",
+      "dative_stressed": "anja",
+      "dative_unstressed": "inj, nji, -nj, nj-",
+      "accusative_stressed": "mine/mini",
+      "accusative_unstressed": "me/mi"
+    },
+    {
+      "person": "II sg.",
+      "gender": "",
+      "nominative": "tu, tine/tini",
+      "dative_stressed": "atsãja",
+      "dative_unstressed": "ãts, tsã; ts, ță, s, z",
+      "accusative_stressed": "tine/tini",
+      "accusative_unstressed": "te/ti"
+    },
+    {
+      "person": "III sg.",
+      "gender": "masc.",
+      "nominative": "el/elu, nãs",
+      "dative_stressed": "aluj",
+      "dative_unstressed": "ilj, ãlj, lji, li, -lj, lj-",
+      "accusative_stressed": "el/elu",
+      "accusative_unstressed": "lu/lo, ul, -l, l-"
+    },
+    {
+      "person": "III sg.",
+      "gender": "fem.",
+      "nominative": "ea/ia, nãsã",
+      "dative_stressed": "aljei",
+      "dative_unstressed": "ilj, lji, -lj, lj-",
+      "accusative_stressed": "ea",
+      "accusative_unstressed": "o/u"
+    },
+    {
+      "person": "I pl.",
+      "gender": "",
+      "nominative": "noi",
+      "dative_stressed": "anoauã/anauã/anao",
+      "dative_unstressed": "nã",
+      "accusative_stressed": "noi",
+      "accusative_unstressed": "nã/ne"
+    },
+    {
+      "person": "II pl.",
+      "gender": "",
+      "nominative": "voi",
+      "dative_stressed": "avoauã/avauã/avao",
+      "dative_unstressed": "vã, v",
+      "accusative_stressed": "voi",
+      "accusative_unstressed": "vã/ve"
+    },
+    {
+      "person": "III pl.",
+      "gender": "masc.",
+      "nominative": "elj, nãsh",
+      "dative_stressed": "alor",
+      "dative_unstressed": "lã",
+      "accusative_stressed": "elj",
+      "accusative_unstressed": "ilj, -lj, lj-"
+    },
+    {
+      "person": "III pl.",
+      "gender": "fem.",
+      "nominative": "eale/iale/ele, nãse",
+      "dative_stressed": "alor",
+      "dative_unstressed": "lã",
+      "accusative_stressed": "eale",
+      "accusative_unstressed": "le/li"
+    }
+  ],
+  "meta": {
+    "title": "Pronumele personale în limba aromână - Free Download",
+    "description": "Formele pronumelor personale din aromână la nominativ, dativ și acuzativ, pe persoane și genuri. Contains 8 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Pronumele personale în limba aromână | ListBase",
+    "seo_description": "Download Pronumele personale în limba aromână — 8 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 8 records / 7 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ro.wikipedia.org/wiki/Limba_aromână"
+    ]
+  }
+}
