@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2027-01-02T02:17:08.492Z",
-  "total_datasets": 636,
-  "total_records": 177651,
+  "generated": "2027-01-02T02:17:20.147Z",
+  "total_datasets": 637,
+  "total_records": 177693,
   "categories": [
     {
       "id": "agriculture",
@@ -10,7 +10,7 @@
     },
     {
       "id": "culture",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "economy",
@@ -543,6 +543,29 @@
         "xlsx": {
           "name": "ro-mitropoliti-ungrovlahiei_RO.xlsx",
           "size": 9253
+        }
+      }
+    },
+    {
+      "id": "ro-monumente-istorice-pe-judete",
+      "name": "Numărul monumentelor istorice din România pe județe",
+      "category": "culture",
+      "record_count": 42,
+      "columns": [
+        "county",
+        "monument_count"
+      ],
+      "source": "https://ro.wikipedia.org/wiki/Lista_monumentelor_istorice_din_România",
+      "updated": "2027-01",
+      "size": 4528,
+      "files": {
+        "csv": {
+          "name": "ro-monumente-istorice-pe-judete_RO.csv",
+          "size": 729
+        },
+        "xlsx": {
+          "name": "ro-monumente-istorice-pe-judete_RO.xlsx",
+          "size": 7627
         }
       }
     },

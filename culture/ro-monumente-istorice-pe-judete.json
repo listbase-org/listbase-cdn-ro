@@ -1,0 +1,204 @@
+{
+  "id": "ro-monumente-istorice-pe-judete",
+  "name": "Numărul monumentelor istorice din România pe județe",
+  "title": "Numărul monumentelor istorice din România pe județe",
+  "description": "Distribuția pe județe și în municipiul București a monumentelor istorice înscrise în Lista monumentelor istorice.",
+  "category": "culture",
+  "source": "https://ro.wikipedia.org/wiki/Lista_monumentelor_istorice_din_România",
+  "source_url": "https://ro.wikipedia.org/wiki/Lista_monumentelor_istorice_din_România",
+  "updated": "2027-01",
+  "record_count": 42,
+  "columns": [
+    {
+      "key": "county",
+      "label": "County",
+      "type": "string"
+    },
+    {
+      "key": "monument_count",
+      "label": "Monument Count",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "county": "București",
+      "monument_count": "2.676"
+    },
+    {
+      "county": "Alba",
+      "monument_count": "686"
+    },
+    {
+      "county": "Arad",
+      "monument_count": "419"
+    },
+    {
+      "county": "Argeș",
+      "monument_count": "1.021"
+    },
+    {
+      "county": "Bacău",
+      "monument_count": "366"
+    },
+    {
+      "county": "Bihor",
+      "monument_count": "456"
+    },
+    {
+      "county": "Bistrița-Năsăud",
+      "monument_count": "770"
+    },
+    {
+      "county": "Botoșani",
+      "monument_count": "510"
+    },
+    {
+      "county": "Brașov",
+      "monument_count": "986"
+    },
+    {
+      "county": "Brăila",
+      "monument_count": "180"
+    },
+    {
+      "county": "Buzău",
+      "monument_count": "869"
+    },
+    {
+      "county": "Caraș-Severin",
+      "monument_count": "832"
+    },
+    {
+      "county": "Cluj",
+      "monument_count": "1.791"
+    },
+    {
+      "county": "Constanța",
+      "monument_count": "694"
+    },
+    {
+      "county": "Covasna",
+      "monument_count": "594"
+    },
+    {
+      "county": "Călărași",
+      "monument_count": "282"
+    },
+    {
+      "county": "Dolj",
+      "monument_count": "700"
+    },
+    {
+      "county": "Dâmbovița",
+      "monument_count": "1.235"
+    },
+    {
+      "county": "Galați",
+      "monument_count": "262"
+    },
+    {
+      "county": "Giurgiu",
+      "monument_count": "539"
+    },
+    {
+      "county": "Gorj",
+      "monument_count": "502"
+    },
+    {
+      "county": "Harghita",
+      "monument_count": "743"
+    },
+    {
+      "county": "Hunedoara",
+      "monument_count": "526"
+    },
+    {
+      "county": "Ialomița",
+      "monument_count": "227"
+    },
+    {
+      "county": "Iași",
+      "monument_count": "1.634"
+    },
+    {
+      "county": "Ilfov",
+      "monument_count": "729"
+    },
+    {
+      "county": "Maramureș",
+      "monument_count": "611"
+    },
+    {
+      "county": "Mehedinți",
+      "monument_count": "569"
+    },
+    {
+      "county": "Mureș",
+      "monument_count": "1.018"
+    },
+    {
+      "county": "Neamț",
+      "monument_count": "540"
+    },
+    {
+      "county": "Olt",
+      "monument_count": "758"
+    },
+    {
+      "county": "Prahova",
+      "monument_count": "1.075"
+    },
+    {
+      "county": "Satu Mare",
+      "monument_count": "311"
+    },
+    {
+      "county": "Sibiu",
+      "monument_count": "1.058"
+    },
+    {
+      "county": "Suceava",
+      "monument_count": "519"
+    },
+    {
+      "county": "Sălaj",
+      "monument_count": "546"
+    },
+    {
+      "county": "Teleorman",
+      "monument_count": "392"
+    },
+    {
+      "county": "Timiș",
+      "monument_count": "340"
+    },
+    {
+      "county": "Tulcea",
+      "monument_count": "575"
+    },
+    {
+      "county": "Vaslui",
+      "monument_count": "438"
+    },
+    {
+      "county": "Vrancea",
+      "monument_count": "427"
+    },
+    {
+      "county": "Vâlcea",
+      "monument_count": "793"
+    }
+  ],
+  "meta": {
+    "title": "Numărul monumentelor istorice din România pe județe - Free Download",
+    "description": "Distribuția pe județe și în municipiul București a monumentelor istorice înscrise în Lista monumentelor istorice. Contains 42 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Numărul monumentelor istorice din România pe județe | ListBase",
+    "seo_description": "Download Numărul monumentelor istorice din România pe județe — 42 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 42 records / 2 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ro.wikipedia.org/wiki/Lista_monumentelor_istorice_din_România"
+    ]
+  }
+}
