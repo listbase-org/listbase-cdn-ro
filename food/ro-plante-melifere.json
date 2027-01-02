@@ -1,0 +1,548 @@
+{
+  "id": "ro-plante-melifere",
+  "name": "Plante melifere din România",
+  "title": "Plante melifere din România",
+  "description": "Principalele plante melifere din România, cu denumirile științifice, lunile de înflorire, resursele oferite albinelor (N – nectar, P – polen, M – mană) și producția de miere.",
+  "category": "food",
+  "source": "https://ro.wikipedia.org/wiki/Plante_melifere",
+  "source_url": "https://ro.wikipedia.org/wiki/Plante_melifere",
+  "updated": "2027-01",
+  "record_count": 71,
+  "columns": [
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "scientific_name",
+      "label": "Scientific Name",
+      "type": "string"
+    },
+    {
+      "key": "flowering_months",
+      "label": "Flowering Months",
+      "type": "string"
+    },
+    {
+      "key": "resources",
+      "label": "Resources",
+      "type": "string"
+    },
+    {
+      "key": "honey_yield_kg_per_ha",
+      "label": "Honey Yield Kg Per Ha",
+      "type": "number"
+    }
+  ],
+  "rows": [
+    {
+      "name": "Angelică",
+      "scientific_name": "Archangelica officinalis",
+      "flowering_months": "7 - 8",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "90"
+    },
+    {
+      "name": "Anghinare",
+      "scientific_name": "Cynara scolymus",
+      "flowering_months": "7 - 9",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "150-400"
+    },
+    {
+      "name": "Arțar / sin. : Paltin de câmp",
+      "scientific_name": "Acer platanoides",
+      "flowering_months": "4 - 5",
+      "resources": "N, P, M",
+      "honey_yield_kg_per_ha": "100-200"
+    },
+    {
+      "name": "Arțar tătăresc",
+      "scientific_name": "Acer tataricum",
+      "flowering_months": "5 - 6",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "300-600"
+    },
+    {
+      "name": "Busuioc",
+      "scientific_name": "Ocimum basilicum",
+      "flowering_months": "6 - 10",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "100-120"
+    },
+    {
+      "name": "Busuioc de miriște",
+      "scientific_name": "Stachys annua",
+      "flowering_months": "7 - 9",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "120-150"
+    },
+    {
+      "name": "Castan comestibil",
+      "scientific_name": "Castanea sativa",
+      "flowering_months": "6",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "30-120"
+    },
+    {
+      "name": "Castan salbatic",
+      "scientific_name": "Aesculus hippocastanum",
+      "flowering_months": "5 - 6",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "30-100"
+    },
+    {
+      "name": "Castravete",
+      "scientific_name": "Cucumis sativus",
+      "flowering_months": "6 - 9",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "20-100"
+    },
+    {
+      "name": "Cârmâz roșu",
+      "scientific_name": "Symphoricarpus orbiculatus",
+      "flowering_months": "7",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "100"
+    },
+    {
+      "name": "Ceapă",
+      "scientific_name": "Allium cepa",
+      "flowering_months": "6 - 7",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "70-150"
+    },
+    {
+      "name": "Cenușar",
+      "scientific_name": "Ailanthus altissima",
+      "flowering_months": "6 - 7",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "300"
+    },
+    {
+      "name": "Cicoare",
+      "scientific_name": "Cichorium intybus",
+      "flowering_months": "7 - 10",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "100"
+    },
+    {
+      "name": "Cimbrișor",
+      "scientific_name": "Thymus serpyllum",
+      "flowering_months": "6 - 10",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "200"
+    },
+    {
+      "name": "Coriandru",
+      "scientific_name": "Coriandrum sativum",
+      "flowering_months": "6 - 7",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "100-500"
+    },
+    {
+      "name": "Crușin",
+      "scientific_name": "Rhamnus frangula",
+      "flowering_months": "5 - 7",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "35-100"
+    },
+    {
+      "name": "Dovleac alb",
+      "scientific_name": "Cucurbita maxima",
+      "flowering_months": "6 - 9",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "75-105"
+    },
+    {
+      "name": "Dovlecel",
+      "scientific_name": "Cucurbita pepo",
+      "flowering_months": "6 - 9",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "50-100"
+    },
+    {
+      "name": "Facelia",
+      "scientific_name": "Phacelia tanacetifolia",
+      "flowering_months": "5 -10",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "300-1000"
+    },
+    {
+      "name": "Fenicul",
+      "scientific_name": "Foeniculum vulgare",
+      "flowering_months": "7 -8",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "25-100"
+    },
+    {
+      "name": "Floarea-soarelui",
+      "scientific_name": "Helianthus annuus",
+      "flowering_months": "6 - 9",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "40-100"
+    },
+    {
+      "name": "Glădiță",
+      "scientific_name": "Gleditschia triacanthos",
+      "flowering_months": "6",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "250"
+    },
+    {
+      "name": "Hrișcă",
+      "scientific_name": "Polygonum fagopyrum",
+      "flowering_months": "7 - 8",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "50-60"
+    },
+    {
+      "name": "Iarba șarpelui",
+      "scientific_name": "Echium vulgare",
+      "flowering_months": "6 - 9",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "380-400"
+    },
+    {
+      "name": "Iarbă neagră",
+      "scientific_name": "Calluna vulgaris",
+      "flowering_months": "7 - 9",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "200"
+    },
+    {
+      "name": "Isma broaștei",
+      "scientific_name": "Mentha aquatica",
+      "flowering_months": "6 - 10",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "220"
+    },
+    {
+      "name": "Izmă creață",
+      "scientific_name": "Mentha crispa",
+      "flowering_months": "7 - 8",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "100"
+    },
+    {
+      "name": "Isop",
+      "scientific_name": "Hyssopus officinalis",
+      "flowering_months": "7 - 8",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "50-100"
+    },
+    {
+      "name": "Jaleș",
+      "scientific_name": "Stachys officinalis",
+      "flowering_months": "5 - 7",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "100-200"
+    },
+    {
+      "name": "Jaleș de baltă",
+      "scientific_name": "Stachys palustris",
+      "flowering_months": "7 - 9",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "100-150"
+    },
+    {
+      "name": "Jugastru",
+      "scientific_name": "Acer campestre",
+      "flowering_months": "5 - 6",
+      "resources": "N, P, M",
+      "honey_yield_kg_per_ha": "200-400"
+    },
+    {
+      "name": "Levănțică",
+      "scientific_name": "Lavandula spica",
+      "flowering_months": "7 - 9",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "50-100"
+    },
+    {
+      "name": "Limba mielului",
+      "scientific_name": "Borago officinalis",
+      "flowering_months": "6 - 7",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "250-300"
+    },
+    {
+      "name": "Lucernă",
+      "scientific_name": "Medicago sativa",
+      "flowering_months": "5 - 10",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "25-200"
+    },
+    {
+      "name": "Lupin peren",
+      "scientific_name": "Lupinus perennis",
+      "flowering_months": "5 - 6",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "100-120"
+    },
+    {
+      "name": "Mătăciune moldovenească",
+      "scientific_name": "Dracocephalum moldavica",
+      "flowering_months": "7 - 8",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "300-400"
+    },
+    {
+      "name": "Mentă",
+      "scientific_name": "Mentha piperita",
+      "flowering_months": "7 - 8",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "100-200"
+    },
+    {
+      "name": "Oțetar galben",
+      "scientific_name": "Koelreuteria paniculata",
+      "flowering_months": "6 - 8",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "100-200"
+    },
+    {
+      "name": "Paltin de munte",
+      "scientific_name": "Acer pseudoplatanus",
+      "flowering_months": "4 - 5",
+      "resources": "N, P, M",
+      "honey_yield_kg_per_ha": "200-300"
+    },
+    {
+      "name": "Păducel",
+      "scientific_name": "Crataegus monogyna",
+      "flowering_months": "5 - 6",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "35-100"
+    },
+    {
+      "name": "Pălămidă",
+      "scientific_name": "Cisium arvense",
+      "flowering_months": "6 - 8",
+      "resources": "N",
+      "honey_yield_kg_per_ha": "100"
+    },
+    {
+      "name": "Păpădie",
+      "scientific_name": "Taraxacum officinalis",
+      "flowering_months": "4 - 10",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "200"
+    },
+    {
+      "name": "Pepene verde furajer",
+      "scientific_name": "Colocynthis citrullus",
+      "flowering_months": "6 - 9",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "40-100"
+    },
+    {
+      "name": "Rapiță",
+      "scientific_name": "Brassica napus",
+      "flowering_months": "5 - 6",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "35-100"
+    },
+    {
+      "name": "Roiniță",
+      "scientific_name": "Melissa officinalis",
+      "flowering_months": "6 - 8",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "100-150"
+    },
+    {
+      "name": "Salcâm",
+      "scientific_name": "Robinia pseudacacia",
+      "flowering_months": "5 - 6",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "1000"
+    },
+    {
+      "name": "Salcâm japonez",
+      "scientific_name": "Sophora japonica",
+      "flowering_months": "7 - 8",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "300-350"
+    },
+    {
+      "name": "Salcie albă",
+      "scientific_name": "Salix alba",
+      "flowering_months": "3 - 4",
+      "resources": "N, P, M",
+      "honey_yield_kg_per_ha": "100-120"
+    },
+    {
+      "name": "Salcie căprească",
+      "scientific_name": "Salix caprea",
+      "flowering_months": "3 - 4",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "100-200"
+    },
+    {
+      "name": "Salvie",
+      "scientific_name": "Salvia nemorosa",
+      "flowering_months": "7 - 8",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "300"
+    },
+    {
+      "name": "Salvie de câmp",
+      "scientific_name": "Salvia pratensis",
+      "flowering_months": "5 - 7",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "280"
+    },
+    {
+      "name": "Sălcioară",
+      "scientific_name": "Elaeagnus angustifolia",
+      "flowering_months": "6",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "100"
+    },
+    {
+      "name": "Scaiul dracului",
+      "scientific_name": "Eryngium campestre",
+      "flowering_months": "7 - 8",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "100-150"
+    },
+    {
+      "name": "Soc",
+      "scientific_name": "Sambucus nigra",
+      "flowering_months": "6 - 7",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "80"
+    },
+    {
+      "name": "Sparcetă",
+      "scientific_name": "Onobrychis viciaefolia",
+      "flowering_months": "6 - 8",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "120-300"
+    },
+    {
+      "name": "Sulfină albă",
+      "scientific_name": "Melilotus albus",
+      "flowering_months": "7 - 9",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "200-500"
+    },
+    {
+      "name": "Sulfină galbenă",
+      "scientific_name": "Melilotus officinalis",
+      "flowering_months": "7 - 9",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "150-300"
+    },
+    {
+      "name": "Talpa gâștei",
+      "scientific_name": "Leonurus cardiaca",
+      "flowering_months": "7 - 8",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "200-400"
+    },
+    {
+      "name": "Tei argintiu",
+      "scientific_name": "Tilia tomentosa",
+      "flowering_months": "6 - 7",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "1200"
+    },
+    {
+      "name": "Tei cu frunza mare",
+      "scientific_name": "Tilia platyphyllos",
+      "flowering_months": "6 -7",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "800"
+    },
+    {
+      "name": "Tei pucios",
+      "scientific_name": "Tilia cordata",
+      "flowering_months": "6 - 7",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "1000"
+    },
+    {
+      "name": "Trandafir",
+      "scientific_name": "Rosa",
+      "flowering_months": "5 - 6",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "550-650"
+    },
+    {
+      "name": "Trifoi alb",
+      "scientific_name": "Trifolium repens",
+      "flowering_months": "5 - 10",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "100-250"
+    },
+    {
+      "name": "Trifoi hibrid",
+      "scientific_name": "Trifolium hybridum",
+      "flowering_months": "5 - 10",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "120"
+    },
+    {
+      "name": "Trifoiaș",
+      "scientific_name": "Trifolium fragiferum",
+      "flowering_months": "6 - 9",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "100"
+    },
+    {
+      "name": "Urzică moartă",
+      "scientific_name": "Lamium album",
+      "flowering_months": "5 - 7",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "50-150"
+    },
+    {
+      "name": "Urzicuță",
+      "scientific_name": "Lamium purpureum",
+      "flowering_months": "3 - 10",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "50-200"
+    },
+    {
+      "name": "Zălog",
+      "scientific_name": "Salix cinerea",
+      "flowering_months": "3 - 4",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "100-120"
+    },
+    {
+      "name": "Zburătoare / Răscoage",
+      "scientific_name": "Epilobium angustifolium",
+      "flowering_months": "7 - 8",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "100 - 600"
+    },
+    {
+      "name": "Zmeur",
+      "scientific_name": "Rubus idaeus",
+      "flowering_months": "6 - 8",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "50-200"
+    },
+    {
+      "name": "Ceară",
+      "scientific_name": "Asclepias syriaca",
+      "flowering_months": "7 - 8",
+      "resources": "N, P",
+      "honey_yield_kg_per_ha": "600"
+    }
+  ],
+  "meta": {
+    "title": "Plante melifere din România - Free Download",
+    "description": "Principalele plante melifere din România, cu denumirile științifice, lunile de înflorire, resursele oferite albinelor (N – nectar, P – polen, M – mană) și producția de miere. Contains 71 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Plante melifere din România | ListBase",
+    "seo_description": "Download Plante melifere din România — 71 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 71 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ro.wikipedia.org/wiki/Plante_melifere"
+    ]
+  }
+}
