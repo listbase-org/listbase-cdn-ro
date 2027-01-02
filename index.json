@@ -1,8 +1,8 @@
 {
   "lang": "ro",
-  "generated": "2027-01-02T02:17:20.147Z",
-  "total_datasets": 637,
-  "total_records": 177693,
+  "generated": "2027-01-02T02:17:31.790Z",
+  "total_datasets": 638,
+  "total_records": 177862,
   "categories": [
     {
       "id": "agriculture",
@@ -26,7 +26,7 @@
     },
     {
       "id": "environment",
-      "dataset_count": 12
+      "dataset_count": 13
     },
     {
       "id": "finance",
@@ -2974,6 +2974,32 @@
         "xlsx": {
           "name": "ro-telenovele-si-seriale_RO.xlsx",
           "size": 11775
+        }
+      }
+    },
+    {
+      "id": "ro-arii-protejate-monumente-ale-naturii",
+      "name": "Arii protejate din România declarate monumente ale naturii",
+      "category": "environment",
+      "record_count": 169,
+      "columns": [
+        "county",
+        "name",
+        "location",
+        "type",
+        "area_ha"
+      ],
+      "source": "https://ro.wikipedia.org/wiki/Lista_ariilor_protejate_din_România_declarate_monumente_ale_naturii",
+      "updated": "2027-01",
+      "size": 30987,
+      "files": {
+        "csv": {
+          "name": "ro-arii-protejate-monumente-ale-naturii_RO.csv",
+          "size": 12905
+        },
+        "xlsx": {
+          "name": "ro-arii-protejate-monumente-ale-naturii_RO.xlsx",
+          "size": 13720
         }
       }
     },

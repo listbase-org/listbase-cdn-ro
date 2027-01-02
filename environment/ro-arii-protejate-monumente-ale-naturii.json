@@ -1,0 +1,1234 @@
+{
+  "id": "ro-arii-protejate-monumente-ale-naturii",
+  "name": "Arii protejate din România declarate monumente ale naturii",
+  "title": "Arii protejate din România declarate monumente ale naturii",
+  "description": "Lista monumentelor naturii protejate din România, cu județul, localizarea, tipul și suprafața fiecărei arii.",
+  "category": "environment",
+  "source": "https://ro.wikipedia.org/wiki/Lista_ariilor_protejate_din_România_declarate_monumente_ale_naturii",
+  "source_url": "https://ro.wikipedia.org/wiki/Lista_ariilor_protejate_din_România_declarate_monumente_ale_naturii",
+  "updated": "2027-01",
+  "record_count": 169,
+  "columns": [
+    {
+      "key": "county",
+      "label": "County",
+      "type": "string"
+    },
+    {
+      "key": "name",
+      "label": "Name",
+      "type": "string"
+    },
+    {
+      "key": "location",
+      "label": "Location",
+      "type": "string"
+    },
+    {
+      "key": "type",
+      "label": "Type",
+      "type": "string"
+    },
+    {
+      "key": "area_ha",
+      "label": "Area Ha",
+      "type": "string"
+    }
+  ],
+  "rows": [
+    {
+      "county": "Alba",
+      "name": "Avenul din Hoanca Urzicarului",
+      "location": "Satul Vârtop",
+      "type": "speologic",
+      "area_ha": "1,50"
+    },
+    {
+      "county": "Alba",
+      "name": "Izbucul Mătișești",
+      "location": "Satul Mătișești",
+      "type": "speologic",
+      "area_ha": "0,20"
+    },
+    {
+      "county": "Alba",
+      "name": "Masa Jidovului",
+      "location": "Satul Tău Bistra",
+      "type": "geologic",
+      "area_ha": "0,20"
+    },
+    {
+      "county": "Alba",
+      "name": "Izbucul Tăuzului",
+      "location": "Satul Hodobana , comuna Arieșeni",
+      "type": "geologic",
+      "area_ha": "1"
+    },
+    {
+      "county": "Alba",
+      "name": "Piatra Corbului (Roșia Montană)",
+      "location": "Comuna Roșia Montană",
+      "type": "geologic",
+      "area_ha": "5"
+    },
+    {
+      "county": "Alba",
+      "name": "Piatra Despicată",
+      "location": "Comuna Roșia Montană",
+      "type": "geologic",
+      "area_ha": "0,20"
+    },
+    {
+      "county": "Alba",
+      "name": "Piatra Varului",
+      "location": "Comuna Meteș",
+      "type": "geologic",
+      "area_ha": "1"
+    },
+    {
+      "county": "Arad",
+      "name": "Peștera Valea Morii",
+      "location": "Comuna Moneasa",
+      "type": "speologic",
+      "area_ha": "5"
+    },
+    {
+      "county": "Argeș",
+      "name": "Calcarul numulitic de la Albești",
+      "location": "Satul Albești",
+      "type": "geologic și paleontologic",
+      "area_ha": "1,50"
+    },
+    {
+      "county": "Argeș",
+      "name": "Granitul de la Albești",
+      "location": "Satul Albești",
+      "type": "geologic",
+      "area_ha": "0,50"
+    },
+    {
+      "county": "Argeș",
+      "name": "Lacul Buda",
+      "location": "Comuna Nucșoara",
+      "type": "mixt",
+      "area_ha": "0,40"
+    },
+    {
+      "county": "Argeș",
+      "name": "Lacul Galbena IV",
+      "location": "Comunele Nucșoara , Rucăr",
+      "type": "mixt",
+      "area_ha": "0,20"
+    },
+    {
+      "county": "Argeș",
+      "name": "Lacul Hârtop I",
+      "location": "Comunele Nucșoara , Rucăr",
+      "type": "mixt",
+      "area_ha": "0,30"
+    },
+    {
+      "county": "Argeș",
+      "name": "Lacul Hârtop II",
+      "location": "Comunele Nucșoara , Rucăr",
+      "type": "mixt",
+      "area_ha": "0,35"
+    },
+    {
+      "county": "Argeș",
+      "name": "Lacul Hârtop V",
+      "location": "Comunele Nucșoara , Rucăr",
+      "type": "mixt",
+      "area_ha": "1"
+    },
+    {
+      "county": "Argeș",
+      "name": "Lacul Iezer, Munții Făgăraș",
+      "location": "Comuna Nucșoara",
+      "type": "mixt",
+      "area_ha": "0,60"
+    },
+    {
+      "county": "Argeș",
+      "name": "Lacul Izvorul-Mușeteică",
+      "location": "Comuna Nucșoara",
+      "type": "mixt",
+      "area_ha": "0,30"
+    },
+    {
+      "county": "Argeș",
+      "name": "Lacul Jgheburoasa",
+      "location": "Comunele Nucșoara , Rucăr",
+      "type": "mixt",
+      "area_ha": "2"
+    },
+    {
+      "county": "Argeș",
+      "name": "Lacul Mănăstirii",
+      "location": "Comuna Nucșoara",
+      "type": "mixt",
+      "area_ha": "0,60"
+    },
+    {
+      "county": "Argeș",
+      "name": "Lacul Scărișoara Galbenă",
+      "location": "Comuna Nucșoara",
+      "type": "mixt",
+      "area_ha": "2"
+    },
+    {
+      "county": "Argeș",
+      "name": "Lacul Valea Rea",
+      "location": "Comunele Nucșoara , Rucăr",
+      "type": "mixt",
+      "area_ha": "0,50"
+    },
+    {
+      "county": "Argeș",
+      "name": "Lacul Zârna",
+      "location": "Comuna Nucșoara",
+      "type": "mixt",
+      "area_ha": "0,50"
+    },
+    {
+      "county": "Argeș",
+      "name": "Locul fosilifer Suslănești",
+      "location": "Satul Suslănești",
+      "type": "paleontologic",
+      "area_ha": "3,50"
+    },
+    {
+      "county": "Bacău",
+      "name": "Cineritele de Nutasca - Ruseni",
+      "location": "Comuna Cleja",
+      "type": "geologic",
+      "area_ha": "0,10"
+    },
+    {
+      "county": "Bacău",
+      "name": "Calcarele cu Litothamnius",
+      "location": "Satul Cireșoaia",
+      "type": "geologic",
+      "area_ha": "0,10"
+    },
+    {
+      "county": "Bacău",
+      "name": "Punctul fosilifer Cârligata",
+      "location": "Comuna Mărgineni",
+      "type": "paleontologic",
+      "area_ha": "0,10"
+    },
+    {
+      "county": "Bacău",
+      "name": "Punctul fosilifer La Runc",
+      "location": "Comuna Gura Văii",
+      "type": "paleontologic",
+      "area_ha": "0,10"
+    },
+    {
+      "county": "Bacău",
+      "name": "Strate tip pentru „Formațiunea de Pietrosu”",
+      "location": "Comuna Mărgineni",
+      "type": "paleontologic",
+      "area_ha": "0,10"
+    },
+    {
+      "county": "Bacău",
+      "name": "Strate tip pentru „Formațiunea de Supan”",
+      "location": "Orașul Comănești",
+      "type": "paleontologic",
+      "area_ha": "0,10"
+    },
+    {
+      "county": "Bihor",
+      "name": "Avenul Câmpeneasa",
+      "location": "Orașul Vașcău",
+      "type": "speologic",
+      "area_ha": "1"
+    },
+    {
+      "county": "Bihor",
+      "name": "Groapa Ruginoasa - Valea Seacă",
+      "location": "Orașul Nucet",
+      "type": "geologic",
+      "area_ha": "20,40"
+    },
+    {
+      "county": "Bihor",
+      "name": "Peștera Farcu",
+      "location": "Comuna Roșia",
+      "type": "speologic",
+      "area_ha": "0,10"
+    },
+    {
+      "county": "Bihor",
+      "name": "Peștera Igrița",
+      "location": "Comuna Aștileu",
+      "type": "speologic",
+      "area_ha": "0,10"
+    },
+    {
+      "county": "Bihor",
+      "name": "Peștera Osoi",
+      "location": "Comuna Vârciorog",
+      "type": "speologic",
+      "area_ha": "0,10"
+    },
+    {
+      "county": "Bihor",
+      "name": "Peștera Vacii",
+      "location": "Comuna Roșia",
+      "type": "speologic",
+      "area_ha": "0,10"
+    },
+    {
+      "county": "Bistrița-Năsăud",
+      "name": "Rezervația naturală Comarnic",
+      "location": "Comuna Livezile",
+      "type": "paleontologic",
+      "area_ha": "5"
+    },
+    {
+      "county": "Bistrița-Năsăud",
+      "name": "Masivul de sare de la Sărățel",
+      "location": "Satul Sărățel",
+      "type": "geologic",
+      "area_ha": "5"
+    },
+    {
+      "county": "Bistrița-Năsăud",
+      "name": "Peștera din Valea Cobășelului",
+      "location": "Comuna Șanț",
+      "type": "speologic",
+      "area_ha": "1"
+    },
+    {
+      "county": "Bistrița-Năsăud",
+      "name": "Râpa Verde",
+      "location": "Satul Budacu de Sus",
+      "type": "geologic",
+      "area_ha": "1"
+    },
+    {
+      "county": "Bistrița-Năsăud",
+      "name": "Râpa cu păpuși",
+      "location": "Satul Domnești",
+      "type": "geologic",
+      "area_ha": "2"
+    },
+    {
+      "county": "Bistrița-Năsăud",
+      "name": "Vulcanii noroioși „La Gloduri”",
+      "location": "Comuna Monor",
+      "type": "geologic",
+      "area_ha": "2"
+    },
+    {
+      "county": "Bistrița-Năsăud",
+      "name": "Zăvoaiele Borcutului",
+      "location": "Comuna Romuli",
+      "type": "hidrogeologic",
+      "area_ha": "1"
+    },
+    {
+      "county": "Brașov",
+      "name": "Cheile Zărneștiului",
+      "location": "Comuna Moieciu",
+      "type": "geologic",
+      "area_ha": "109,80"
+    },
+    {
+      "county": "Brașov",
+      "name": "Cheile Văii Mari - Dopca",
+      "location": "Comunele Apața , Hoghiz , Racoș",
+      "type": "geologic și geomorfologic",
+      "area_ha": "4"
+    },
+    {
+      "county": "Brașov",
+      "name": "Coloanele de bazalt de la Piatra Cioplită",
+      "location": "Comuna Comăna",
+      "type": "geologic",
+      "area_ha": "1"
+    },
+    {
+      "county": "Brașov",
+      "name": "Coloanele de bazalt de la Racoș",
+      "location": "Comuna Racoș",
+      "type": "geologic",
+      "area_ha": "1,10"
+    },
+    {
+      "county": "Brașov",
+      "name": "Stânca bazaltică de la Rupea",
+      "location": "Orașul Rupea",
+      "type": "geologic",
+      "area_ha": "9"
+    },
+    {
+      "county": "Brașov",
+      "name": "Locul fosilifer Carhaga",
+      "location": "Comuna Racoș",
+      "type": "paleontologic",
+      "area_ha": "1,60"
+    },
+    {
+      "county": "Brașov",
+      "name": "Locul fosilifer Ormeniș",
+      "location": "Comuna Ormeniș",
+      "type": "paleontologic",
+      "area_ha": "4"
+    },
+    {
+      "county": "Brașov",
+      "name": "Locul fosilifer de la Vama Strunga",
+      "location": "Comunele Moieciu , Moroeni",
+      "type": "paleontologic",
+      "area_ha": "10"
+    },
+    {
+      "county": "Brașov",
+      "name": "Locul fosilifer Purcăreni",
+      "location": "Comuna Tărlungeni",
+      "type": "paleontologic",
+      "area_ha": "0,20"
+    },
+    {
+      "county": "Brașov",
+      "name": "Peștera Liliecilor (Rucăr-Bran)",
+      "location": "Comuna Moieciu",
+      "type": "speologic",
+      "area_ha": "4,78"
+    },
+    {
+      "county": "Brașov",
+      "name": "Peștera Bârlogul Ursului",
+      "location": "Comunele Apața , Racoș",
+      "type": "speologic",
+      "area_ha": "1"
+    },
+    {
+      "county": "Brașov",
+      "name": "Peștera Valea Cetății",
+      "location": "Orașul Râșnov",
+      "type": "speologic",
+      "area_ha": "1"
+    },
+    {
+      "county": "Brașov",
+      "name": "Vulcanii Noroioși de la Băile Homorod",
+      "location": "Comuna Homorod",
+      "type": "geologic",
+      "area_ha": "0,10"
+    },
+    {
+      "county": "Buzău",
+      "name": "Focul Viu - Lopătari",
+      "location": "Comuna Lopătari",
+      "type": "geologic",
+      "area_ha": "0,03"
+    },
+    {
+      "county": "Buzău",
+      "name": "Piatra Albă „La Grunj”",
+      "location": "Comuna Mânzălești",
+      "type": "geologic",
+      "area_ha": "0,025"
+    },
+    {
+      "county": "Buzău",
+      "name": "Chihlimbarul de Buzău",
+      "location": "Comuna Colți",
+      "type": "geologic și paleontologic",
+      "area_ha": "2,52"
+    },
+    {
+      "county": "Buzău",
+      "name": "Blocurile de calcar de la Bădila",
+      "location": "Comuna Viperești",
+      "type": "geologic și paleontoologic",
+      "area_ha": "1"
+    },
+    {
+      "county": "Buzău",
+      "name": "Sarea lui Buzău",
+      "location": "Comuna Viperești",
+      "type": "geologic",
+      "area_ha": "1,77"
+    },
+    {
+      "county": "Caraș-Severin",
+      "name": "Dealul Petrolea - Cuptoare",
+      "location": "Comuna Cornea",
+      "type": "mixt",
+      "area_ha": "5"
+    },
+    {
+      "county": "Caraș-Severin",
+      "name": "Locul fosilifer de la Apadia",
+      "location": "Satul Apadia",
+      "type": "paleontologic",
+      "area_ha": "1"
+    },
+    {
+      "county": "Caraș-Severin",
+      "name": "Locul fosilifer de la Delinești",
+      "location": "Satul Delinești",
+      "type": "paleontologic",
+      "area_ha": "4"
+    },
+    {
+      "county": "Caraș-Severin",
+      "name": "Locul fosilifer de la Ezeriș",
+      "location": "Satul Ezeriș",
+      "type": "paleontologic",
+      "area_ha": "2"
+    },
+    {
+      "county": "Caraș-Severin",
+      "name": "Locul fosilifer de la Globu Craiovei",
+      "location": "Satul Globu Craiovei",
+      "type": "paleontologic",
+      "area_ha": "2"
+    },
+    {
+      "county": "Caraș-Severin",
+      "name": "Locul fosilifer de la Petroșnița",
+      "location": "Satul Petroșnița",
+      "type": "paleontologic",
+      "area_ha": "3"
+    },
+    {
+      "county": "Caraș-Severin",
+      "name": "Locul fosilifer de la Soceni",
+      "location": "Satul Soceni",
+      "type": "paleontologic",
+      "area_ha": "0,40"
+    },
+    {
+      "county": "Caraș-Severin",
+      "name": "Locul fosilifer de la Târnova",
+      "location": "Satul Târnova",
+      "type": "paleontologic",
+      "area_ha": "2"
+    },
+    {
+      "county": "Caraș-Severin",
+      "name": "Locul fosilifer de la Tirol",
+      "location": "Satul Tirol",
+      "type": "paleontologic",
+      "area_ha": "0,50"
+    },
+    {
+      "county": "Caraș-Severin",
+      "name": "Locul fosilifer de la Valeapai",
+      "location": "Satul Valeapai",
+      "type": "paleontologic",
+      "area_ha": "2"
+    },
+    {
+      "county": "Caraș-Severin",
+      "name": "Locul fosilifer de la Zorlențu Mare",
+      "location": "Satul Zorlențu Mare",
+      "type": "paleontologic",
+      "area_ha": "3"
+    },
+    {
+      "county": "Caraș-Severin",
+      "name": "Râpa Neagră",
+      "location": "Comuna Mehadia",
+      "type": "mixt",
+      "area_ha": "5"
+    },
+    {
+      "county": "Caraș-Severin",
+      "name": "Peștera Comarnic",
+      "location": "Comuna Carașova",
+      "type": "geologic",
+      "area_ha": "0,10"
+    },
+    {
+      "county": "Caraș-Severin",
+      "name": "Peștera Popovăț",
+      "location": "Comuna Carașova",
+      "type": "geologic",
+      "area_ha": "0,10"
+    },
+    {
+      "county": "Caraș-Severin",
+      "name": "Sfinxul Bănățean",
+      "location": "Comuna Topleț",
+      "type": "geomorfologic",
+      "area_ha": "0,50"
+    },
+    {
+      "county": "Caraș-Severin",
+      "name": "Valea Greațca",
+      "location": "Comuna Mehadia",
+      "type": "geomorfologic",
+      "area_ha": "9"
+    },
+    {
+      "county": "Cluj",
+      "name": "Cariera Corabia",
+      "location": "Satul Someșu Rece",
+      "type": "geologic",
+      "area_ha": "2"
+    },
+    {
+      "county": "Cluj",
+      "name": "Gipsurile de la Leghia",
+      "location": "Satul Leghia",
+      "type": "geologic",
+      "area_ha": "1"
+    },
+    {
+      "county": "Cluj",
+      "name": "Locul fosilifer Coruș",
+      "location": "Satul Corușu",
+      "type": "paleontologic",
+      "area_ha": "2"
+    },
+    {
+      "county": "Cluj",
+      "name": "Peștera din Piatra Ponorului",
+      "location": "Satul Mărgău",
+      "type": "geologic",
+      "area_ha": "2"
+    },
+    {
+      "county": "Cluj",
+      "name": "Peștera Vârfurașu",
+      "location": "Comuna Mărgău",
+      "type": "geologic și speologic",
+      "area_ha": "1"
+    },
+    {
+      "county": "Cluj",
+      "name": "Peștera Mare de pe Valea Firei",
+      "location": "Comuna Mărgău",
+      "type": "speologic",
+      "area_ha": "2"
+    },
+    {
+      "county": "Constanța",
+      "name": "Peștera Limanu",
+      "location": "Comuna Limanu",
+      "type": "speologic",
+      "area_ha": "1"
+    },
+    {
+      "county": "Constanța",
+      "name": "Locul fosilifer Aliman",
+      "location": "Comuna Aliman",
+      "type": "paleontologic",
+      "area_ha": "15"
+    },
+    {
+      "county": "Constanța",
+      "name": "Locul fosilifer Cernavodă",
+      "location": "Orașul Cernavodă",
+      "type": "paleontologic",
+      "area_ha": "3"
+    },
+    {
+      "county": "Constanța",
+      "name": "Locul fosilifer Movila Banului",
+      "location": "Municipiul Mangalia",
+      "type": "paleontologic",
+      "area_ha": "4"
+    },
+    {
+      "county": "Constanța",
+      "name": "Locul fosilifer Seimenii Mari",
+      "location": "Comuna Seimeni",
+      "type": "paleontologic",
+      "area_ha": "0,50"
+    },
+    {
+      "county": "Constanța",
+      "name": "Peștera Gura Dobrogei",
+      "location": "Comuna Târgușor",
+      "type": "speologic",
+      "area_ha": "5"
+    },
+    {
+      "county": "Constanța",
+      "name": "Peștera La Adam",
+      "location": "Comuna Târgușor",
+      "type": "speologic",
+      "area_ha": "5"
+    },
+    {
+      "county": "Constanța",
+      "name": "Locul fosilifer Credința",
+      "location": "Comuna Cobadin",
+      "type": "paleontologic",
+      "area_ha": "6"
+    },
+    {
+      "county": "Constanța",
+      "name": "Pereții calcaroși de la Petroșani",
+      "location": "Comuna Deleni",
+      "type": "geologic",
+      "area_ha": "4,80"
+    },
+    {
+      "county": "Constanța",
+      "name": "Reciful Neojurasic de la Topalu",
+      "location": "Satul Topalu",
+      "type": "paleontologic",
+      "area_ha": "8"
+    },
+    {
+      "county": "Dâmbovița",
+      "name": "Peștera - Cocora (Valea Horoabei - Cocora)",
+      "location": "Comuna Moroeni",
+      "type": "mixt",
+      "area_ha": "304"
+    },
+    {
+      "county": "Dâmbovița",
+      "name": "Peștera Răteiului",
+      "location": "Comuna Moroeni",
+      "type": "speologic",
+      "area_ha": "1,50"
+    },
+    {
+      "county": "Gorj",
+      "name": "Dealul Gornăcelu",
+      "location": "Satul Gornăcel",
+      "type": "mixt",
+      "area_ha": "1"
+    },
+    {
+      "county": "Gorj",
+      "name": "Izbucul Jaleșului",
+      "location": "Comuna Runcu",
+      "type": "geologic",
+      "area_ha": "20"
+    },
+    {
+      "county": "Gorj",
+      "name": "Izvoarele Izvernei",
+      "location": "Satul Isvarna",
+      "type": "mixt",
+      "area_ha": "500"
+    },
+    {
+      "county": "Gorj",
+      "name": "Izvoarele minerale Săcelu",
+      "location": "Comuna Săcelu",
+      "type": "mixt",
+      "area_ha": "1"
+    },
+    {
+      "county": "Gorj",
+      "name": "Peștera Martel",
+      "location": "Comuna Padeș",
+      "type": "speologic",
+      "area_ha": "2"
+    },
+    {
+      "county": "Gorj",
+      "name": "Peștera Muierilor",
+      "location": "Comuna Baia de Fier",
+      "type": "speologic",
+      "area_ha": "19"
+    },
+    {
+      "county": "Gorj",
+      "name": "Peștera Iedului",
+      "location": "Comuna Baia de Fier",
+      "type": "speologic",
+      "area_ha": "1"
+    },
+    {
+      "county": "Gorj",
+      "name": "Peștera Lazului",
+      "location": "Comuna Padeș",
+      "type": "speologic",
+      "area_ha": "2"
+    },
+    {
+      "county": "Gorj",
+      "name": "Peștera Gura Plaiului",
+      "location": "Satul Topești",
+      "type": "speologic",
+      "area_ha": "10"
+    },
+    {
+      "county": "Gorj",
+      "name": "Piatra Andreaua",
+      "location": "Satul Sohodol",
+      "type": "geologic și peisagistic",
+      "area_ha": "1"
+    },
+    {
+      "county": "Gorj",
+      "name": "Piatra Buha",
+      "location": "Comuna Săcelu",
+      "type": "geologic și peisagistic",
+      "area_ha": "1"
+    },
+    {
+      "county": "Gorj",
+      "name": "Piatra Biserica Dracilor",
+      "location": "Satul Blahnița de Sus",
+      "type": "speologic",
+      "area_ha": "1"
+    },
+    {
+      "county": "Gorj",
+      "name": "Stâncile Rafailă",
+      "location": "Orașul Bumbești-Jiu",
+      "type": "geologic și peisagistic",
+      "area_ha": "1"
+    },
+    {
+      "county": "Gorj",
+      "name": "Sfinxul Lainicilor",
+      "location": "Orașul Bumbești-Jiu",
+      "type": "geologic și peisagistic",
+      "area_ha": "1"
+    },
+    {
+      "county": "Harghita",
+      "name": "Avenul Licaș",
+      "location": "Satul Lacu Roșu",
+      "type": "geologic",
+      "area_ha": "5"
+    },
+    {
+      "county": "Harghita",
+      "name": "Cascada de apă termală Toplița",
+      "location": "Orașul Toplița",
+      "type": "peisagistic",
+      "area_ha": "0,50"
+    },
+    {
+      "county": "Harghita",
+      "name": "Dealul Melcului (Firtuș)",
+      "location": "Comuna Corund",
+      "type": "geologic",
+      "area_ha": "8"
+    },
+    {
+      "county": "Harghita",
+      "name": "Muntele de sare Praid",
+      "location": "Comuna Praid",
+      "type": "geologic",
+      "area_ha": "60"
+    },
+    {
+      "county": "Harghita",
+      "name": "Peștera Șugău",
+      "location": "Comuna Suseni",
+      "type": "mixt",
+      "area_ha": "17"
+    },
+    {
+      "county": "Harghita",
+      "name": "Rezervația geologică de la Sâncrăieni",
+      "location": "Comuna Sâncrăieni",
+      "type": "geologic și peisagistic",
+      "area_ha": "10"
+    },
+    {
+      "county": "Harghita",
+      "name": "Vulcanii noroioși de la Filiaș",
+      "location": "Orașul Cristuru Secuiesc",
+      "type": "botanic și geologic",
+      "area_ha": "1"
+    },
+    {
+      "county": "Hunedoara",
+      "name": "Peștera Cizmei",
+      "location": "Comuna Ribița",
+      "type": "speologic",
+      "area_ha": "0,1"
+    },
+    {
+      "county": "Hunedoara",
+      "name": "Podul natural de la Grohot",
+      "location": "Comuna Bulzeștii de Sus",
+      "type": "geologic și botanic",
+      "area_ha": "1"
+    },
+    {
+      "county": "Iași",
+      "name": "Locul fosilifer Băiceni",
+      "location": "Satul Băiceni",
+      "type": "paleontologic",
+      "area_ha": "3,23"
+    },
+    {
+      "county": "Maramureș",
+      "name": "Lacul Albastru",
+      "location": "Orașul Baia Sprie",
+      "type": "habitat acvatic",
+      "area_ha": "0,50"
+    },
+    {
+      "county": "Maramureș",
+      "name": "Coloanele de la Limpedea",
+      "location": "Municipiul Baia Mare",
+      "type": "geologic",
+      "area_ha": "3"
+    },
+    {
+      "county": "Maramureș",
+      "name": "Izvorul Bătrâna",
+      "location": "Satul Moisei",
+      "type": "mixt",
+      "area_ha": "0,50"
+    },
+    {
+      "county": "Maramureș",
+      "name": "Peștera cu Oase de la Poiana Botizii",
+      "location": "Comuna Băiuț",
+      "type": "speologic",
+      "area_ha": "0,50"
+    },
+    {
+      "county": "Maramureș",
+      "name": "Peștera Vălenii Șomcutei",
+      "location": "Orașul Șomcuta Mare",
+      "type": "speologic",
+      "area_ha": "5"
+    },
+    {
+      "county": "Maramureș",
+      "name": "Peștera Boiu Mare",
+      "location": "Comuna Boiu Mare",
+      "type": "speologic",
+      "area_ha": "0,50"
+    },
+    {
+      "county": "Maramureș",
+      "name": "Rozeta de piatră de la Ilba",
+      "location": "Satul Ilba",
+      "type": "geologic",
+      "area_ha": "0,50"
+    },
+    {
+      "county": "Mehedinți",
+      "name": "Pietrele Roșii",
+      "location": "Satul Husnicioara",
+      "type": "paleontologic",
+      "area_ha": "1"
+    },
+    {
+      "county": "Mehedinții",
+      "name": "Izvorul și stâncăriile de la Câmana",
+      "location": "Comuna Podeni",
+      "type": "mixt",
+      "area_ha": "25"
+    },
+    {
+      "county": "Mureș",
+      "name": "Lacul Ursu",
+      "location": "Orașul Sovata",
+      "type": "mixt",
+      "area_ha": "79"
+    },
+    {
+      "county": "Neamț",
+      "name": "Cheile Bicazului",
+      "location": "Comuna Bicaz-Chei",
+      "type": "mixt",
+      "area_ha": "11.600"
+    },
+    {
+      "county": "Neamț",
+      "name": "Cascada Duruitoarea",
+      "location": "Comuna Ceahlău",
+      "type": "peisagistic",
+      "area_ha": "1"
+    },
+    {
+      "county": "Neamț",
+      "name": "Peștera Munticelu",
+      "location": "Comuna Bicazu Ardelean",
+      "type": "speologic",
+      "area_ha": "1"
+    },
+    {
+      "county": "Neamț",
+      "name": "Peștera Toșorog",
+      "location": "Comuna Bicazu Ardelean",
+      "type": "speologic",
+      "area_ha": "0,10"
+    },
+    {
+      "county": "Neamț",
+      "name": "Piatra Teiului",
+      "location": "Comuna PoianaTeiului",
+      "type": "geologic",
+      "area_ha": "0,20"
+    },
+    {
+      "county": "Neamț",
+      "name": "Stânca Șerbești",
+      "location": "Comuna Ștefan cel Mare",
+      "type": "geologic și peisagistic",
+      "area_ha": "5"
+    },
+    {
+      "county": "Prahova",
+      "name": "Plaiul Hoților",
+      "location": "Orașul Sinaia",
+      "type": "paleontologic",
+      "area_ha": "6"
+    },
+    {
+      "county": "Prahova",
+      "name": "Muntele de Sare Slănic Prahova",
+      "location": "Orașul Slănic",
+      "type": "geologic",
+      "area_ha": "2"
+    },
+    {
+      "county": "Sălaj",
+      "name": "Calcarele de Rona",
+      "location": "Satul Rona",
+      "type": "geologic",
+      "area_ha": "0,50"
+    },
+    {
+      "county": "Sălaj",
+      "name": "Grădina Zmeilor",
+      "location": "Satul Gâlgău Almașului",
+      "type": "geologic și peisagistic",
+      "area_ha": "3"
+    },
+    {
+      "county": "Sălaj",
+      "name": "Pietrele Moșu și Baba",
+      "location": "Satul Someș-Guruslău",
+      "type": "geologic și peisagistic",
+      "area_ha": "0,20"
+    },
+    {
+      "county": "Sălaj",
+      "name": "Gresiile de pe Stânca Dracului",
+      "location": "Satul Hida",
+      "type": "geologic și peisagistic",
+      "area_ha": "0,001"
+    },
+    {
+      "county": "Sălaj",
+      "name": "Peștera Măgurici",
+      "location": "Satul Răstoci",
+      "type": "faunistic și geologic",
+      "area_ha": "1"
+    },
+    {
+      "county": "Sibiu",
+      "name": "La Grumaji",
+      "location": "Comuna Jina",
+      "type": "mixt",
+      "area_ha": "2"
+    },
+    {
+      "county": "Sibiu",
+      "name": "Calcarele cu hippuriți de la Cisnădioara",
+      "location": "Satul Cisnădioara",
+      "type": "geologic, mixt",
+      "area_ha": "0,90"
+    },
+    {
+      "county": "Sibiu",
+      "name": "Pintenii din Coasta Jinei",
+      "location": "Comuna Jina",
+      "type": "mixt",
+      "area_ha": "2"
+    },
+    {
+      "county": "Sibiu",
+      "name": "Canionul Mihăileni",
+      "location": "Comuna Mihăileni",
+      "type": "geologic",
+      "area_ha": "16"
+    },
+    {
+      "county": "Sibiu",
+      "name": "Masa Jidovului",
+      "location": "Comuna Jina",
+      "type": "geologic și peisagistic",
+      "area_ha": "2"
+    },
+    {
+      "county": "Sibiu",
+      "name": "Vulcanii noroioși de la Hașag",
+      "location": "Satul Hașag",
+      "type": "mixt",
+      "area_ha": "1"
+    },
+    {
+      "county": "Suceava",
+      "name": "Piatra Buhei",
+      "location": "Municipiul Câmpulung Moldovenesc",
+      "type": "geologic",
+      "area_ha": "2"
+    },
+    {
+      "county": "Suceava",
+      "name": "Klippa de calcare triasice Pârâul Cailor",
+      "location": "Comuna Breaza",
+      "type": "geologic-paleontologic",
+      "area_ha": "0,10"
+    },
+    {
+      "county": "Suceava",
+      "name": "Doisprezece Apostoli",
+      "location": "Comuna Dorna Candrenilor",
+      "type": "mixt",
+      "area_ha": "200"
+    },
+    {
+      "county": "Suceava",
+      "name": "Piatra Țibăului",
+      "location": "Comuna Cârlibaba",
+      "type": "mixt",
+      "area_ha": "20,30"
+    },
+    {
+      "county": "Suceava",
+      "name": "Moara Dracului",
+      "location": "Municipiul Câmpulung Moldovenesc",
+      "type": "geologic",
+      "area_ha": "1,30"
+    },
+    {
+      "county": "Tulcea",
+      "name": "Rezervația Agighiol",
+      "location": "Satul Agighiol",
+      "type": "geologic",
+      "area_ha": "9,30"
+    },
+    {
+      "county": "Vaslui",
+      "name": "Locul fosilifer Mălușteni",
+      "location": "Comuna Mălușteni",
+      "type": "paleontologic",
+      "area_ha": "10"
+    },
+    {
+      "county": "Vaslui",
+      "name": "Locul fosilifer Nisipăria Hulubăț",
+      "location": "Municipiul Vaslui",
+      "type": "paleontologic",
+      "area_ha": "2,50"
+    },
+    {
+      "county": "Vâlcea",
+      "name": "Avenul Piciorul Boului",
+      "location": "Comuna Câineni",
+      "type": "geologic",
+      "area_ha": "0,10"
+    },
+    {
+      "county": "Vâlcea",
+      "name": "Peștera Liliecilor",
+      "location": "Comuna Costești",
+      "type": "speologic",
+      "area_ha": "1"
+    },
+    {
+      "county": "Vâlcea",
+      "name": "Peștera Munteanu - Murgoci",
+      "location": "Orașul Băile Olănești",
+      "type": "speologic",
+      "area_ha": "1"
+    },
+    {
+      "county": "Vâlcea",
+      "name": "Peștera Pagodelor",
+      "location": "Orașul Băile Olănești",
+      "type": "speologic",
+      "area_ha": "0,30"
+    },
+    {
+      "county": "Vâlcea",
+      "name": "Peștera cu Lac",
+      "location": "Orașul Băile Olănești",
+      "type": "speologic",
+      "area_ha": "0,10"
+    },
+    {
+      "county": "Vâlcea",
+      "name": "Peștera cu Perle",
+      "location": "Orașul Băile Olănești",
+      "type": "speologic",
+      "area_ha": "0,50"
+    },
+    {
+      "county": "Vâlcea",
+      "name": "Peștera Valea Bistrița",
+      "location": "Orașul Băile Olănești",
+      "type": "speologic",
+      "area_ha": "0,25"
+    },
+    {
+      "county": "Vâlcea",
+      "name": "Peștera Arnăuților",
+      "location": "Orașul Băile Olănești",
+      "type": "speologic",
+      "area_ha": "0,40"
+    },
+    {
+      "county": "Vâlcea",
+      "name": "Peștera Caprelor",
+      "location": "Orașul Băile Olănești",
+      "type": "speologic",
+      "area_ha": "0,50"
+    },
+    {
+      "county": "Vâlcea",
+      "name": "Peștera Clopot",
+      "location": "Orașul Băile Olănești",
+      "type": "speologic",
+      "area_ha": "0,10"
+    },
+    {
+      "county": "Vâlcea",
+      "name": "Peștera Rac",
+      "location": "Orașul Băile Olănești",
+      "type": "speologic",
+      "area_ha": "0,20"
+    },
+    {
+      "county": "Vâlcea",
+      "name": "Piramidele de la Slătioara",
+      "location": "Comunele Slătioara , Stroești",
+      "type": "mixt",
+      "area_ha": "10,50"
+    },
+    {
+      "county": "Vâlcea",
+      "name": "Piramidele din Valea Stăncioiului",
+      "location": "Municipiul Râmnicu Vâlcea",
+      "type": "mixt",
+      "area_ha": "12"
+    },
+    {
+      "county": "Vrancea",
+      "name": "Focul Viu de la Andreiașu de Jos",
+      "location": "Comuna Andreiașu de Jos",
+      "type": "mixt",
+      "area_ha": "12"
+    }
+  ],
+  "meta": {
+    "title": "Arii protejate din România declarate monumente ale naturii - Free Download",
+    "description": "Lista monumentelor naturii protejate din România, cu județul, localizarea, tipul și suprafața fiecărei arii. Contains 169 records. Download in Excel, CSV, PDF formats.",
+    "seo_title": "Arii protejate din România declarate monumente ale naturii | ListBase",
+    "seo_description": "Download Arii protejate din România declarate monumente ale naturii — 169 records. Available in Excel, CSV, PDF formats.",
+    "key_takeaways": [
+      "Contains 169 records / 5 fields",
+      "Available for free download in Excel, CSV, and PDF formats",
+      "Data sourced from: https://ro.wikipedia.org/wiki/Lista_ariilor_protejate_din_România_declarate_monumente_ale_naturii"
+    ]
+  }
+}
